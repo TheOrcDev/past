@@ -1,8 +1,8 @@
 {
   "id": "heights_reveal",
-  "ring0": "art-source/raw/IMG-0064/IMG-0064-v1.png",
-  "ring1": "art-source/raw/IMG-0068/IMG-0068-v2.png",
-  "ring2": "art-source/raw/IMG-0072/IMG-0072-v1.png",
+  "ring0": "art-source/raw/IMG-0064/IMG-0064-v1.webp",
+  "ring1": "art-source/raw/IMG-0068/IMG-0068-v2.webp",
+  "ring2": "art-source/raw/IMG-0072/IMG-0072-v1.webp",
   "feet": [
     400,
     960

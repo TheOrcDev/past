@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0079/IMG-0079-v1.png",
-          "sha256": "e369aabb251916c0bd655c31104dfcb4f1ce007a947b8527b471aa6ee63d1cf4"
+          "path": "art-source/raw/IMG-0079/IMG-0079-v1.webp",
+          "sha256": "51b3706383adf9118615aa96d39daedbf7728da47dbba9d5eba025ba4c33ef79"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the door and the boat outside, the beams, the cots, the herbs, the cabinet, the chart and the stretcher, and the floor. Only change the time and the condition.\n\nRestore the same hospice to how it looked decades earlier, on a busy hopeful afternoon, in full rich warm color, as a painterly gothic matte painting: the cots made up with clean white linen and empty, fresh bunches of green herbs hanging from the rafters, the cabinet full of labelled bottles, the lamps lit, flowers in jars, sunlight through open shutters onto a scrubbed floor, clear water outside. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0099-v1.png",
-          "sha256": "13a7786ef0c5fba8719b223cfc46eaee9505851f4ee0e8721ef3caa0ba9af822",
-          "mediaType": "image/png"
+          "file": "IMG-0099-v1.webp",
+          "sha256": "e27a00122d1dc25ff2903dea64f6f9a350acc0d79ad52290fb8f8f305d01bea6",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0099-v2.png",
-          "sha256": "45f173b8dfd8e12a379db13d278ad676633906307467c9a3fa6e0872e677ae91",
-          "mediaType": "image/png"
+          "file": "IMG-0099-v2.webp",
+          "sha256": "9b3176b29483c9188d97553eda474d7ca13b4848fc53899eaffe44800fcde083",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits from the attached image using your prompt exactly.",
+            "I\u2019ll generate two edits from the attached image using your prompt exactly.",
             "The first image is complete. The second edit is generating from the original attachment.",
             "DONE."
           ]

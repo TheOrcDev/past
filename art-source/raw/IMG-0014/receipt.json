@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/style/cathedral-nave-now-style-key.png",
-          "sha256": "1ea2d102a8e59a2eead4d5e9457dc883a20072c8cffefccf5eecc3dd10ee6634"
+          "path": "art-source/style/cathedral-nave-now-style-key.webp",
+          "sha256": "7b4902391948ae3640c88bcecc9e4ac4ee47798c089de9f87d70020a5d8f4be2"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the cramped interior of an old cemetery gatekeeper's stone lodge at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: On the left, a cold cast-iron stove with a crooked flue pipe, and beside it a narrow cot with a rumpled blanket. Along the back wall, a long wooden board hung with dozens of old iron keys on hooks, and above it shelves of old, dead lanterns. On the right, under a small leaded window letting in moonlight, a tall wooden lectern holding a huge open ledger. In the left wall, a heavy wooden door stands ajar onto the night fog.\n\nThe lower third of the image is open, walkable ground: a worn flagstone floor runs across the whole width of the room, clear of furniture in the middle. It is lit by pale moonlight from the window on the right and a faint glow of fog through the door with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0014-v1.png",
-          "sha256": "d26175247db20507cf5cd840ac95904ff90c342e6c84feddd99561b65da066e4",
-          "mediaType": "image/png"
+          "file": "IMG-0014-v1.webp",
+          "sha256": "7bcdf368ec6677ed91dd12de8db5ff431e04a356373f6272dad642cd0168d8bd",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de",
-          "mediaType": "image/png"
+          "file": "IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0014-v3.png",
-          "sha256": "8a58be890aa3810654725da2084d77cf05bce414e2fb0f74f6f7b71c1069b47f",
-          "mediaType": "image/png"
+          "file": "IMG-0014-v3.webp",
+          "sha256": "54de98fde1e4e9439b3506e37f3ed4ed859ac7f7529ac90b5506133ff360ee7f",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll use the reference for three separate generations with your prompt unchanged.",
+            "I\u2019ll use the reference for three separate generations with your prompt unchanged.",
             "DONE."
           ]
         }

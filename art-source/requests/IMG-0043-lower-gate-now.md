@@ -25,7 +25,7 @@ Room 12 of chapter 1, `lower_gate` (`docs/story/atlas.md`, `docs/story/ch1-puzzl
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0027/IMG-0027-v1.png"
+    "art-source/raw/IMG-0027/IMG-0027-v1.webp"
   ],
   "mask": null
 }
@@ -68,7 +68,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T22:57Z | IMG-0043-v1.png, IMG-0043-v2.png, IMG-0043-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T22:57Z | IMG-0043-v1.webp, IMG-0043-v2.webp, IMG-0043-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

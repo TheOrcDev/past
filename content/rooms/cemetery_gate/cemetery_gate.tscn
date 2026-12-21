@@ -1,11 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/cemetery_gate/cemetery_gate.gd" id="1_w05t8"]
-[ext_resource type="Texture2D" path="res://content/rooms/cemetery_gate/art/bg_now.png" id="2_4wd2f"]
+[ext_resource type="Texture2D" path="res://content/rooms/cemetery_gate/art/bg_now.webp" id="2_4wd2f"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_8m3pa"]
 [ext_resource type="Texture2D" path="res://content/rooms/cemetery_gate/art/depth_now.png" id="4_8efx5"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_1ophh"]
-[ext_resource type="Texture2D" path="res://content/rooms/cemetery_gate/art/bg_then.png" id="6_85gsn"]
+[ext_resource type="Texture2D" path="res://content/rooms/cemetery_gate/art/bg_then.webp" id="6_85gsn"]
 [ext_resource type="Script" path="res://src/systems/effects/dust_motes.gd" id="7_20r7q"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="8_fshw6"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="9_ljfof"]

@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0017/IMG-0017-v3.png",
-          "sha256": "a66436e3476179ff8d3fa127202b2a2a4309e0f2788e15d1229c22a60d564b2a"
+          "path": "art-source/raw/IMG-0017/IMG-0017-v3.webp",
+          "sha256": "51b7903026405ea7f649d11289caea651978b2dfb39ffb551027ffff2218016b"
         },
         {
-          "path": "art-source/raw/IMG-0064/IMG-0064-v1.png",
-          "sha256": "a8400af03b8f535b02032ab1de3370e18a70c8d6a2864046219aa3ad6a9454f6"
+          "path": "art-source/raw/IMG-0064/IMG-0064-v1.webp",
+          "sha256": "7220ecfe7a29824da30b978a2f7f10e87d03ad8843e04f4c83bbe16d35fb6f9d"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the bell chamber at the top of a gothic cathedral tower at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Three great bronze bells hang in a massive timber frame in the centre; louvred openings in the stone walls show the moon and city. A wooden ladder on the right climbs through a hatch to the open top of the tower. The stair arrives at the left.\n\nThe lower third of the image is open, walkable ground: the plank floor around the bell frame runs across the lower third. It is lit by moonlight through the louvres with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0140-v1.png",
-          "sha256": "1855d25b76ccc53da15f357659992565cd1ce0ffeca29cb5730c75614b9d7e7a",
-          "mediaType": "image/png"
+          "file": "IMG-0140-v1.webp",
+          "sha256": "7242adfdb9e413f471542ebacbfd747dfbfa332f4891c8b8aa2a370daa4af4c1",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0140-v2.png",
-          "sha256": "1c66cb42d2a6b9534eda6335f388de9f057fd22589e663df03f5ccef4dbecd8f",
-          "mediaType": "image/png"
+          "file": "IMG-0140-v2.webp",
+          "sha256": "f22cced787ca1503ee9644465af99abefa83f2a21f7e8d198502655cc407137d",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0140-v3.png",
-          "sha256": "97f95591c4e9f0599d320f3ea433663bc4fbe6557e23b1750a17789295e9973d",
-          "mediaType": "image/png"
+          "file": "IMG-0140-v3.webp",
+          "sha256": "51ddce61b11166e13751878011d1f7e3b64b510211d6281cefe2f99c134ae3a0",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,7 +82,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using both references and your prompt verbatim.",
+            "I\u2019ll generate three wide, opaque images using both references and your prompt verbatim.",
             "DONE."
           ]
         }

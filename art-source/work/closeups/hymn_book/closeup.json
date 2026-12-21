@@ -1,6 +1,6 @@
 {
   "id": "hymn_book",
-  "image": "art-source/raw/IMG-0026/IMG-0026-v2.png",
+  "image": "art-source/raw/IMG-0026/IMG-0026-v2.webp",
   "hotspots": [
     {"id": "words", "name": "The hymn", "polygon": [[570, 178], [905, 178], [905, 272], [570, 272]], "pick_priority": 1},
     {"id": "names", "name": "Names in the margin", "polygon": [[280, 160], [500, 160], [460, 822], [258, 822]], "pick_priority": 1},

@@ -1,6 +1,6 @@
 {
   "display_name": "Cathedral roof",
-  "now": "art-source/raw/IMG-0133/IMG-0133-v3.png",
+  "now": "art-source/raw/IMG-0133/IMG-0133-v3.webp",
   "walk": [
     [
       60,
@@ -204,5 +204,5 @@
     "aim": 220
   },
   "id": "cathedral_roof",
-  "then": "art-source/raw/IMG-0149/IMG-0149-v2.png"
+  "then": "art-source/raw/IMG-0149/IMG-0149-v2.webp"
 }

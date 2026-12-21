@@ -25,7 +25,7 @@ The past layer of `clockworks`, an edit of IMG-0041 v1, where the playable memor
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0041/IMG-0041-v1.png"
+    "art-source/raw/IMG-0041/IMG-0041-v1.webp"
   ],
   "mask": null
 }
@@ -65,7 +65,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T22:59Z | IMG-0047-v1.png, IMG-0047-v2.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T22:59Z | IMG-0047-v1.webp, IMG-0047-v2.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

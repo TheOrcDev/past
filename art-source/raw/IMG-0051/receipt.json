@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0043/IMG-0043-v1.png",
-          "sha256": "1122879787cdd732eca774e741d662b1c4ce4c5b3253853fc14de86468ff63a4"
+          "path": "art-source/raw/IMG-0043/IMG-0043-v1.webp",
+          "sha256": "7d647fba7cc87b607cdc55b417e46bf5d7a313cc28adc9bc53f3bee56363454c"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the portcullis and its arch, the steps, the walls, the chain and the tower above. Only change the time and the condition.\n\nRestore the same gate to how it looked decades earlier, on a busy afternoon, in full rich warm color, as a painterly gothic matte painting: the portcullis raised open and the arch showing a sunny canal-side street with boats beyond instead of floodwater, flower baskets on the walls, the steps swept clean, the chain oiled, warm sunlight. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0051-v1.png",
-          "sha256": "4da80a8a475a8b6148d8e0c5ab25b6c6169bb283b7d952bb2bf96f3673306111",
-          "mediaType": "image/png"
+          "file": "IMG-0051-v1.webp",
+          "sha256": "6dba2fb91486ab773bac5679028df4e8f409c2a46f3f9dc863829e05d92f1763",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0051-v2.png",
-          "sha256": "ff08d386a061ff30198a05e0eb05d073e2750b9c05f016598cab1b87def5ee95",
-          "mediaType": "image/png"
+          "file": "IMG-0051-v2.webp",
+          "sha256": "6401f03e90f4ef4b39f3dc5100ecc7d44d1d53c6e2c3e8f84c6ea7bf65d09107",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using your prompt exactly as provided.",
+            "I\u2019ll generate two edits using your prompt exactly as provided.",
             "DONE."
           ]
         }

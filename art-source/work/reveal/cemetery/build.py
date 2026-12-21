@@ -21,8 +21,8 @@ ROOT = Path(__file__).resolve().parents[4]
 WORK = ROOT / "art-source/work/reveal/cemetery"
 ART = ROOT / "content/cutscenes/cemetery_reveal/art"
 RES = "res://content/cutscenes/cemetery_reveal/art"
-OUTER = ROOT / "art-source/raw/IMG-0006/IMG-0006-v1.png"
-INNER = [ROOT / "art-source/raw/IMG-0007/IMG-0007-v1.png", ROOT / "art-source/raw/IMG-0008/IMG-0008-v2.png"]
+OUTER = ROOT / "art-source/raw/IMG-0006/IMG-0006-v1.webp"
+INNER = [ROOT / "art-source/raw/IMG-0007/IMG-0007-v1.webp", ROOT / "art-source/raw/IMG-0008/IMG-0008-v2.webp"]
 FEATHER = 0.08  # of the shorter side, as past_art.rings.prepare_ring
 
 # Ring 0 pixels. Unknown stands on the path below the zoom point, facing the city.
@@ -50,7 +50,7 @@ def main() -> None:
             x, y, _, _ = crops[index - 1]
             position = [position[0] + x * scale, position[1] + y * scale]
             scale *= 0.5
-        file = f"ring{index}.png"
+        file = f"ring{index}.webp"
         save(ART / file, grade.monochrome(image))
         placements.append({"texture": f"{RES}/{file}", "position": position, "scale": scale})
     h, w = outer.shape[:2]

@@ -16,31 +16,43 @@
           "sha256": "fe267a10797aed2e02fa81fbbaaa618bb89e41bfb927193a185ded6cf8d5b506"
         },
         {
-          "path": "art-source/raw/IMG-0157/IMG-0157-v2.png",
-          "sha256": "3274f0a96f5f604e7254311850865e6fe3ee45ea3bd3d7a1249274ee5425ec9c"
+          "path": "art-source/raw/IMG-0157/IMG-0157-v2.webp",
+          "sha256": "af764afdd7cac88558da798aacae1f828b216e93a79f228bb7b9f7223a0cb7a5"
         },
         {
-          "path": "art-source/raw/IMG-0160/IMG-0160-v3.png",
-          "sha256": "63e51eb70cb83ff6f07dd0d8391c8deca2d3a2369b56ef837e7c6fbc3e53fe38"
+          "path": "art-source/raw/IMG-0160/IMG-0160-v3.webp",
+          "sha256": "823108d06edf93ccaedb0741e58b2791d9dcffc44228860cc87a549eef865acf"
         }
       ],
       "mask": null,
       "prompt": "Edit the first image. It is an animation pose guide: 8 frames of a walk cycle, in 2 rows of 4, read left to right, top row first, each grey mannequin showing one pose. Repaint it as a finished 2D game animation sprite sheet of the living shadow from the model sheet (the second image): a slim, lean man in a long, fitted, torn greatcoat with a tall upturned collar, its ragged hem fraying into wisps of ink, slim trousers and pointed shoes, a messy swept-back shock of shadow hair, and two small round glowing white eyes; solid ink-black, with a bold brush outline, a thin silver moonlight rim line and sparse hatching, drawn halfway between an inked comic and a hand-drawn animated film, exactly as in the third image, a finished sheet of him, keeping the layout and the motion exactly as in the guide: the same 8 frames in the same order and the same cells, with the same pose of the legs, feet, arms, hands, body and head in every frame. He faces away from the viewer, seen from behind as in the guide, so his eyes are not visible: we see the back of his hair, the tall collar and the long back of the coat with its split tail. Copy only the poses from the guide, never the mannequin's build: Unknown is much slimmer than the mannequin, with a narrow chest, thin arms and thin legs, as in the model sheet. His greatcoat is long in every view: it reaches to mid-calf, well below his knees, with its torn, fraying hem, exactly as long as in the side views of the third image; only his lower legs and shoes show beneath it. Draw him identically in all 8 frames, as a professional animator would, so they play back as one smooth walk. Only the motion changes: his legs and arms move exactly as the guide shows, the coat's split tail and torn hem sway from side to side with each step, and the tips of his hair bob slightly.\n\nEvery figure is whole from hair to shoes and stays inside its own cell, at the same place and size as its mannequin, with clear empty space between neighbouring figures so none touch. Replace the grey background with full transparency: a fully transparent background, with no ground, cast shadow, smoke or scenery. No text, numbers, labels, grid lines or borders.",
       "files": [
         {
-          "file": "IMG-0175-v1.png",
-          "sha256": "84bdd1429223a55bf634ab4f230201eaa3880546f3e7b82cdcfb7d37e6402d03",
-          "mediaType": "image/png"
+          "file": "IMG-0175-v1.webp",
+          "sha256": "460179d73abc7f5189d63d4368795f922c48b2a1a8527911b7cdbd34693321ef",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0175-v2.png",
-          "sha256": "cce9ed22fad9fc3bbfa255430657f9bd40a4184d9da1b06793289cdf6c8a2917",
-          "mediaType": "image/png"
+          "file": "IMG-0175-v2.webp",
+          "sha256": "6096e38a23d0056a85d158bc414b0b1f9d6b26c8475de2360765f507f4375d48",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0175-v3.png",
-          "sha256": "c99d2f5cd1d4c6f756b7659306709424110566990ddff79233dcadf08930329e",
-          "mediaType": "image/png"
+          "file": "IMG-0175-v3.webp",
+          "sha256": "989ef10add952d12cec82ade8480a143fad0a36642fe15019cbde97491bcd920",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -74,7 +86,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three transparent sprite sheets using your prompt exactly.",
+            "I\u2019ll generate three transparent sprite sheets using your prompt exactly.",
             "DONE."
           ]
         }

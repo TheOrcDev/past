@@ -17,7 +17,7 @@ import numpy as np
 HERE = Path(__file__).parent
 ROOT = HERE.parents[3]
 OUT = ROOT / "docs/qa/002/unknown-walk-12-vs-15fps.mp4"
-BACKGROUND = ROOT / "content/rooms/cathedral_nave/art/bg_now.png"
+BACKGROUND = ROOT / "content/rooms/cathedral_nave/art/bg_now.webp"
 LANES = [("12 fps", HERE / "renders"), ("15 fps", HERE / "renders-walk15")]
 SCALE = 0.8
 FEET_Y = 495  # in each 540-pixel lane

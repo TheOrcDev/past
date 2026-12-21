@@ -12,27 +12,39 @@
       "background": "transparent",
       "references": [
         {
-          "path": "art-source/raw/IMG-0013/IMG-0013-v2.png",
-          "sha256": "aea3ec9ef0da502490ee6ecc801c0a0d4cd1f6bcf806d4f9b16ec70c8cb05977"
+          "path": "art-source/raw/IMG-0013/IMG-0013-v2.webp",
+          "sha256": "58858dcacd08dd22650169017445fcdecd484abf590de29d2c8da8fe03e5a9e0"
         }
       ],
       "mask": null,
       "prompt": "A single full-body character for a dark gothic point-and-click adventure game, painted in the same monochrome greyscale ink-wash matte-painting style as the reference image: the last Sister of a cathedral choir: a tall, narrow nun in a long flowing dark-grey habit with a wide pale starched wimple and a dark veil falling to her shoulders, a simple wooden cross on a cord, her hands folded into her wide sleeves.\n\nThey are a grey shade of a person: solid, made of mid and light greys with soft ink texture, never pure black, with no visible face (her face is hidden in the deep shadow of her veil and wimple). Pose: standing upright and very straight, hands folded in front of her in her sleeves, head slightly bowed, facing three-quarters to the viewer's right. Shown whole from head to feet, facing three-quarters to the viewer's left, filling most of the image height, with a little space around them. Even soft light from the upper left with a gentle cool rim light. On a fully transparent background, with no ground, shadow or scenery.\n\nNo text, labels, letters or numbers. No other figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0018-v1.png",
-          "sha256": "6f65ad3af9e8e8711bab44647aa72d48e556fe9d3c48c8eed0f1aecf205848d7",
-          "mediaType": "image/png"
+          "file": "IMG-0018-v1.webp",
+          "sha256": "e2c0a78e8c1ae48904da5044a54f6ec23d7f40c5de81d33d867184671d1960a8",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0018-v2.png",
-          "sha256": "5a2e03458dbc1651432fefe372ae6819ec8fa4353af1f683140d274dedbd969c",
-          "mediaType": "image/png"
+          "file": "IMG-0018-v2.webp",
+          "sha256": "4dd2850d8006aa85827e57271592874304c0967350c2d586f2509c6cc2fad080",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0018-v3.png",
-          "sha256": "5f7908f0f686fa97d1b98d22148580ffa319d188ecc958c8a003dd1045153610",
-          "mediaType": "image/png"
+          "file": "IMG-0018-v3.webp",
+          "sha256": "daf798b3485ce40347c10d638af9e52f3a7f3b9801e490871660a764cfba85c4",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three portrait variants with transparent backgrounds, using the reference image and your exact prompt each time.",
+            "I\u2019ll generate three portrait variants with transparent backgrounds, using the reference image and your exact prompt each time.",
             "DONE."
           ]
         }

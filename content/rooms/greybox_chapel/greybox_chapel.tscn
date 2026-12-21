@@ -1,9 +1,9 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/greybox_chapel/greybox_chapel.gd" id="1_ruksn"]
-[ext_resource type="Texture2D" path="res://content/rooms/greybox_chapel/art/bg_now.png" id="2_2emxs"]
+[ext_resource type="Texture2D" path="res://content/rooms/greybox_chapel/art/bg_now.webp" id="2_2emxs"]
 [ext_resource type="Texture2D" path="res://content/rooms/greybox_chapel/art/flask.png" id="3_3tcun"]
-[ext_resource type="Texture2D" path="res://content/rooms/greybox_chapel/art/bg_then.png" id="4_dsa2l"]
+[ext_resource type="Texture2D" path="res://content/rooms/greybox_chapel/art/bg_then.webp" id="4_dsa2l"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="5_nvwgm"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="6_bgus0"]
 [ext_resource type="Script" path="res://src/core/exit.gd" id="7_07v0x"]

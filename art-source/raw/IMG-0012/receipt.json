@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0011/IMG-0011-v1.png",
-          "sha256": "80415ee360bb08b7ba72c0b22490f4e30c8d056b827961d01a0574bcb364d65f"
+          "path": "art-source/raw/IMG-0011/IMG-0011-v1.webp",
+          "sha256": "e759549ad117a9bacf2105935b51567ed9ef7d2b9c530ec4091b5631cf37ff15"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the lodge on the left, the gate and its two stone posts with urns in the centre, the row of graves and the lantern pole on the right, the chapel and its steps, the trees, the distant city and the path. Only change the time and the condition.\n\nRestore the same cemetery gate to how it looked decades earlier, on a warm golden autumn evening, in full rich color, as a painterly gothic matte painting: the gate whole, black-lacquered and standing upright on both hinges, the lodge's window glowing warm with lamplight and a wreath on its door, the graves neatly tended with fresh flowers, flower sellers' baskets of lilies and roses beside the gate posts, mourners' lanterns glowing along the path, gold and red leaves on the trees and the ground, a warm sunset sky in place of the moon, the city's spires gleaming gold in the distance. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0012-v1.png",
-          "sha256": "7d2c2e3b4874ca84f362f3a7e35b7ce1a3b0904d31e178d846354c4cdb6eed20",
-          "mediaType": "image/png"
+          "file": "IMG-0012-v1.webp",
+          "sha256": "e5de128d86130f56fd7a2d6567cf2f47ef7e794a2f71d889a3a0198f44592d9f",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0012-v2.png",
-          "sha256": "e0b68ef4b26bac2e4ffde8a602a17118c5893dae3ad89abfb33c84e7bd129d69",
-          "mediaType": "image/png"
+          "file": "IMG-0012-v2.webp",
+          "sha256": "c9f880154c5217d17a6391877fa145e62865e336c04c7cce3b4d345c28647bc7",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using the reference image and your exact prompt.",
+            "I\u2019ll generate two edits using the reference image and your exact prompt.",
             "DONE."
           ]
         }

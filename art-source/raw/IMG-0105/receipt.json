@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0063/IMG-0063-v1.png",
-          "sha256": "58db2e7b42e05e4f95a7e387f0dffdbbaedab5f895866a286b94d3bcf3cbeae8"
+          "path": "art-source/raw/IMG-0063/IMG-0063-v1.webp",
+          "sha256": "550649f81910c0d7b3dbcbd67b5e67aff0a40e9f8f36be70e688d628ceab2c6f"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a bare paved square in the upper city at night, with a gallows, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: In the centre, a tall wooden gallows on a raised platform with a few steps, a single noose hanging from its beam. Around the edges, the empty iron frames of a flower market's stalls, rusted. Tall grim buildings behind; on the right, an archway back to the avenue.\n\nThe lower third of the image is open, walkable ground: the open paving of the square runs across the lower third, in front of the gallows. It is lit by pale moonlight behind the gallows with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0105-v1.png",
-          "sha256": "7786b26ecb0fcf766ccfeac8c71454cc38997bfdcf2349946aae0545069f2878",
-          "mediaType": "image/png"
+          "file": "IMG-0105-v1.webp",
+          "sha256": "60c860ed7553fa3c551127c19f305876dc449e89cb07656229730cbb977dd469",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0105-v2.png",
-          "sha256": "37f0179d10496ae0bd74ad3aad48f6987d7464ee2518f60ddb24d489f275396a",
-          "mediaType": "image/png"
+          "file": "IMG-0105-v2.webp",
+          "sha256": "3b0af7025320d07c260b01c987d92877605bcabf582e8231ea7f381050e7ac94",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0105-v3.png",
-          "sha256": "f47b657f4b96d8f50eaf3fb46cec7b611d0a1f0f854992860d50a8a2f39d2bef",
-          "mediaType": "image/png"
+          "file": "IMG-0105-v3.webp",
+          "sha256": "410bc38a4b5029deed04fa1ae9fd79c066e25344feadb9f4116b5de0568628d2",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque scenes using the reference and your exact prompt.",
-            "Two scenes are generated. I’m generating the third with the same reference and exact prompt.",
+            "I\u2019ll generate three wide, opaque scenes using the reference and your exact prompt.",
+            "Two scenes are generated. I\u2019m generating the third with the same reference and exact prompt.",
             "DONE."
           ]
         }

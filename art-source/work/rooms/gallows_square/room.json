@@ -1,6 +1,6 @@
 {
   "display_name": "Gallows square",
-  "now": "art-source/raw/IMG-0105/IMG-0105-v2.png",
+  "now": "art-source/raw/IMG-0105/IMG-0105-v2.webp",
   "walk": [
     [
       100,
@@ -182,5 +182,5 @@
     "aim": 190
   },
   "id": "gallows_square",
-  "then": "art-source/raw/IMG-0121/IMG-0121-v1.png"
+  "then": "art-source/raw/IMG-0121/IMG-0121-v1.webp"
 }

@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0027/IMG-0027-v1.png",
-          "sha256": "388618b140387bbcc631be93ec8cecc601aa232891a37e48c4ea13dad7f605ad"
+          "path": "art-source/raw/IMG-0027/IMG-0027-v1.webp",
+          "sha256": "4bda31b3f7eabda82fcaee4f3d414a314c54aa5970eb840e8f6e26113cefd589"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the cathedral front and its doors on the left, the crier's platform and post, the trough, the houses, the lamp street, the alley, the clock tower and the square. Only change the time and the condition.\n\nRestore the same cathedral square to how it looked decades earlier, on a market-day evening, in full rich warm color, as a painterly gothic matte painting: deep blue banners embroidered with gold hung from the houses, the crier's platform garlanded with flowers, the trough full of clear water, flower boxes and lit windows, pigeons on the clean cobbles, the cathedral doors open with warm candlelight inside, the clock tower's face gilded, a warm sunset sky in place of the moon. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0044-v1.png",
-          "sha256": "283d8ff08865388ebcb9319eb54e688270b114dc1c52cc60a53bb46fca1e68ea",
-          "mediaType": "image/png"
+          "file": "IMG-0044-v1.webp",
+          "sha256": "55219d0ec64924201a096df6c468e49a94b10c98b0a33047c4dfbc24123e3c1d",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0044-v2.png",
-          "sha256": "ae02a36b5f765e150912e5fe61138a2c5d3c93a941e3feef0131fc4196028a28",
-          "mediaType": "image/png"
+          "file": "IMG-0044-v2.webp",
+          "sha256": "7b0f9a42c7ff1f161d7e15b2be265367d145a3cdaaaa3249aaf03fefca93be95",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll make two edits of the attached image using your prompt exactly.",
+            "I\u2019ll make two edits of the attached image using your prompt exactly.",
             "DONE."
           ]
         }

@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0010/IMG-0010-v1.png",
-          "sha256": "02d9ea52bb1555bc3ca89cf6db20bbb625ccfaf713a76f0182513b0dad39ec0a"
+          "path": "art-source/raw/IMG-0010/IMG-0010-v1.webp",
+          "sha256": "e123a9a0eddce97d73f5e653948bec8fb2c887b926ecae51af9e0c59a6205a72"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same stone, its shape, its crack, the carved dove at the top, and the composition. Turn the scene to full warm color at sunrise: golden-pink dawn light on the stone, green moss, wildflowers at its foot, a soft blue sky behind. The shattered name line is now freshly and cleanly recarved in deep classic Roman capitals reading exactly: ULRIC. The two lines below stay exactly as they are: I KNOW YOU ARE HAPPY NOW. and YOUR DOVE. No other text. A single small white dove perches on top of the stone. No people, no watermark or border.",
       "files": [
         {
-          "file": "IMG-0148-v1.png",
-          "sha256": "dfd7a3fe5bd17865d538213b39315ca2e2974eedbf1d44c7ddfd8696a048524b",
-          "mediaType": "image/png"
+          "file": "IMG-0148-v1.webp",
+          "sha256": "dda466414fa888849a70d828bfcca53bf4c16424d8ef9ae149a9caecfff909c9",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0148-v2.png",
-          "sha256": "d01c11377fd942ace12fe1e4a2fa8127ea773c69993ae4f4532b06bf278f1d9f",
-          "mediaType": "image/png"
+          "file": "IMG-0148-v2.webp",
+          "sha256": "07dee97063d1039eb42f8a755938645b4f939ffd52fb5bd4791a4d6eb1ab59c0",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0148-v3.png",
-          "sha256": "fe58185a31fdc71f5021336924a5a8ee742c2c47b50b6244737d42509e0a595c",
-          "mediaType": "image/png"
+          "file": "IMG-0148-v3.webp",
+          "sha256": "332607876adebde624a18d9932578f331a4335db6edcee033d227e99d307fba1",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three edits using your prompt exactly as provided.",
-            "Two edits are complete. I’m generating the third with the same reference and prompt.",
+            "I\u2019ll generate three edits using your prompt exactly as provided.",
+            "Two edits are complete. I\u2019m generating the third with the same reference and prompt.",
             "DONE."
           ]
         }

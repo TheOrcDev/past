@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0027/IMG-0027-v1.png",
-          "sha256": "388618b140387bbcc631be93ec8cecc601aa232891a37e48c4ea13dad7f605ad"
+          "path": "art-source/raw/IMG-0027/IMG-0027-v1.webp",
+          "sha256": "4bda31b3f7eabda82fcaee4f3d414a314c54aa5970eb840e8f6e26113cefd589"
         }
       ],
       "mask": null,
       "prompt": "A very wide panorama at night over a severe gothic upper city of power: in the lower left foreground the start of a grand straight avenue of flagstones, with an open lit stretch a little left of centre in the lower half, and a tall plinth with a headless statue of a robed magistrate; beyond, tall stern buildings with columns, a baroque theatre with a dark marquee, a bare square with a gallows, and at the end of the avenue a vast fortress-like Hall of Records with endless rows of dark windows and a great gate. Far right, a covered stone bridge leads up to a cathedral's towering roofs and belfry. Moon behind clouds, fog between the buildings. The figure-free spot described stays clearly lit so a small black figure would read there. Monochrome greyscale ink-wash gothic matte painting, heavy layered fog between depth planes, strong rim light on silhouettes, exactly the style of the reference image. No people, figures or creatures. No readable text, watermark or border.",
       "files": [
         {
-          "file": "IMG-0063-v1.png",
-          "sha256": "58db2e7b42e05e4f95a7e387f0dffdbbaedab5f895866a286b94d3bcf3cbeae8",
-          "mediaType": "image/png"
+          "file": "IMG-0063-v1.webp",
+          "sha256": "550649f81910c0d7b3dbcbd67b5e67aff0a40e9f8f36be70e688d628ceab2c6f",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0063-v2.png",
-          "sha256": "18e9884111825136a1713cab88107c3d6306b2a6208318b0ec997b22210b39fd",
-          "mediaType": "image/png"
+          "file": "IMG-0063-v2.webp",
+          "sha256": "ee6af6b3a1437592fac7f15cd064390c275285b99220775ecd82997ea8ac4960",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

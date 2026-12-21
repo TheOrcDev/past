@@ -1,6 +1,6 @@
 {
   "display_name": "Clockworks",
-  "now": "art-source/raw/IMG-0041/IMG-0041-v1.png",
+  "now": "art-source/raw/IMG-0041/IMG-0041-v1.webp",
   "walk": [
     [
       460,
@@ -295,5 +295,5 @@
     "aim": 190
   },
   "id": "clockworks",
-  "then": "art-source/raw/IMG-0047/IMG-0047-v1.png"
+  "then": "art-source/raw/IMG-0047/IMG-0047-v1.webp"
 }

@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0035/IMG-0035-v1.png",
-          "sha256": "7bc54ec0b77f9b70c3abd99f77a5a32be6d95be4e96e0b3e3ae7e7ac64192f2c"
+          "path": "art-source/raw/IMG-0035/IMG-0035-v1.webp",
+          "sha256": "3486af9003b293c70a42ee4ad8954cc4d95992003769c3b28279d26baa0ca971"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the fountain and the saint, the stalls and awnings, the pawnshop window and door, the houses, the bridge and the clock tower. Only change the time and the condition.\n\nRestore the same market square to how it looked decades earlier, on a wedding-day evening, in full rich warm color, as a painterly gothic matte painting: the fountain running with clear water, the saint clean white marble with a fresh silk ribbon on her wrist, the stalls full of fruit, flowers and bread under bright striped awnings, garlands of white flowers strung across the square, rose petals scattered on the cobbles, the lamps lit warm gold, the pawnshop a bright jeweller's window, a warm sunset sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0049-v1.png",
-          "sha256": "2c2bf2cb196acbc87b78feb6de8f6a2409e4ecc2182c48c067b995db4e746e0c",
-          "mediaType": "image/png"
+          "file": "IMG-0049-v1.webp",
+          "sha256": "b048548f4e5a4f8cbd5b570c8a0444f742b12659800a4b166833bf730eb70b4c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0049-v2.png",
-          "sha256": "f00be79ee435d8e11b8c4bd4dd87400822dd81090aee1e889038c41aa392a3bf",
-          "mediaType": "image/png"
+          "file": "IMG-0049-v2.webp",
+          "sha256": "505e7b8196ccf34ab2ad865b7178df44cfc9ae9879ceedde1802ad4af8c5b275",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits from the attached image using your exact prompt.",
+            "I\u2019ll generate two edits from the attached image using your exact prompt.",
             "DONE."
           ]
         }

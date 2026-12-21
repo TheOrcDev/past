@@ -25,7 +25,7 @@ The `hymn_book` close-up in `choir_loft`: the open hymn book on its stand, with 
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0017/IMG-0017-v3.png"
+    "art-source/raw/IMG-0017/IMG-0017-v3.webp"
   ],
   "mask": null
 }
@@ -66,7 +66,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T22:12Z | IMG-0026-v1.png, IMG-0026-v2.png, IMG-0026-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T22:12Z | IMG-0026-v1.webp, IMG-0026-v2.webp, IMG-0026-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

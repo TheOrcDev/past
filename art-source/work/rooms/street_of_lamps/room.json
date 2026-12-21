@@ -1,6 +1,6 @@
 {
   "display_name": "Street of lamps",
-  "now": "art-source/raw/IMG-0033/IMG-0033-v1.png",
+  "now": "art-source/raw/IMG-0033/IMG-0033-v1.webp",
   "walk": [
     [
       120,
@@ -332,5 +332,5 @@
     ]
   },
   "id": "street_of_lamps",
-  "then": "art-source/raw/IMG-0045/IMG-0045-v2.png"
+  "then": "art-source/raw/IMG-0045/IMG-0045-v2.webp"
 }

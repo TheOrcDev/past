@@ -26,7 +26,7 @@ Plan 010: Unknown's new walk (away from the viewer), painted by Sol over a pose 
   "background": "transparent",
   "references": [
     "art-source/work/characters/unknown2/guides/guide_walk_u.png",
-    "art-source/raw/IMG-0157/IMG-0157-v2.png"
+    "art-source/raw/IMG-0157/IMG-0157-v2.webp"
   ],
   "mask": null
 }
@@ -68,7 +68,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-16T05:05Z | IMG-0162-v1.png, IMG-0162-v2.png, IMG-0162-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-16T05:05Z | IMG-0162-v1.webp, IMG-0162-v2.webp, IMG-0162-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

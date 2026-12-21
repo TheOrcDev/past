@@ -39,8 +39,8 @@ The request, delivery and review protocol is in `../AGENTS.md`. The template is
   reflective floors and visible light rays.
 - The key light comes from the same direction as in the present image, so shapes
   still match during the transition.
-- Reference pair: `reference/concept-02-cathedral-now.png` ↔
-  `reference/concept-05-cathedral-then.png`.
+- Reference pair: `reference/concept-02-cathedral-now.webp` ↔
+  `reference/concept-05-cathedral-then.webp`.
 
 ### Unknown
 
@@ -98,7 +98,7 @@ These rules go into every room request:
 | Directions | Right, up and down; left mirrors right. Diagonals only if plan 002 shows they are worth their memory. The core supports them (`technical-plan.md` §5.3). |
 | Unknown's frames | Single-channel alpha masks, trimmed and packed, with a shader adding color and the rim (decision #30). Budget: 128 MiB of video memory for his loaded frames; 9 animations measure 21.4 MiB. |
 | Atlases | At most 4096×4096, loaded per room and per character |
-| Source format | Lossless PNG in `art-source/`. Godot import settings are in `technical-plan.md`. |
+| Source format | Painterly images in git are **WebP q90** (`tools/compress_media.py`, decision #57). Sprite sheets, depth maps, occluder/prop cutouts and item icons stay lossless PNG. Godot import settings are in `technical-plan.md`. |
 
 Draw everything at its largest on-screen size and only scale down.
 
@@ -264,7 +264,7 @@ use, and who runs it, is decided when the need appears.
 ```
 art-source/            # never imported by Godot (.gdignore)
   requests/            # one file per image request; Claude writes, the tool fills delivery
-  raw/IMG-0001/        # tool output — immutable — IMG-0001-v1.png …, receipt.json
+  raw/IMG-0001/        # tool output — immutable — IMG-0001-v1.webp …, receipt.json
   raw/ledger.json      # every generation call with its cost, per plan (the budget check)
   work/                # Claude: upscales, masks, depth, layers, .blend files, renders
   style/               # operator-approved style keys and landmark crops

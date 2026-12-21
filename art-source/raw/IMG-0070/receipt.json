@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/work/reveal/drowned_quarter_reveal/ring2_source.png",
-          "sha256": "11ea6dc75f6ce6442b0c6248f7d8def8d24a9395a73137a998f1908507c41787"
+          "path": "art-source/work/reveal/drowned_quarter_reveal/ring2_source.webp",
+          "sha256": "38f613e2b6679fbaa919d0507b47c52275289428d0ce35efd65d15459e286b89"
         }
       ],
       "mask": null,
       "prompt": "This image is a crop from a wide painting of a drowned gothic city quarter at night. Repaint it as a full-resolution painting of the same view. Keep the composition, the horizon, the shapes, the values and every object exactly where they are, so it lines up with the crop when scaled up.\n\nAdd the fine detail a closer view would show: wet stone steps and moss, rippling black water with moonlight glints, sunken windows and shutters, dead branches, drifting mist. The same monochrome greyscale ink-wash style as the source.\n\nNo people, figures or creatures. No text, watermark or border.",
       "files": [
         {
-          "file": "IMG-0070-v1.png",
-          "sha256": "9ea57763876d9c26bbb0c6543e5acd5827e28332b53a889b56c5b6f24db93be5",
-          "mediaType": "image/png"
+          "file": "IMG-0070-v1.webp",
+          "sha256": "0aa5d1270300612c38bf1e9617ab239386effa626a114db9b7828a7de970b24c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0070-v2.png",
-          "sha256": "f534ea287a3acd1422d7687a571a8228e36e53733378b4d94dc7cb1399c09081",
-          "mediaType": "image/png"
+          "file": "IMG-0070-v2.webp",
+          "sha256": "c0f7767d67f327719f9aaae488d89ced12b16e1d897f96a15dbe314c11866320",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

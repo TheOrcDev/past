@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0009/IMG-0009-v1.png",
-          "sha256": "be0e6249443af830ba43d309003853e8571c8f80fce259d77009fd052e5bc97c"
+          "path": "art-source/raw/IMG-0009/IMG-0009-v1.webp",
+          "sha256": "33abbc15de76abde2178d073d379d3f9762670826fb3729f32b99f2de4bdd818"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective and every shape where it stands: the gravestone, the grave, the angel, the mausoleum, the trees, the path and the distant city. Restore the whole scene to full, rich, warm color at sunrise: a golden-pink dawn sky in place of the moon, warm early sunlight raking from the right, dew on green grass, wildflowers, the city's spires gleaming gold and blue in the distance. The gravestone is clean and whole, its broken corner mended, and its name line freshly recarved in deep classic Roman capitals reading exactly: ULRIC. No other text or numbers. No people, figures or animals other than a single small white dove perched on top of the gravestone. No watermark or border.",
       "files": [
         {
-          "file": "IMG-0142-v1.png",
-          "sha256": "048afb4de6cb6f174953dcd1fcdf7e2f8e44ded1812fe5302c399e81667d3ff2",
-          "mediaType": "image/png"
+          "file": "IMG-0142-v1.webp",
+          "sha256": "1a83f2227bb31b8fc6749fb219ee0baf32ee79fd4135e2a872f5503e63670557",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0142-v2.png",
-          "sha256": "158f941bfe7ce16e3570831691160eb2a6864f0d3626a4a70338fa01d9fb8288",
-          "mediaType": "image/png"
+          "file": "IMG-0142-v2.webp",
+          "sha256": "448733e61e43ca41333a0cbc4369736b847813154c910efcd2af5d936c763a04",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using your exact prompt and the attached image.",
+            "I\u2019ll generate two edits using your exact prompt and the attached image.",
             "DONE."
           ]
         }

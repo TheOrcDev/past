@@ -26,7 +26,7 @@ without tendrils, for modeling the body's proportions.
   "quality": "medium",
   "n": 2,
   "background": "transparent",
-  "references": ["docs/reference/concept-04-city-triptych.png"],
+  "references": ["docs/reference/concept-04-city-triptych.webp"],
   "mask": null
 }
 ```
@@ -72,8 +72,8 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-10T08:11Z | IMG-0003-v1.png, IMG-0003-v2.png | openai/gpt-image-2.5-flare | 3072x1024 / medium | 0.041 |
-| 2 | 2026-10-10T08:44Z | IMG-0003-v3.png, IMG-0003-v4.png | openai/gpt-image-2.5-flare | 3072x1024 / medium | 0.041 |
+| 1 | 2026-10-10T08:11Z | IMG-0003-v1.webp, IMG-0003-v2.webp | openai/gpt-image-2.5-flare | 3072x1024 / medium | 0.041 |
+| 2 | 2026-10-10T08:44Z | IMG-0003-v3.webp, IMG-0003-v4.webp | openai/gpt-image-2.5-flare | 3072x1024 / medium | 0.041 |
 
 ## Review
 
@@ -84,4 +84,4 @@ Filled in by Claude and the operator.
 | 1 | 2026-10-10T08:13Z | Waiting for operator approval. | All five views are consistent across both variants, the alpha is clean and the eyes show only in the front views. The build is more muscular than concept 04's lean shadow, though v1 is the leaner of the two. Recommendation: one revise round for a leaner, wirier build, unless the operator likes this look. |
 | 1 | 2026-10-10T08:44Z | **revise** | Operator: make him leaner. Round 2 asks for a wiry, gaunt build with long limbs, narrow shoulders and almost no muscle definition. |
 | 2 | 2026-10-10T08:48Z | Waiting for operator approval. Claude recommends **v3**. | Both are wiry and long-limbed, with consistent views and clean alpha. v3 has thinner, wispier tendrils, so the body stays readable; v4's smoke is denser and more cloak-like. |
-| 2 | 2026-10-10T09:03Z | **accepted: v3** | Operator picked row 1 (v3). Copied to `art-source/style/unknown-turnaround-tendrils.png`. |
+| 2 | 2026-10-10T09:03Z | **accepted: v3** | Operator picked row 1 (v3). Copied to `art-source/style/unknown-turnaround-tendrils.webp`. |

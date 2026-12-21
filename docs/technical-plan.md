@@ -666,8 +666,11 @@ Not needed. The browser gets only the prologue demo, so it fits in one `.pck`
 ## 8. Import settings
 
 - **Backgrounds and layers:**
-  - Lossy (WebP), with quality tuned in plan 002 against artifacts in the fog
-    gradients.
+  - Git sources are WebP q90 (decision #57). Godot still imports them as
+    lossless 2D textures (`compress/mode=0`); sprites, depth maps and
+    occluder cutouts stay PNG.
+  - Lossy (WebP) import remains the plan for fog gradients if banding shows;
+    it is not flipped in #57.
   - No VRAM compression for 2D.
   - Mipmaps only for layers drawn below about 60% scale, such as zoom-stack
     rings and vista layers.

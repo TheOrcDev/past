@@ -12,22 +12,30 @@
       "background": "transparent",
       "references": [
         {
-          "path": "docs/reference/concept-04-city-triptych.png",
-          "sha256": "b51413dd0140255ba68eee0f42e10000c0a0ce301df2ad442ceeb781c5f22f96"
+          "path": "docs/reference/concept-04-city-triptych.webp",
+          "sha256": "9be1a80eddb1c71559fc049825fc4b54333a4eaff54b24e35b83bfe5b1e19e53"
         }
       ],
       "mask": null,
       "prompt": "A character turnaround sheet for a 2D game, based on the shadow figure in the reference image. The character, Unknown, is a lean humanoid shadow: a pure black silhouette with a subtle grey rim light along its edges, small glowing white eyes, a smooth bald head. Draw him without any smoke or tendrils: only the clean body silhouette, so the proportions are easy to read.\n\nShow five full-body views in one row, left to right, evenly spaced, all at the same height and scale: front, three-quarter front, side view facing right, three-quarter back, back.\n\nNeutral A-pose: standing straight, arms held slightly away from the body, legs slightly apart.\n\nOrthographic view with no perspective distortion, no ground shadow and no scenery. Transparent background.\n\nThe same style as the reference: crisp silhouette edges and an ink-wash texture. No text, labels, watermark or border.",
       "files": [
         {
-          "file": "IMG-0004-v1.png",
-          "sha256": "063530e62a44b0773c557a3951e266cfd3dd088bd87945a7864e9034e26483d4",
-          "mediaType": "image/png"
+          "file": "IMG-0004-v1.webp",
+          "sha256": "6a63bd4584d5d1db2dba7a74e61a9ee5e0896118e3d1ec0cf617aeb6b5167f62",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0004-v2.png",
-          "sha256": "b0ae5cb31bac98e1c291e0a7d70553cd738f10aa8120ac579b606c4f7820d5b6",
-          "mediaType": "image/png"
+          "file": "IMG-0004-v2.webp",
+          "sha256": "a935e7c2da0a6a9db066976a96dc78605fc644e758bc3995abfc6b08eed4f976",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -109,22 +117,30 @@
       "background": "transparent",
       "references": [
         {
-          "path": "docs/reference/concept-04-city-triptych.png",
-          "sha256": "b51413dd0140255ba68eee0f42e10000c0a0ce301df2ad442ceeb781c5f22f96"
+          "path": "docs/reference/concept-04-city-triptych.webp",
+          "sha256": "9be1a80eddb1c71559fc049825fc4b54333a4eaff54b24e35b83bfe5b1e19e53"
         }
       ],
       "mask": null,
       "prompt": "A character turnaround sheet for a 2D game, based on the shadow figure in the reference image. The character, Unknown, is a thin, wiry humanoid shadow, almost gaunt: long limbs, narrow shoulders, a slim waist and almost no visible muscle definition, so he reads as a thin shadow rather than an athlete. He is a pure black silhouette with a subtle grey rim light along his edges, small glowing white eyes, a smooth bald head. Draw him without any smoke or tendrils: only the clean body silhouette, so the proportions are easy to read.\n\nShow five full-body views in one row, left to right, evenly spaced, all at the same height and scale: front, three-quarter front, side view facing right, three-quarter back, back.\n\nNeutral A-pose: standing straight, arms held slightly away from the body, legs slightly apart.\n\nOrthographic view with no perspective distortion, no ground shadow and no scenery. Transparent background.\n\nThe same style as the reference: crisp silhouette edges and an ink-wash texture. No text, labels, watermark or border.",
       "files": [
         {
-          "file": "IMG-0004-v3.png",
-          "sha256": "37edc824eb7a001c54417a182649e0a03a821ae09f0f02b17693c78116d47294",
-          "mediaType": "image/png"
+          "file": "IMG-0004-v3.webp",
+          "sha256": "4118e612ebe4859dd3af3a0d078ae87fbe16ab2b925082cb5bb8eaae90d8fcbe",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0004-v4.png",
-          "sha256": "9bafd2aefd0764f4f779a21f972906be04b5b9128ada170b20708c085f1e6e8c",
-          "mediaType": "image/png"
+          "file": "IMG-0004-v4.webp",
+          "sha256": "39240bbc19f9afa6333b7bb59d8abd479e7af54f9816c14df59604c04256a417",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

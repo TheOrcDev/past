@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0079/IMG-0079-v1.png",
-          "sha256": "e369aabb251916c0bd655c31104dfcb4f1ce007a947b8527b471aa6ee63d1cf4"
+          "path": "art-source/raw/IMG-0079/IMG-0079-v1.webp",
+          "sha256": "51b3706383adf9118615aa96d39daedbf7728da47dbba9d5eba025ba4c33ef79"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the patients' chart pinned to the board from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: a large ruled paper chart fills the frame: many rows, columns of small tick marks and squiggles for pulse and breath, and a wide first column headed for names which is completely empty all the way down. A pencil on a string.\n\nOnly tick marks and small squiggles; no readable words or numbers. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0103-v1.png",
-          "sha256": "c4494d4a154f2b18a1d56ca5b20b729f0e65695382008df0a924bdcfb7e2d896",
-          "mediaType": "image/png"
+          "file": "IMG-0103-v1.webp",
+          "sha256": "5d2a6b43324d7ccfdc8a3663b3b279d123bea9bc5d22ca1705058c3c82b449ec",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0103-v2.png",
-          "sha256": "602d8924387cdeeb1c93cc6418eca3005e16eeef7284447c94be9c75c5403bc0",
-          "mediaType": "image/png"
+          "file": "IMG-0103-v2.webp",
+          "sha256": "99d0d819487e52f26e7fcd1d499c322aaadefad077dd23a1734a22937d6a6e10",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque images using the reference and your exact prompt.",
+            "I\u2019ll generate two wide, opaque images using the reference and your exact prompt.",
             "DONE."
           ]
         }

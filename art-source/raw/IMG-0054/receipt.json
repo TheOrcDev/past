@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0034/IMG-0034-v2.png",
-          "sha256": "791bd2bdb60ebaa8cd680ada7dd4b3f607abbc77710807a56d2674378029c699"
+          "path": "art-source/raw/IMG-0034/IMG-0034-v2.webp",
+          "sha256": "f2c84744593f95f457428b6e555a6f5923ce74fb6bda4e81b63bf122e6e686ae"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the wall of scratched tally marks from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: a stretch of old plaster wall fills the frame, covered edge to edge in thousands of hand-scratched tally marks in neat groups of five (four strokes crossed by a fifth), row upon row. Near the bottom right, the very last group is unfinished: only four strokes, with an empty space for the fifth. Cold moonlight rakes across the scratches.\n\nNo letters, words or numbers anywhere: only tally strokes. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0054-v1.png",
-          "sha256": "9da1c91545adee16d9819b3edbe9c87019f0bc0755bb9a6390f98783e2f84cff",
-          "mediaType": "image/png"
+          "file": "IMG-0054-v1.webp",
+          "sha256": "752e74e7459cdab201f3206a67f6c95d82087bbf5a8df93c54074687ac5d683c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0054-v2.png",
-          "sha256": "aacc654baea5da6308ed008aa2e1709bfd066bb16ed5d5e6c021ff84206db9ce",
-          "mediaType": "image/png"
+          "file": "IMG-0054-v2.webp",
+          "sha256": "2d6a7126a78e5bfe0f514887afc496a663b8f738343861fb8c67cef392e8f123",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque images using the reference and your exact prompt.",
+            "I\u2019ll generate two wide, opaque images using the reference and your exact prompt.",
             "DONE."
           ]
         }

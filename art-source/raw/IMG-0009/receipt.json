@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0006/IMG-0006-v1.png",
-          "sha256": "3503a9275ce3a14b27c173c2320bf3c8fe5660c9c91917fe7ca42dca9fbf8b45"
+          "path": "art-source/raw/IMG-0006/IMG-0006-v1.webp",
+          "sha256": "44c8391a63a929e815a606844b065534c911ebcf3a210bc35bf97fcf60fcb9d6"
         }
       ],
       "mask": null,
       "prompt": "Paint a new scene in exactly the same monochrome greyscale ink-wash gothic style as the reference image: a quiet corner of the same old cemetery at night under a pale moon, seen from eye level, slightly above, for a point-and-click adventure game.\n\nComposition: in the middle ground, a little left of centre, a single weathered upright gravestone stands at the head of a sunken, overgrown grave. The stone is tall and arched, broken off at one upper corner, cracked across its face and half covered in moss; nothing on it can be read from this distance. A small worn dove is carved at the top of the arch. Around and behind it: leaning tombstones, a rusted iron fence, a stone angel with lowered head, a mausoleum, bare twisted trees, and far away the cathedral city's spires dissolving into fog.\n\nThe lower third of the image is open, walkable ground: a cracked flagstone path enters from the left edge, passes in front of the grave and leaves at the right edge towards the distant city, with damp earth and low dead grass on either side. That ground is lit by pale moonlight with drifting fog behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0009-v1.png",
-          "sha256": "be0e6249443af830ba43d309003853e8571c8f80fce259d77009fd052e5bc97c",
-          "mediaType": "image/png"
+          "file": "IMG-0009-v1.webp",
+          "sha256": "33abbc15de76abde2178d073d379d3f9762670826fb3729f32b99f2de4bdd818",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0009-v2.png",
-          "sha256": "3ce635affaa4a6bd8660b4142f596b5b549a5a0cd19e1dcebc8e36cf806c6c28",
-          "mediaType": "image/png"
+          "file": "IMG-0009-v2.webp",
+          "sha256": "ef78284936648f09d3fd85789b3f1f7f162e5c9406f519755742f166b4342c34",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

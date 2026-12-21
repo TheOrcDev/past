@@ -1,6 +1,6 @@
 {
   "display_name": "Behind the clock face",
-  "now": "art-source/raw/IMG-0042/IMG-0042-v1.png",
+  "now": "art-source/raw/IMG-0042/IMG-0042-v1.webp",
   "walk": [
     [
       460,
@@ -150,5 +150,5 @@
     "aim": 200
   },
   "id": "clock_face",
-  "then": "art-source/raw/IMG-0052/IMG-0052-v1.png"
+  "then": "art-source/raw/IMG-0052/IMG-0052-v1.webp"
 }

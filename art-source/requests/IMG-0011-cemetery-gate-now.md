@@ -31,7 +31,7 @@ in the earth beside them.
   "quality": "high",
   "n": 3,
   "background": "opaque",
-  "references": ["art-source/raw/IMG-0009/IMG-0009-v1.png"],
+  "references": ["art-source/raw/IMG-0009/IMG-0009-v1.webp"],
   "mask": null
 }
 ```
@@ -80,7 +80,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T21:39Z | IMG-0011-v1.png, IMG-0011-v2.png, IMG-0011-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T21:39Z | IMG-0011-v1.webp, IMG-0011-v2.webp, IMG-0011-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

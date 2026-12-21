@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0017/IMG-0017-v3.png",
-          "sha256": "a66436e3476179ff8d3fa127202b2a2a4309e0f2788e15d1229c22a60d564b2a"
+          "path": "art-source/raw/IMG-0017/IMG-0017-v3.webp",
+          "sha256": "51b7903026405ea7f649d11289caea651978b2dfb39ffb551027ffff2218016b"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the open hymn book on the music stand from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: the two open pages of a small old hymn book fill the frame, lit by a shaft of moonlight: printed staves of music, and down both outer margins dozens of tiny handwritten names in a neat, slanting woman's hand, too small to read individually. A frayed ribbon bookmark lies across the gutter.\n\nAt the top of the left page, one printed line, exactly:\nREMEMBER US\n\nAll the handwritten names in the margins are tiny and illegible. No other readable text. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0026-v1.png",
-          "sha256": "10b1463d6dc0a6342ff253fcf858e57b9f0fffbc2759f9d6299b9fb3d290e98a",
-          "mediaType": "image/png"
+          "file": "IMG-0026-v1.webp",
+          "sha256": "11aea4abb145564cf4c50000618db10a488bbefbcad8b898ff9e5761a978a979",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0026-v2.png",
-          "sha256": "4a59c37c9e015929a6940445af3e563e9589e48cee8453cd43b1d509d92d0021",
-          "mediaType": "image/png"
+          "file": "IMG-0026-v2.webp",
+          "sha256": "23d04977aa1eec5aa851793a5a1af526101ce0440645af933a7b94bcf1292387",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0026-v3.png",
-          "sha256": "4911ca33dedb4142e1ac1d96fdf7873e23e25668387fe503892e003d785fb72f",
-          "mediaType": "image/png"
+          "file": "IMG-0026-v3.webp",
+          "sha256": "84ae012b6eafbe5fdf1f35f4057d4a990ef94ae024b778ddba1faa6bcc5e1cc8",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the attached reference and your exact prompt.",
-            "Two images are complete. I’m generating the third with the same prompt and reference.",
+            "I\u2019ll generate three wide, opaque images using the attached reference and your exact prompt.",
+            "Two images are complete. I\u2019m generating the third with the same prompt and reference.",
             "DONE."
           ]
         }

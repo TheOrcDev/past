@@ -1,11 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/market_square/market_square.gd" id="1_g6pqb"]
-[ext_resource type="Texture2D" path="res://content/rooms/market_square/art/bg_now.png" id="2_hoime"]
+[ext_resource type="Texture2D" path="res://content/rooms/market_square/art/bg_now.webp" id="2_hoime"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_pmv8n"]
 [ext_resource type="Texture2D" path="res://content/rooms/market_square/art/depth_now.png" id="4_mkjgr"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_l0oxh"]
-[ext_resource type="Texture2D" path="res://content/rooms/market_square/art/bg_then.png" id="6_qug1n"]
+[ext_resource type="Texture2D" path="res://content/rooms/market_square/art/bg_then.webp" id="6_qug1n"]
 [ext_resource type="Script" path="res://src/systems/effects/dust_motes.gd" id="7_2e60f"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="8_qh3tf"]
 [ext_resource type="Script" path="res://src/core/exit.gd" id="9_rx401"]

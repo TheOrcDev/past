@@ -1,6 +1,6 @@
 {
   "display_name": "Flooded stair",
-  "now": "art-source/raw/IMG-0073/IMG-0073-v3.png",
+  "now": "art-source/raw/IMG-0073/IMG-0073-v3.webp",
   "walk": [
     [
       620,
@@ -205,5 +205,5 @@
     "aim": 200
   },
   "id": "flooded_stair",
-  "then": "art-source/raw/IMG-0088/IMG-0088-v2.png"
+  "then": "art-source/raw/IMG-0088/IMG-0088-v2.webp"
 }

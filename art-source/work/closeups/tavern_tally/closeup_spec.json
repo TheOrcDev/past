@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/tavern_tally/art/bg.png",
+  "background": "res://content/closeups/tavern_tally/art/bg.webp",
   "hotspots": [
     {
       "id": "sums",

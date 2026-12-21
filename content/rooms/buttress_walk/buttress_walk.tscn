@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/buttress_walk/buttress_walk.gd" id="1_6ouh4"]
-[ext_resource type="Texture2D" path="res://content/rooms/buttress_walk/art/bg_now.png" id="2_mqtbk"]
+[ext_resource type="Texture2D" path="res://content/rooms/buttress_walk/art/bg_now.webp" id="2_mqtbk"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_ecr7x"]
 [ext_resource type="Texture2D" path="res://content/rooms/buttress_walk/art/depth_now.png" id="4_762ec"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_hdpsk"]

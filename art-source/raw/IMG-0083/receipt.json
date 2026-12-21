@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         },
         {
-          "path": "art-source/raw/IMG-0062/IMG-0062-v1.png",
-          "sha256": "ed051eeb78e48107feb34bb73402af5139a6dcfd4f62b8f13d063ba93a70ac95"
+          "path": "art-source/raw/IMG-0062/IMG-0062-v1.webp",
+          "sha256": "a88daed730eb776cd03b32c84443ace04a2387c2cecf0c9e1054d6f04aa09366"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the inside of an old stone valve house at the head of an aqueduct, at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Water roars somewhere below through an iron grating in the floor. In the centre, a great iron valve wheel on a massive pipe, its spokes chained together and padlocked with a heavy lock. On the right, an old maintenance desk with a lamp and ledgers. On the left, the iron-bound door, ajar. A round window high up shows the moon.\n\nThe lower third of the image is open, walkable ground: the stone floor around the grating runs across the lower third. It is lit by moonlight from the round window with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0083-v1.png",
-          "sha256": "5f8c81dbd9f020bdda30ab7b22c838404aec8506d73207b566a62dea7f606424",
-          "mediaType": "image/png"
+          "file": "IMG-0083-v1.webp",
+          "sha256": "6f994603b1abc280beeb84d312b3fdb5560253ef56e7091d2ad6cbc9ef1f8d57",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0083-v2.png",
-          "sha256": "c9b4f2dbdf6743f6b175e67ffef7e05a7796eb2586c865def4ad9563b4addfc6",
-          "mediaType": "image/png"
+          "file": "IMG-0083-v2.webp",
+          "sha256": "9389bc91ca69377012aa3a79c1d8029673cb05742df3437582f10fcab3617797",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0083-v3.png",
-          "sha256": "78dfae49e5478da0031b3e2814873171f757a0c81d6635de01ec11e3d6d8c299",
-          "mediaType": "image/png"
+          "file": "IMG-0083-v3.webp",
+          "sha256": "e37d3fb7b9a08cd17464f4f2d734668de711fcfa5996e93b6131102eed5f1f97",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,8 +82,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using both references and your prompt exactly as written.",
-            "Two images are complete. I’m generating the third with the same prompt and references.",
+            "I\u2019ll generate three wide, opaque images using both references and your prompt exactly as written.",
+            "Two images are complete. I\u2019m generating the third with the same prompt and references.",
             "DONE."
           ]
         }

@@ -1,6 +1,6 @@
 {
   "display_name": "Cathedral square",
-  "now": "art-source/raw/IMG-0027/IMG-0027-v1.png",
+  "now": "art-source/raw/IMG-0027/IMG-0027-v1.webp",
   "walk": [
     [
       180,
@@ -305,5 +305,5 @@
     "aim": 225
   },
   "id": "cathedral_parvis",
-  "then": "art-source/raw/IMG-0044/IMG-0044-v1.png"
+  "then": "art-source/raw/IMG-0044/IMG-0044-v1.webp"
 }

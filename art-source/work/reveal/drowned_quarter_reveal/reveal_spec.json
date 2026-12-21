@@ -1,7 +1,7 @@
 {
   "rings": [
     {
-      "texture": "res://content/cutscenes/drowned_quarter_reveal/art/ring0.png",
+      "texture": "res://content/cutscenes/drowned_quarter_reveal/art/ring0.webp",
       "position": [
         0.0,
         0.0
@@ -9,7 +9,7 @@
       "scale": 1.0
     },
     {
-      "texture": "res://content/cutscenes/drowned_quarter_reveal/art/ring1.png",
+      "texture": "res://content/cutscenes/drowned_quarter_reveal/art/ring1.webp",
       "position": [
         132.0,
         536.0
@@ -17,7 +17,7 @@
       "scale": 0.5
     },
     {
-      "texture": "res://content/cutscenes/drowned_quarter_reveal/art/ring2.png",
+      "texture": "res://content/cutscenes/drowned_quarter_reveal/art/ring2.webp",
       "position": [
         516.0,
         724.0

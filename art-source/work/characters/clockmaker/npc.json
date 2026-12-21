@@ -1,5 +1,5 @@
 {
-  "id": "clockmaker", "speaker": "Clockmaker", "painting": "art-source/raw/IMG-0031/IMG-0031-v1.png",
+  "id": "clockmaker", "speaker": "Clockmaker", "painting": "art-source/raw/IMG-0031/IMG-0031-v1.webp",
   "height": 420, "feet": [500, 1515], "speech": [600, 0], "subtitle_color": [0.85, 0.8, 0.95], "grid": 28,
   "aliases": ["Hesper"],
   "bones": [

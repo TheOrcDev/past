@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0113/IMG-0113-v2.png",
-          "sha256": "cd02f162e3f1de16c480d337aae37cb890a3d6b1ff21bdd0a89d41c4e78f87c0"
+          "path": "art-source/raw/IMG-0113/IMG-0113-v2.webp",
+          "sha256": "c8e09b6abf6bf70980dfe3b426adf2fb710105a291f8bb2b69fbb50436224fdf"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the narrow door, the standing desk, the wall of pigeonholes, the round vault door with its dials, the window and the floor. Only change the time and the condition.\n\nRestore the same chamber to how it looked decades earlier, on the day a new clerk started work, in full rich warm color, as a painterly gothic matte painting: the chamber freshly built and gleaming: polished brass dials on the vault door, the pigeonholes empty and new, a new standing desk with a vase of flowers and a fresh ledger, lamps lit warm, morning sunlight through the window. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0132-v1.png",
-          "sha256": "631638c91f038cc3c7096a06a760b862bb0128b44e054e54014a370e4e65ba3f",
-          "mediaType": "image/png"
+          "file": "IMG-0132-v1.webp",
+          "sha256": "21ad50b0e80b349a34402fdf6a74b4b8915d7c9cefb24c20f3cec1d3a875f06c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0132-v2.png",
-          "sha256": "ebd054dc0524e79f2f4563a6abfc3d903d1bf7f173efe58c53cc0958cceaa2cb",
-          "mediaType": "image/png"
+          "file": "IMG-0132-v2.webp",
+          "sha256": "ef2c4d7b3ec9b2dcdf925c2fe8058d7c1739707934f1e5a85136d8a43234672d",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using your exact prompt and the attached image.",
+            "I\u2019ll generate two edits using your exact prompt and the attached image.",
             "DONE."
           ]
         }

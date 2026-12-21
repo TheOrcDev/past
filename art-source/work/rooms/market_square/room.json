@@ -1,6 +1,6 @@
 {
   "display_name": "Market square",
-  "now": "art-source/raw/IMG-0035/IMG-0035-v1.png",
+  "now": "art-source/raw/IMG-0035/IMG-0035-v1.webp",
   "walk": [
     [
       100,
@@ -300,5 +300,5 @@
     "aim": 225
   },
   "id": "market_square",
-  "then": "art-source/raw/IMG-0049/IMG-0049-v1.png"
+  "then": "art-source/raw/IMG-0049/IMG-0049-v1.webp"
 }

@@ -27,7 +27,7 @@ Sunburst.
   "quality": "medium",
   "n": 2,
   "background": "opaque",
-  "references": ["docs/reference/concept-02-cathedral-now.png"],
+  "references": ["docs/reference/concept-02-cathedral-now.webp"],
   "mask": null
 }
 ```
@@ -77,7 +77,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-10T08:10Z | IMG-0001-v1.png, IMG-0001-v2.png | openai/gpt-image-2.5-flare | 2560x1440 / medium | 0.056 |
+| 1 | 2026-10-10T08:10Z | IMG-0001-v1.webp, IMG-0001-v2.webp | openai/gpt-image-2.5-flare | 2560x1440 / medium | 0.056 |
 
 ## Review
 
@@ -86,4 +86,4 @@ Filled in by Claude and the operator.
 | Round | Date (UTC) | Verdict | Notes |
 |---|---|---|---|
 | 1 | 2026-10-10T08:13Z | Waiting for operator approval. Claude recommends **v1** as the cathedral style key. | Both variants pass the checks. Zoomed in: no figures. Clear walkable floor across the bottom; the band behind the head averages 93/255 luminance and the floor 82/255. The statue is rim-lit at the left, and the altar and rose window are intact. v1 has the most open floor and the palest fog band. Saturation is 4%; `grade` will make it pure grey. |
-| 1 | 2026-10-10T08:44Z | **accepted: v1** | The operator approved v1 as the cathedral area's style key, copied to `art-source/style/cathedral-nave-now-style-key.png`. |
+| 1 | 2026-10-10T08:44Z | **accepted: v1** | The operator approved v1 as the cathedral area's style key, copied to `art-source/style/cathedral-nave-now-style-key.webp`. |

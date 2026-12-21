@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0076/IMG-0076-v1.png",
-          "sha256": "eed07b7cd93688097588f206c209b313576a31529c8d58fc483329cd27540963"
+          "path": "art-source/raw/IMG-0076/IMG-0076-v1.webp",
+          "sha256": "bed452a152a0caa2dd70243683f4b07580ac11139afa0081d19408516b67852c"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the steps, the washboard and basket, the lines of washing, the houses, the trees, the path and the mooring post. Only change the time and the condition.\n\nRestore the same steps to how it looked decades earlier, on a sunny washing day, in full rich warm color, as a painterly gothic matte painting: the steps lead down to a clear shallow river at its normal level, laundry in bright reds, blues and whites on the lines, the trees green and leafy, the path dry and flowered, a cheerful blue sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0093-v1.png",
-          "sha256": "8dcabffb65fbce57619c1088594b5454cab1f9a20dfa369686691b9483afbb3e",
-          "mediaType": "image/png"
+          "file": "IMG-0093-v1.webp",
+          "sha256": "cf4778f9cd05c87f8683d9768f0bb0dbe46c7b3d6f794a1f5e238f11aa594aa7",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0093-v2.png",
-          "sha256": "5f5067da818993b1fff2a72c1659b65e18f6d514b935c9b3672fd2dc95a0ead8",
-          "mediaType": "image/png"
+          "file": "IMG-0093-v2.webp",
+          "sha256": "e45ef02db878032f4f53c50baec2b4a79cd01751ee856edaf51975b589696160",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using your prompt exactly as written.",
+            "I\u2019ll generate two edits using your prompt exactly as written.",
             "DONE."
           ]
         }

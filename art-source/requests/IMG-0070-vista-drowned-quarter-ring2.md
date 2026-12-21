@@ -25,7 +25,7 @@ Ring 2 of `drowned_quarter_reveal`: the centre of ring 1 repainted with twice th
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/work/reveal/drowned_quarter_reveal/ring2_source.png"
+    "art-source/work/reveal/drowned_quarter_reveal/ring2_source.webp"
   ],
   "mask": null
 }
@@ -64,7 +64,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T00:06Z | IMG-0070-v1.png, IMG-0070-v2.png | openai/gpt-image-2.5-sunburst | 3072x1072 / high | 0.091 |
+| 1 | 2026-10-12T00:06Z | IMG-0070-v1.webp, IMG-0070-v2.webp | openai/gpt-image-2.5-sunburst | 3072x1072 / high | 0.091 |
 
 ## Review
 

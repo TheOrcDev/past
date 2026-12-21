@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0075/IMG-0075-v1.png",
-          "sha256": "8414c115e60182f6570bfa4578557456b208025389d4f16b54a4af73a3c11b97"
+          "path": "art-source/raw/IMG-0075/IMG-0075-v1.webp",
+          "sha256": "11ee966d938163d3de60cb13e8726e259c68a6f182a895e5860be73bb6f5df8c"
         }
       ],
       "mask": null,
-      "prompt": "Edit this image in place. Keep absolutely everything exactly the same — composition, every shape, value, texture, fog and light — and remove only the wooden crate floating in the water, filling where it was with what would naturally be behind it, in the same monochrome greyscale ink-wash style. No other change. No people, text or border.",
+      "prompt": "Edit this image in place. Keep absolutely everything exactly the same \u2014 composition, every shape, value, texture, fog and light \u2014 and remove only the wooden crate floating in the water, filling where it was with what would naturally be behind it, in the same monochrome greyscale ink-wash style. No other change. No people, text or border.",
       "files": [
         {
-          "file": "IMG-0095-v1.png",
-          "sha256": "b4ad0a152d7034e9230061fbe93910228ada96a05f9769fc6bdb6d8a6fdd41e2",
-          "mediaType": "image/png"
+          "file": "IMG-0095-v1.webp",
+          "sha256": "64fd239c4f9bd6bef4bcc230bc424c93301eb92b306005a28ce36e467f464301",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0095-v2.png",
-          "sha256": "c055e3ea8c1ac731923ed1acd8e111341c2cbd5f765a55ea7a40aaaf17e468e2",
-          "mediaType": "image/png"
+          "file": "IMG-0095-v2.webp",
+          "sha256": "1366fdcd1db129e595fa968c8cfa7fa324aea433b79473a7b9f75892fcdc5298",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using your exact prompt and the attached image.",
+            "I\u2019ll generate two edits using your exact prompt and the attached image.",
             "DONE."
           ]
         }

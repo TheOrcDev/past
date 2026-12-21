@@ -9,8 +9,8 @@
     "n": 2,
     "date": "2026-10-10T08:10:09.931Z",
     "files": [
-      "IMG-0001-v1.png",
-      "IMG-0001-v2.png"
+      "IMG-0001-v1.webp",
+      "IMG-0001-v2.webp"
     ],
     "inputTokens": 3578,
     "outputTokens": 956,
@@ -27,8 +27,8 @@
     "n": 2,
     "date": "2026-10-10T08:11:26.474Z",
     "files": [
-      "IMG-0002-v1.png",
-      "IMG-0002-v2.png"
+      "IMG-0002-v1.webp",
+      "IMG-0002-v2.webp"
     ],
     "inputTokens": 3578,
     "outputTokens": 956,
@@ -45,8 +45,8 @@
     "n": 2,
     "date": "2026-10-10T08:11:54.510Z",
     "files": [
-      "IMG-0003-v1.png",
-      "IMG-0003-v2.png"
+      "IMG-0003-v1.webp",
+      "IMG-0003-v2.webp"
     ],
     "inputTokens": 3422,
     "outputTokens": 494,
@@ -63,8 +63,8 @@
     "n": 2,
     "date": "2026-10-10T08:12:10.901Z",
     "files": [
-      "IMG-0004-v1.png",
-      "IMG-0004-v2.png"
+      "IMG-0004-v1.webp",
+      "IMG-0004-v2.webp"
     ],
     "inputTokens": 3420,
     "outputTokens": 494,
@@ -81,8 +81,8 @@
     "n": 2,
     "date": "2026-10-10T08:44:20.544Z",
     "files": [
-      "IMG-0003-v3.png",
-      "IMG-0003-v4.png"
+      "IMG-0003-v3.webp",
+      "IMG-0003-v4.webp"
     ],
     "inputTokens": 3496,
     "outputTokens": 494,
@@ -99,8 +99,8 @@
     "n": 2,
     "date": "2026-10-10T08:44:36.103Z",
     "files": [
-      "IMG-0004-v3.png",
-      "IMG-0004-v4.png"
+      "IMG-0004-v3.webp",
+      "IMG-0004-v4.webp"
     ],
     "inputTokens": 3494,
     "outputTokens": 494,
@@ -117,8 +117,8 @@
     "n": 2,
     "date": "2026-10-10T08:45:14.279Z",
     "files": [
-      "IMG-0005-v1.png",
-      "IMG-0005-v2.png"
+      "IMG-0005-v1.webp",
+      "IMG-0005-v2.webp"
     ],
     "inputTokens": 6544,
     "outputTokens": 956,
@@ -135,8 +135,8 @@
     "n": 2,
     "date": "2026-10-10T08:47:09.248Z",
     "files": [
-      "IMG-0006-v1.png",
-      "IMG-0006-v2.png"
+      "IMG-0006-v1.webp",
+      "IMG-0006-v2.webp"
     ],
     "inputTokens": 3300,
     "outputTokens": 509,
@@ -153,8 +153,8 @@
     "n": 2,
     "date": "2026-10-10T09:05:45.292Z",
     "files": [
-      "IMG-0007-v1.png",
-      "IMG-0007-v2.png"
+      "IMG-0007-v1.webp",
+      "IMG-0007-v2.webp"
     ],
     "inputTokens": 1932,
     "outputTokens": 509,
@@ -171,8 +171,8 @@
     "n": 2,
     "date": "2026-10-10T09:06:47.206Z",
     "files": [
-      "IMG-0008-v1.png",
-      "IMG-0008-v2.png"
+      "IMG-0008-v1.webp",
+      "IMG-0008-v2.webp"
     ],
     "inputTokens": 1932,
     "outputTokens": 509,
@@ -189,8 +189,8 @@
     "n": 2,
     "date": "2026-10-10T20:21:48.771Z",
     "files": [
-      "IMG-0009-v1.png",
-      "IMG-0009-v2.png"
+      "IMG-0009-v1.webp",
+      "IMG-0009-v2.webp"
     ],
     "inputTokens": 3658,
     "outputTokens": 956,
@@ -207,8 +207,8 @@
     "n": 2,
     "date": "2026-10-10T20:22:54.962Z",
     "files": [
-      "IMG-0010-v1.png",
-      "IMG-0010-v2.png"
+      "IMG-0010-v1.webp",
+      "IMG-0010-v2.webp"
     ],
     "inputTokens": 3446,
     "outputTokens": 956,
@@ -225,9 +225,9 @@
     "n": 3,
     "date": "2026-10-11T21:39:08.626Z",
     "files": [
-      "IMG-0011-v1.png",
-      "IMG-0011-v2.png",
-      "IMG-0011-v3.png"
+      "IMG-0011-v1.webp",
+      "IMG-0011-v2.webp",
+      "IMG-0011-v3.webp"
     ],
     "inputTokens": 106357,
     "outputTokens": 697,
@@ -244,8 +244,8 @@
     "n": 2,
     "date": "2026-10-11T21:41:41.690Z",
     "files": [
-      "IMG-0012-v1.png",
-      "IMG-0012-v2.png"
+      "IMG-0012-v1.webp",
+      "IMG-0012-v2.webp"
     ],
     "inputTokens": 148332,
     "outputTokens": 678,
@@ -262,9 +262,9 @@
     "n": 3,
     "date": "2026-10-11T21:54:23.042Z",
     "files": [
-      "IMG-0013-v1.png",
-      "IMG-0013-v2.png",
-      "IMG-0013-v3.png"
+      "IMG-0013-v1.webp",
+      "IMG-0013-v2.webp",
+      "IMG-0013-v3.webp"
     ],
     "inputTokens": 132717,
     "outputTokens": 712,
@@ -281,9 +281,9 @@
     "n": 3,
     "date": "2026-10-11T22:03:43.295Z",
     "files": [
-      "IMG-0014-v1.png",
-      "IMG-0014-v2.png",
-      "IMG-0014-v3.png"
+      "IMG-0014-v1.webp",
+      "IMG-0014-v2.webp",
+      "IMG-0014-v3.webp"
     ],
     "inputTokens": 215836,
     "outputTokens": 1413,
@@ -300,9 +300,9 @@
     "n": 3,
     "date": "2026-10-11T22:03:43.295Z",
     "files": [
-      "IMG-0017-v1.png",
-      "IMG-0017-v2.png",
-      "IMG-0017-v3.png"
+      "IMG-0017-v1.webp",
+      "IMG-0017-v2.webp",
+      "IMG-0017-v3.webp"
     ],
     "inputTokens": 184773,
     "outputTokens": 1562,
@@ -319,9 +319,9 @@
     "n": 3,
     "date": "2026-10-11T22:05:27.928Z",
     "files": [
-      "IMG-0018-v1.png",
-      "IMG-0018-v2.png",
-      "IMG-0018-v3.png"
+      "IMG-0018-v1.webp",
+      "IMG-0018-v2.webp",
+      "IMG-0018-v3.webp"
     ],
     "inputTokens": 266908,
     "outputTokens": 1507,
@@ -338,9 +338,9 @@
     "n": 3,
     "date": "2026-10-11T22:05:20.101Z",
     "files": [
-      "IMG-0015-v1.png",
-      "IMG-0015-v2.png",
-      "IMG-0015-v3.png"
+      "IMG-0015-v1.webp",
+      "IMG-0015-v2.webp",
+      "IMG-0015-v3.webp"
     ],
     "inputTokens": 106153,
     "outputTokens": 618,
@@ -357,8 +357,8 @@
     "n": 2,
     "date": "2026-10-11T22:06:37.543Z",
     "files": [
-      "IMG-0019-v1.png",
-      "IMG-0019-v2.png"
+      "IMG-0019-v1.webp",
+      "IMG-0019-v2.webp"
     ],
     "inputTokens": 146934,
     "outputTokens": 892,
@@ -375,9 +375,9 @@
     "n": 3,
     "date": "2026-10-11T22:06:54.175Z",
     "files": [
-      "IMG-0016-v1.png",
-      "IMG-0016-v2.png",
-      "IMG-0016-v3.png"
+      "IMG-0016-v1.webp",
+      "IMG-0016-v2.webp",
+      "IMG-0016-v3.webp"
     ],
     "inputTokens": 127939,
     "outputTokens": 708,
@@ -394,8 +394,8 @@
     "n": 2,
     "date": "2026-10-11T22:09:23.720Z",
     "files": [
-      "IMG-0020-v1.png",
-      "IMG-0020-v2.png"
+      "IMG-0020-v1.webp",
+      "IMG-0020-v2.webp"
     ],
     "inputTokens": 73380,
     "outputTokens": 657,
@@ -412,9 +412,9 @@
     "n": 3,
     "date": "2026-10-11T22:09:23.727Z",
     "files": [
-      "IMG-0024-v1.png",
-      "IMG-0024-v2.png",
-      "IMG-0024-v3.png"
+      "IMG-0024-v1.webp",
+      "IMG-0024-v2.webp",
+      "IMG-0024-v3.webp"
     ],
     "inputTokens": 147630,
     "outputTokens": 705,
@@ -431,8 +431,8 @@
     "n": 2,
     "date": "2026-10-11T22:11:23.536Z",
     "files": [
-      "IMG-0025-v1.png",
-      "IMG-0025-v2.png"
+      "IMG-0025-v1.webp",
+      "IMG-0025-v2.webp"
     ],
     "inputTokens": 262713,
     "outputTokens": 925,
@@ -449,8 +449,8 @@
     "n": 2,
     "date": "2026-10-11T22:10:53.701Z",
     "files": [
-      "IMG-0021-v1.png",
-      "IMG-0021-v2.png"
+      "IMG-0021-v1.webp",
+      "IMG-0021-v2.webp"
     ],
     "inputTokens": 75714,
     "outputTokens": 639,
@@ -467,8 +467,8 @@
     "n": 2,
     "date": "2026-10-11T22:12:16.646Z",
     "files": [
-      "IMG-0022-v1.png",
-      "IMG-0022-v2.png"
+      "IMG-0022-v1.webp",
+      "IMG-0022-v2.webp"
     ],
     "inputTokens": 73506,
     "outputTokens": 698,
@@ -485,9 +485,9 @@
     "n": 3,
     "date": "2026-10-11T22:12:06.809Z",
     "files": [
-      "IMG-0026-v1.png",
-      "IMG-0026-v2.png",
-      "IMG-0026-v3.png"
+      "IMG-0026-v1.webp",
+      "IMG-0026-v2.webp",
+      "IMG-0026-v3.webp"
     ],
     "inputTokens": 105150,
     "outputTokens": 715,
@@ -504,8 +504,8 @@
     "n": 2,
     "date": "2026-10-11T22:13:40.261Z",
     "files": [
-      "IMG-0023-v1.png",
-      "IMG-0023-v2.png"
+      "IMG-0023-v1.webp",
+      "IMG-0023-v2.webp"
     ],
     "inputTokens": 167093,
     "outputTokens": 933,
@@ -522,9 +522,9 @@
     "n": 3,
     "date": "2026-10-11T22:51:27.556Z",
     "files": [
-      "IMG-0027-v1.png",
-      "IMG-0027-v2.png",
-      "IMG-0027-v3.png"
+      "IMG-0027-v1.webp",
+      "IMG-0027-v2.webp",
+      "IMG-0027-v3.webp"
     ],
     "inputTokens": 107092,
     "outputTokens": 1327,
@@ -541,9 +541,9 @@
     "n": 3,
     "date": "2026-10-11T22:51:27.546Z",
     "files": [
-      "IMG-0028-v1.png",
-      "IMG-0028-v2.png",
-      "IMG-0028-v3.png"
+      "IMG-0028-v1.webp",
+      "IMG-0028-v2.webp",
+      "IMG-0028-v3.webp"
     ],
     "inputTokens": 105778,
     "outputTokens": 1160,
@@ -560,9 +560,9 @@
     "n": 3,
     "date": "2026-10-11T22:51:27.557Z",
     "files": [
-      "IMG-0030-v1.png",
-      "IMG-0030-v2.png",
-      "IMG-0030-v3.png"
+      "IMG-0030-v1.webp",
+      "IMG-0030-v2.webp",
+      "IMG-0030-v3.webp"
     ],
     "inputTokens": 105927,
     "outputTokens": 1208,
@@ -579,9 +579,9 @@
     "n": 3,
     "date": "2026-10-11T22:53:39.218Z",
     "files": [
-      "IMG-0029-v1.png",
-      "IMG-0029-v2.png",
-      "IMG-0029-v3.png"
+      "IMG-0029-v1.webp",
+      "IMG-0029-v2.webp",
+      "IMG-0029-v3.webp"
     ],
     "inputTokens": 276239,
     "outputTokens": 1496,
@@ -598,9 +598,9 @@
     "n": 3,
     "date": "2026-10-11T22:53:51.829Z",
     "files": [
-      "IMG-0031-v1.png",
-      "IMG-0031-v2.png",
-      "IMG-0031-v3.png"
+      "IMG-0031-v1.webp",
+      "IMG-0031-v2.webp",
+      "IMG-0031-v3.webp"
     ],
     "inputTokens": 199506,
     "outputTokens": 819,
@@ -617,9 +617,9 @@
     "n": 3,
     "date": "2026-10-11T22:54:37.257Z",
     "files": [
-      "IMG-0037-v1.png",
-      "IMG-0037-v2.png",
-      "IMG-0037-v3.png"
+      "IMG-0037-v1.webp",
+      "IMG-0037-v2.webp",
+      "IMG-0037-v3.webp"
     ],
     "inputTokens": 216164,
     "outputTokens": 859,
@@ -636,9 +636,9 @@
     "n": 3,
     "date": "2026-10-11T22:54:37.267Z",
     "files": [
-      "IMG-0041-v1.png",
-      "IMG-0041-v2.png",
-      "IMG-0041-v3.png"
+      "IMG-0041-v1.webp",
+      "IMG-0041-v2.webp",
+      "IMG-0041-v3.webp"
     ],
     "inputTokens": 133423,
     "outputTokens": 792,
@@ -655,9 +655,9 @@
     "n": 3,
     "date": "2026-10-11T22:54:37.260Z",
     "files": [
-      "IMG-0033-v1.png",
-      "IMG-0033-v2.png",
-      "IMG-0033-v3.png"
+      "IMG-0033-v1.webp",
+      "IMG-0033-v2.webp",
+      "IMG-0033-v3.webp"
     ],
     "inputTokens": 103618,
     "outputTokens": 1195,
@@ -674,9 +674,9 @@
     "n": 3,
     "date": "2026-10-11T22:56:05.360Z",
     "files": [
-      "IMG-0038-v1.png",
-      "IMG-0038-v2.png",
-      "IMG-0038-v3.png"
+      "IMG-0038-v1.webp",
+      "IMG-0038-v2.webp",
+      "IMG-0038-v3.webp"
     ],
     "inputTokens": 245260,
     "outputTokens": 1572,
@@ -693,8 +693,8 @@
     "n": 2,
     "date": "2026-10-11T22:55:54.739Z",
     "files": [
-      "IMG-0032-v1.png",
-      "IMG-0032-v2.png"
+      "IMG-0032-v1.webp",
+      "IMG-0032-v2.webp"
     ],
     "inputTokens": 171573,
     "outputTokens": 802,
@@ -711,9 +711,9 @@
     "n": 3,
     "date": "2026-10-11T22:56:18.309Z",
     "files": [
-      "IMG-0042-v1.png",
-      "IMG-0042-v2.png",
-      "IMG-0042-v3.png"
+      "IMG-0042-v1.webp",
+      "IMG-0042-v2.webp",
+      "IMG-0042-v3.webp"
     ],
     "inputTokens": 273069,
     "outputTokens": 1751,
@@ -730,9 +730,9 @@
     "n": 3,
     "date": "2026-10-11T22:56:33.159Z",
     "files": [
-      "IMG-0034-v1.png",
-      "IMG-0034-v2.png",
-      "IMG-0034-v3.png"
+      "IMG-0034-v1.webp",
+      "IMG-0034-v2.webp",
+      "IMG-0034-v3.webp"
     ],
     "inputTokens": 103456,
     "outputTokens": 1178,
@@ -749,9 +749,9 @@
     "n": 3,
     "date": "2026-10-11T22:57:11.756Z",
     "files": [
-      "IMG-0039-v1.png",
-      "IMG-0039-v2.png",
-      "IMG-0039-v3.png"
+      "IMG-0039-v1.webp",
+      "IMG-0039-v2.webp",
+      "IMG-0039-v3.webp"
     ],
     "inputTokens": 106577,
     "outputTokens": 1143,
@@ -768,9 +768,9 @@
     "n": 3,
     "date": "2026-10-11T22:57:23.964Z",
     "files": [
-      "IMG-0043-v1.png",
-      "IMG-0043-v2.png",
-      "IMG-0043-v3.png"
+      "IMG-0043-v1.webp",
+      "IMG-0043-v2.webp",
+      "IMG-0043-v3.webp"
     ],
     "inputTokens": 102584,
     "outputTokens": 560,
@@ -787,8 +787,8 @@
     "n": 2,
     "date": "2026-10-11T22:57:49.235Z",
     "files": [
-      "IMG-0044-v1.png",
-      "IMG-0044-v2.png"
+      "IMG-0044-v1.webp",
+      "IMG-0044-v2.webp"
     ],
     "inputTokens": 96269,
     "outputTokens": 776,
@@ -805,8 +805,8 @@
     "n": 2,
     "date": "2026-10-11T22:57:49.237Z",
     "files": [
-      "IMG-0046-v1.png",
-      "IMG-0046-v2.png"
+      "IMG-0046-v1.webp",
+      "IMG-0046-v2.webp"
     ],
     "inputTokens": 95922,
     "outputTokens": 673,
@@ -823,9 +823,9 @@
     "n": 3,
     "date": "2026-10-11T22:58:31.561Z",
     "files": [
-      "IMG-0035-v1.png",
-      "IMG-0035-v2.png",
-      "IMG-0035-v3.png"
+      "IMG-0035-v1.webp",
+      "IMG-0035-v2.webp",
+      "IMG-0035-v3.webp"
     ],
     "inputTokens": 127736,
     "outputTokens": 714,
@@ -842,9 +842,9 @@
     "n": 3,
     "date": "2026-10-11T22:58:44.246Z",
     "files": [
-      "IMG-0040-v1.png",
-      "IMG-0040-v2.png",
-      "IMG-0040-v3.png"
+      "IMG-0040-v1.webp",
+      "IMG-0040-v2.webp",
+      "IMG-0040-v3.webp"
     ],
     "inputTokens": 125501,
     "outputTokens": 670,
@@ -861,8 +861,8 @@
     "n": 2,
     "date": "2026-10-11T22:59:14.551Z",
     "files": [
-      "IMG-0045-v1.png",
-      "IMG-0045-v2.png"
+      "IMG-0045-v1.webp",
+      "IMG-0045-v2.webp"
     ],
     "inputTokens": 73334,
     "outputTokens": 620,
@@ -879,8 +879,8 @@
     "n": 2,
     "date": "2026-10-11T22:59:16.222Z",
     "files": [
-      "IMG-0047-v1.png",
-      "IMG-0047-v2.png"
+      "IMG-0047-v1.webp",
+      "IMG-0047-v2.webp"
     ],
     "inputTokens": 126494,
     "outputTokens": 818,
@@ -897,8 +897,8 @@
     "n": 2,
     "date": "2026-10-11T23:01:01.725Z",
     "files": [
-      "IMG-0048-v1.png",
-      "IMG-0048-v2.png"
+      "IMG-0048-v1.webp",
+      "IMG-0048-v2.webp"
     ],
     "inputTokens": 93480,
     "outputTokens": 586,
@@ -915,8 +915,8 @@
     "n": 2,
     "date": "2026-10-11T23:01:01.720Z",
     "files": [
-      "IMG-0051-v1.png",
-      "IMG-0051-v2.png"
+      "IMG-0051-v1.webp",
+      "IMG-0051-v2.webp"
     ],
     "inputTokens": 73193,
     "outputTokens": 531,
@@ -933,9 +933,9 @@
     "n": 3,
     "date": "2026-10-11T23:00:15.962Z",
     "files": [
-      "IMG-0036-v1.png",
-      "IMG-0036-v2.png",
-      "IMG-0036-v3.png"
+      "IMG-0036-v1.webp",
+      "IMG-0036-v2.webp",
+      "IMG-0036-v3.webp"
     ],
     "inputTokens": 225901,
     "outputTokens": 856,
@@ -952,8 +952,8 @@
     "n": 2,
     "date": "2026-10-11T23:02:23.808Z",
     "files": [
-      "IMG-0052-v1.png",
-      "IMG-0052-v2.png"
+      "IMG-0052-v1.webp",
+      "IMG-0052-v2.webp"
     ],
     "inputTokens": 143278,
     "outputTokens": 588,
@@ -970,8 +970,8 @@
     "n": 2,
     "date": "2026-10-11T23:02:18.035Z",
     "files": [
-      "IMG-0049-v1.png",
-      "IMG-0049-v2.png"
+      "IMG-0049-v1.webp",
+      "IMG-0049-v2.webp"
     ],
     "inputTokens": 100657,
     "outputTokens": 710,
@@ -988,8 +988,8 @@
     "n": 2,
     "date": "2026-10-11T23:02:39.017Z",
     "files": [
-      "IMG-0053-v1.png",
-      "IMG-0053-v2.png"
+      "IMG-0053-v1.webp",
+      "IMG-0053-v2.webp"
     ],
     "inputTokens": 122813,
     "outputTokens": 845,
@@ -1006,8 +1006,8 @@
     "n": 2,
     "date": "2026-10-11T23:03:41.274Z",
     "files": [
-      "IMG-0054-v1.png",
-      "IMG-0054-v2.png"
+      "IMG-0054-v1.webp",
+      "IMG-0054-v2.webp"
     ],
     "inputTokens": 73008,
     "outputTokens": 514,
@@ -1024,8 +1024,8 @@
     "n": 2,
     "date": "2026-10-11T23:03:41.394Z",
     "files": [
-      "IMG-0056-v1.png",
-      "IMG-0056-v2.png"
+      "IMG-0056-v1.webp",
+      "IMG-0056-v2.webp"
     ],
     "inputTokens": 141490,
     "outputTokens": 862,
@@ -1042,8 +1042,8 @@
     "n": 2,
     "date": "2026-10-11T23:03:47.864Z",
     "files": [
-      "IMG-0050-v1.png",
-      "IMG-0050-v2.png"
+      "IMG-0050-v1.webp",
+      "IMG-0050-v2.webp"
     ],
     "inputTokens": 212430,
     "outputTokens": 1110,
@@ -1060,8 +1060,8 @@
     "n": 2,
     "date": "2026-10-11T23:04:49.837Z",
     "files": [
-      "IMG-0057-v1.png",
-      "IMG-0057-v2.png"
+      "IMG-0057-v1.webp",
+      "IMG-0057-v2.webp"
     ],
     "inputTokens": 298574,
     "outputTokens": 1139,
@@ -1078,9 +1078,9 @@
     "n": 3,
     "date": "2026-10-11T23:04:42.336Z",
     "files": [
-      "IMG-0055-v1.png",
-      "IMG-0055-v2.png",
-      "IMG-0055-v3.png"
+      "IMG-0055-v1.webp",
+      "IMG-0055-v2.webp",
+      "IMG-0055-v3.webp"
     ],
     "inputTokens": 105356,
     "outputTokens": 806,
@@ -1097,8 +1097,8 @@
     "n": 2,
     "date": "2026-10-11T23:05:53.510Z",
     "files": [
-      "IMG-0058-v1.png",
-      "IMG-0058-v2.png"
+      "IMG-0058-v1.webp",
+      "IMG-0058-v2.webp"
     ],
     "inputTokens": 194474,
     "outputTokens": 908,
@@ -1115,8 +1115,8 @@
     "n": 2,
     "date": "2026-10-11T23:06:54.863Z",
     "files": [
-      "IMG-0059-v1.png",
-      "IMG-0059-v2.png"
+      "IMG-0059-v1.webp",
+      "IMG-0059-v2.webp"
     ],
     "inputTokens": 75213,
     "outputTokens": 445,
@@ -1133,8 +1133,8 @@
     "n": 2,
     "date": "2026-10-11T23:18:59.014Z",
     "files": [
-      "IMG-0060-v1.png",
-      "IMG-0060-v2.png"
+      "IMG-0060-v1.webp",
+      "IMG-0060-v2.webp"
     ],
     "inputTokens": 96013,
     "outputTokens": 707,
@@ -1151,8 +1151,8 @@
     "n": 2,
     "date": "2026-10-12T00:02:04.047Z",
     "files": [
-      "IMG-0061-v1.png",
-      "IMG-0061-v2.png"
+      "IMG-0061-v1.webp",
+      "IMG-0061-v2.webp"
     ],
     "inputTokens": 3496,
     "outputTokens": 2160,
@@ -1169,8 +1169,8 @@
     "n": 2,
     "date": "2026-10-12T00:02:04.055Z",
     "files": [
-      "IMG-0062-v1.png",
-      "IMG-0062-v2.png"
+      "IMG-0062-v1.webp",
+      "IMG-0062-v2.webp"
     ],
     "inputTokens": 6470,
     "outputTokens": 2160,
@@ -1187,8 +1187,8 @@
     "n": 2,
     "date": "2026-10-12T00:02:04.037Z",
     "files": [
-      "IMG-0063-v1.png",
-      "IMG-0063-v2.png"
+      "IMG-0063-v1.webp",
+      "IMG-0063-v2.webp"
     ],
     "inputTokens": 3464,
     "outputTokens": 2160,
@@ -1205,8 +1205,8 @@
     "n": 2,
     "date": "2026-10-12T00:02:04.037Z",
     "files": [
-      "IMG-0064-v1.png",
-      "IMG-0064-v2.png"
+      "IMG-0064-v1.webp",
+      "IMG-0064-v2.webp"
     ],
     "inputTokens": 6502,
     "outputTokens": 2160,
@@ -1223,8 +1223,8 @@
     "n": 2,
     "date": "2026-10-12T00:04:39.017Z",
     "files": [
-      "IMG-0066-v1.png",
-      "IMG-0066-v2.png"
+      "IMG-0066-v1.webp",
+      "IMG-0066-v2.webp"
     ],
     "inputTokens": 3326,
     "outputTokens": 2160,
@@ -1241,8 +1241,8 @@
     "n": 2,
     "date": "2026-10-12T00:04:39.018Z",
     "files": [
-      "IMG-0067-v1.png",
-      "IMG-0067-v2.png"
+      "IMG-0067-v1.webp",
+      "IMG-0067-v2.webp"
     ],
     "inputTokens": 3318,
     "outputTokens": 2160,
@@ -1259,8 +1259,8 @@
     "n": 2,
     "date": "2026-10-12T00:04:39.024Z",
     "files": [
-      "IMG-0068-v1.png",
-      "IMG-0068-v2.png"
+      "IMG-0068-v1.webp",
+      "IMG-0068-v2.webp"
     ],
     "inputTokens": 3330,
     "outputTokens": 2160,
@@ -1277,8 +1277,8 @@
     "n": 2,
     "date": "2026-10-12T00:04:39.022Z",
     "files": [
-      "IMG-0065-v1.png",
-      "IMG-0065-v2.png"
+      "IMG-0065-v1.webp",
+      "IMG-0065-v2.webp"
     ],
     "inputTokens": 3364,
     "outputTokens": 2160,
@@ -1295,8 +1295,8 @@
     "n": 2,
     "date": "2026-10-12T00:06:42.763Z",
     "files": [
-      "IMG-0071-v1.png",
-      "IMG-0071-v2.png"
+      "IMG-0071-v1.webp",
+      "IMG-0071-v2.webp"
     ],
     "inputTokens": 3318,
     "outputTokens": 2160,
@@ -1313,8 +1313,8 @@
     "n": 2,
     "date": "2026-10-12T00:06:42.681Z",
     "files": [
-      "IMG-0072-v1.png",
-      "IMG-0072-v2.png"
+      "IMG-0072-v1.webp",
+      "IMG-0072-v2.webp"
     ],
     "inputTokens": 3330,
     "outputTokens": 2160,
@@ -1331,8 +1331,8 @@
     "n": 2,
     "date": "2026-10-12T00:06:42.678Z",
     "files": [
-      "IMG-0069-v1.png",
-      "IMG-0069-v2.png"
+      "IMG-0069-v1.webp",
+      "IMG-0069-v2.webp"
     ],
     "inputTokens": 3364,
     "outputTokens": 2160,
@@ -1349,8 +1349,8 @@
     "n": 2,
     "date": "2026-10-12T00:06:42.678Z",
     "files": [
-      "IMG-0070-v1.png",
-      "IMG-0070-v2.png"
+      "IMG-0070-v1.webp",
+      "IMG-0070-v2.webp"
     ],
     "inputTokens": 3326,
     "outputTokens": 2160,
@@ -1367,9 +1367,9 @@
     "n": 3,
     "date": "2026-10-12T00:22:59.493Z",
     "files": [
-      "IMG-0083-v1.png",
-      "IMG-0083-v2.png",
-      "IMG-0083-v3.png"
+      "IMG-0083-v1.webp",
+      "IMG-0083-v2.webp",
+      "IMG-0083-v3.webp"
     ],
     "inputTokens": 149724,
     "outputTokens": 745,
@@ -1386,9 +1386,9 @@
     "n": 3,
     "date": "2026-10-12T00:22:59.488Z",
     "files": [
-      "IMG-0073-v1.png",
-      "IMG-0073-v2.png",
-      "IMG-0073-v3.png"
+      "IMG-0073-v1.webp",
+      "IMG-0073-v2.webp",
+      "IMG-0073-v3.webp"
     ],
     "inputTokens": 124358,
     "outputTokens": 791,
@@ -1405,9 +1405,9 @@
     "n": 3,
     "date": "2026-10-12T00:22:59.488Z",
     "files": [
-      "IMG-0078-v1.png",
-      "IMG-0078-v2.png",
-      "IMG-0078-v3.png"
+      "IMG-0078-v1.webp",
+      "IMG-0078-v2.webp",
+      "IMG-0078-v3.webp"
     ],
     "inputTokens": 134757,
     "outputTokens": 731,
@@ -1424,9 +1424,9 @@
     "n": 3,
     "date": "2026-10-12T00:24:46.274Z",
     "files": [
-      "IMG-0074-v1.png",
-      "IMG-0074-v2.png",
-      "IMG-0074-v3.png"
+      "IMG-0074-v1.webp",
+      "IMG-0074-v2.webp",
+      "IMG-0074-v3.webp"
     ],
     "inputTokens": 120102,
     "outputTokens": 720,
@@ -1443,9 +1443,9 @@
     "n": 3,
     "date": "2026-10-12T00:24:45.201Z",
     "files": [
-      "IMG-0084-v1.png",
-      "IMG-0084-v2.png",
-      "IMG-0084-v3.png"
+      "IMG-0084-v1.webp",
+      "IMG-0084-v2.webp",
+      "IMG-0084-v3.webp"
     ],
     "inputTokens": 128026,
     "outputTokens": 1254,
@@ -1462,9 +1462,9 @@
     "n": 3,
     "date": "2026-10-12T00:24:51.675Z",
     "files": [
-      "IMG-0079-v1.png",
-      "IMG-0079-v2.png",
-      "IMG-0079-v3.png"
+      "IMG-0079-v1.webp",
+      "IMG-0079-v2.webp",
+      "IMG-0079-v3.webp"
     ],
     "inputTokens": 231273,
     "outputTokens": 1108,
@@ -1481,9 +1481,9 @@
     "n": 3,
     "date": "2026-10-12T00:26:08.568Z",
     "files": [
-      "IMG-0075-v1.png",
-      "IMG-0075-v2.png",
-      "IMG-0075-v3.png"
+      "IMG-0075-v1.webp",
+      "IMG-0075-v2.webp",
+      "IMG-0075-v3.webp"
     ],
     "inputTokens": 124408,
     "outputTokens": 817,
@@ -1500,8 +1500,8 @@
     "n": 2,
     "date": "2026-10-12T00:26:55.054Z",
     "files": [
-      "IMG-0088-v1.png",
-      "IMG-0088-v2.png"
+      "IMG-0088-v1.webp",
+      "IMG-0088-v2.webp"
     ],
     "inputTokens": 226496,
     "outputTokens": 991,
@@ -1518,9 +1518,9 @@
     "n": 3,
     "date": "2026-10-12T00:26:54.920Z",
     "files": [
-      "IMG-0080-v1.png",
-      "IMG-0080-v2.png",
-      "IMG-0080-v3.png"
+      "IMG-0080-v1.webp",
+      "IMG-0080-v2.webp",
+      "IMG-0080-v3.webp"
     ],
     "inputTokens": 132853,
     "outputTokens": 1404,
@@ -1537,9 +1537,9 @@
     "n": 3,
     "date": "2026-10-12T00:26:52.690Z",
     "files": [
-      "IMG-0085-v1.png",
-      "IMG-0085-v2.png",
-      "IMG-0085-v3.png"
+      "IMG-0085-v1.webp",
+      "IMG-0085-v2.webp",
+      "IMG-0085-v3.webp"
     ],
     "inputTokens": 100311,
     "outputTokens": 706,
@@ -1556,9 +1556,9 @@
     "n": 3,
     "date": "2026-10-12T00:27:53.373Z",
     "files": [
-      "IMG-0076-v1.png",
-      "IMG-0076-v2.png",
-      "IMG-0076-v3.png"
+      "IMG-0076-v1.webp",
+      "IMG-0076-v2.webp",
+      "IMG-0076-v3.webp"
     ],
     "inputTokens": 100324,
     "outputTokens": 1132,
@@ -1575,8 +1575,8 @@
     "n": 2,
     "date": "2026-10-12T00:28:09.821Z",
     "files": [
-      "IMG-0089-v1.png",
-      "IMG-0089-v2.png"
+      "IMG-0089-v1.webp",
+      "IMG-0089-v2.webp"
     ],
     "inputTokens": 68940,
     "outputTokens": 593,
@@ -1593,9 +1593,9 @@
     "n": 3,
     "date": "2026-10-12T00:28:26.849Z",
     "files": [
-      "IMG-0081-v1.png",
-      "IMG-0081-v2.png",
-      "IMG-0081-v3.png"
+      "IMG-0081-v1.webp",
+      "IMG-0081-v2.webp",
+      "IMG-0081-v3.webp"
     ],
     "inputTokens": 123135,
     "outputTokens": 1252,
@@ -1612,8 +1612,8 @@
     "n": 2,
     "date": "2026-10-12T00:29:28.311Z",
     "files": [
-      "IMG-0090-v1.png",
-      "IMG-0090-v2.png"
+      "IMG-0090-v1.webp",
+      "IMG-0090-v2.webp"
     ],
     "inputTokens": 178441,
     "outputTokens": 844,
@@ -1630,9 +1630,9 @@
     "n": 3,
     "date": "2026-10-12T00:28:51.889Z",
     "files": [
-      "IMG-0086-v1.png",
-      "IMG-0086-v2.png",
-      "IMG-0086-v3.png"
+      "IMG-0086-v1.webp",
+      "IMG-0086-v2.webp",
+      "IMG-0086-v3.webp"
     ],
     "inputTokens": 97216,
     "outputTokens": 690,
@@ -1649,9 +1649,9 @@
     "n": 3,
     "date": "2026-10-12T00:29:24.031Z",
     "files": [
-      "IMG-0077-v1.png",
-      "IMG-0077-v2.png",
-      "IMG-0077-v3.png"
+      "IMG-0077-v1.webp",
+      "IMG-0077-v2.webp",
+      "IMG-0077-v3.webp"
     ],
     "inputTokens": 206356,
     "outputTokens": 829,
@@ -1668,8 +1668,8 @@
     "n": 2,
     "date": "2026-10-12T00:30:10.583Z",
     "files": [
-      "IMG-0095-v1.png",
-      "IMG-0095-v2.png"
+      "IMG-0095-v1.webp",
+      "IMG-0095-v2.webp"
     ],
     "inputTokens": 176401,
     "outputTokens": 648,
@@ -1686,8 +1686,8 @@
     "n": 2,
     "date": "2026-10-12T00:30:10.576Z",
     "files": [
-      "IMG-0092-v1.png",
-      "IMG-0092-v2.png"
+      "IMG-0092-v1.webp",
+      "IMG-0092-v2.webp"
     ],
     "inputTokens": 203797,
     "outputTokens": 757,
@@ -1704,9 +1704,9 @@
     "n": 3,
     "date": "2026-10-12T00:30:05.784Z",
     "files": [
-      "IMG-0082-v1.png",
-      "IMG-0082-v2.png",
-      "IMG-0082-v3.png"
+      "IMG-0082-v1.webp",
+      "IMG-0082-v2.webp",
+      "IMG-0082-v3.webp"
     ],
     "inputTokens": 96726,
     "outputTokens": 659,
@@ -1723,8 +1723,8 @@
     "n": 2,
     "date": "2026-10-12T00:30:21.274Z",
     "files": [
-      "IMG-0091-v1.png",
-      "IMG-0091-v2.png"
+      "IMG-0091-v1.webp",
+      "IMG-0091-v2.webp"
     ],
     "inputTokens": 69846,
     "outputTokens": 608,
@@ -1741,8 +1741,8 @@
     "n": 2,
     "date": "2026-10-12T00:30:48.768Z",
     "files": [
-      "IMG-0087-v1.png",
-      "IMG-0087-v2.png"
+      "IMG-0087-v1.webp",
+      "IMG-0087-v2.webp"
     ],
     "inputTokens": 184542,
     "outputTokens": 997,
@@ -1759,8 +1759,8 @@
     "n": 2,
     "date": "2026-10-12T00:31:21.030Z",
     "files": [
-      "IMG-0093-v1.png",
-      "IMG-0093-v2.png"
+      "IMG-0093-v1.webp",
+      "IMG-0093-v2.webp"
     ],
     "inputTokens": 160660,
     "outputTokens": 832,
@@ -1777,8 +1777,8 @@
     "n": 2,
     "date": "2026-10-12T00:31:11.529Z",
     "files": [
-      "IMG-0096-v1.png",
-      "IMG-0096-v2.png"
+      "IMG-0096-v1.webp",
+      "IMG-0096-v2.webp"
     ],
     "inputTokens": 69543,
     "outputTokens": 554,
@@ -1795,8 +1795,8 @@
     "n": 2,
     "date": "2026-10-12T00:31:34.517Z",
     "files": [
-      "IMG-0097-v1.png",
-      "IMG-0097-v2.png"
+      "IMG-0097-v1.webp",
+      "IMG-0097-v2.webp"
     ],
     "inputTokens": 158232,
     "outputTokens": 700,
@@ -1813,8 +1813,8 @@
     "n": 2,
     "date": "2026-10-12T00:32:13.555Z",
     "files": [
-      "IMG-0094-v1.png",
-      "IMG-0094-v2.png"
+      "IMG-0094-v1.webp",
+      "IMG-0094-v2.webp"
     ],
     "inputTokens": 71213,
     "outputTokens": 576,
@@ -1831,8 +1831,8 @@
     "n": 2,
     "date": "2026-10-12T00:33:05.971Z",
     "files": [
-      "IMG-0100-v1.png",
-      "IMG-0100-v2.png"
+      "IMG-0100-v1.webp",
+      "IMG-0100-v2.webp"
     ],
     "inputTokens": 68547,
     "outputTokens": 454,
@@ -1849,8 +1849,8 @@
     "n": 2,
     "date": "2026-10-12T00:33:05.981Z",
     "files": [
-      "IMG-0102-v1.png",
-      "IMG-0102-v2.png"
+      "IMG-0102-v1.webp",
+      "IMG-0102-v2.webp"
     ],
     "inputTokens": 155693,
     "outputTokens": 692,
@@ -1867,8 +1867,8 @@
     "n": 2,
     "date": "2026-10-12T00:32:54.008Z",
     "files": [
-      "IMG-0098-v1.png",
-      "IMG-0098-v2.png"
+      "IMG-0098-v1.webp",
+      "IMG-0098-v2.webp"
     ],
     "inputTokens": 69031,
     "outputTokens": 629,
@@ -1885,8 +1885,8 @@
     "n": 2,
     "date": "2026-10-12T00:34:00.993Z",
     "files": [
-      "IMG-0103-v1.png",
-      "IMG-0103-v2.png"
+      "IMG-0103-v1.webp",
+      "IMG-0103-v2.webp"
     ],
     "inputTokens": 69386,
     "outputTokens": 502,
@@ -1903,8 +1903,8 @@
     "n": 2,
     "date": "2026-10-12T00:34:04.719Z",
     "files": [
-      "IMG-0099-v1.png",
-      "IMG-0099-v2.png"
+      "IMG-0099-v1.webp",
+      "IMG-0099-v2.webp"
     ],
     "inputTokens": 182242,
     "outputTokens": 880,
@@ -1921,9 +1921,9 @@
     "n": 3,
     "date": "2026-10-12T00:33:57.211Z",
     "files": [
-      "IMG-0101-v1.png",
-      "IMG-0101-v2.png",
-      "IMG-0101-v3.png"
+      "IMG-0101-v1.webp",
+      "IMG-0101-v2.webp",
+      "IMG-0101-v3.webp"
     ],
     "inputTokens": 97552,
     "outputTokens": 912,
@@ -1940,9 +1940,9 @@
     "n": 3,
     "date": "2026-10-12T00:58:54.892Z",
     "files": [
-      "IMG-0104-v1.png",
-      "IMG-0104-v2.png",
-      "IMG-0104-v3.png"
+      "IMG-0104-v1.webp",
+      "IMG-0104-v2.webp",
+      "IMG-0104-v3.webp"
     ],
     "inputTokens": 262978,
     "outputTokens": 1673,
@@ -1959,9 +1959,9 @@
     "n": 3,
     "date": "2026-10-12T00:58:54.889Z",
     "files": [
-      "IMG-0110-v1.png",
-      "IMG-0110-v2.png",
-      "IMG-0110-v3.png"
+      "IMG-0110-v1.webp",
+      "IMG-0110-v2.webp",
+      "IMG-0110-v3.webp"
     ],
     "inputTokens": 109365,
     "outputTokens": 1298,
@@ -1978,9 +1978,9 @@
     "n": 3,
     "date": "2026-10-12T00:58:54.892Z",
     "files": [
-      "IMG-0116-v1.png",
-      "IMG-0116-v2.png",
-      "IMG-0116-v3.png"
+      "IMG-0116-v1.webp",
+      "IMG-0116-v2.webp",
+      "IMG-0116-v3.webp"
     ],
     "inputTokens": 125052,
     "outputTokens": 1160,
@@ -1997,9 +1997,9 @@
     "n": 3,
     "date": "2026-10-12T01:00:01.559Z",
     "files": [
-      "IMG-0105-v1.png",
-      "IMG-0105-v2.png",
-      "IMG-0105-v3.png"
+      "IMG-0105-v1.webp",
+      "IMG-0105-v2.webp",
+      "IMG-0105-v3.webp"
     ],
     "inputTokens": 144901,
     "outputTokens": 859,
@@ -2016,9 +2016,9 @@
     "n": 3,
     "date": "2026-10-12T01:00:58.976Z",
     "files": [
-      "IMG-0111-v1.png",
-      "IMG-0111-v2.png",
-      "IMG-0111-v3.png"
+      "IMG-0111-v1.webp",
+      "IMG-0111-v2.webp",
+      "IMG-0111-v3.webp"
     ],
     "inputTokens": 106103,
     "outputTokens": 1226,
@@ -2035,9 +2035,9 @@
     "n": 3,
     "date": "2026-10-12T01:01:02.189Z",
     "files": [
-      "IMG-0117-v1.png",
-      "IMG-0117-v2.png",
-      "IMG-0117-v3.png"
+      "IMG-0117-v1.webp",
+      "IMG-0117-v2.webp",
+      "IMG-0117-v3.webp"
     ],
     "inputTokens": 97835,
     "outputTokens": 1112,
@@ -2054,9 +2054,9 @@
     "n": 3,
     "date": "2026-10-12T01:02:03.621Z",
     "files": [
-      "IMG-0106-v1.png",
-      "IMG-0106-v2.png",
-      "IMG-0106-v3.png"
+      "IMG-0106-v1.webp",
+      "IMG-0106-v2.webp",
+      "IMG-0106-v3.webp"
     ],
     "inputTokens": 96480,
     "outputTokens": 625,
@@ -2073,9 +2073,9 @@
     "n": 3,
     "date": "2026-10-12T01:02:46.876Z",
     "files": [
-      "IMG-0112-v1.png",
-      "IMG-0112-v2.png",
-      "IMG-0112-v3.png"
+      "IMG-0112-v1.webp",
+      "IMG-0112-v2.webp",
+      "IMG-0112-v3.webp"
     ],
     "inputTokens": 239025,
     "outputTokens": 1567,
@@ -2092,9 +2092,9 @@
     "n": 3,
     "date": "2026-10-12T01:03:12.967Z",
     "files": [
-      "IMG-0118-v1.png",
-      "IMG-0118-v2.png",
-      "IMG-0118-v3.png"
+      "IMG-0118-v1.webp",
+      "IMG-0118-v2.webp",
+      "IMG-0118-v3.webp"
     ],
     "inputTokens": 135694,
     "outputTokens": 723,
@@ -2111,9 +2111,9 @@
     "n": 3,
     "date": "2026-10-12T01:03:43.696Z",
     "files": [
-      "IMG-0107-v1.png",
-      "IMG-0107-v2.png",
-      "IMG-0107-v3.png"
+      "IMG-0107-v1.webp",
+      "IMG-0107-v2.webp",
+      "IMG-0107-v3.webp"
     ],
     "inputTokens": 237918,
     "outputTokens": 1072,
@@ -2130,8 +2130,8 @@
     "n": 2,
     "date": "2026-10-12T01:05:05.287Z",
     "files": [
-      "IMG-0119-v1.png",
-      "IMG-0119-v2.png"
+      "IMG-0119-v1.webp",
+      "IMG-0119-v2.webp"
     ],
     "inputTokens": 69428,
     "outputTokens": 605,
@@ -2148,9 +2148,9 @@
     "n": 3,
     "date": "2026-10-12T01:04:28.628Z",
     "files": [
-      "IMG-0113-v1.png",
-      "IMG-0113-v2.png",
-      "IMG-0113-v3.png"
+      "IMG-0113-v1.webp",
+      "IMG-0113-v2.webp",
+      "IMG-0113-v3.webp"
     ],
     "inputTokens": 146051,
     "outputTokens": 872,
@@ -2167,9 +2167,9 @@
     "n": 3,
     "date": "2026-10-12T01:05:25.746Z",
     "files": [
-      "IMG-0108-v1.png",
-      "IMG-0108-v2.png",
-      "IMG-0108-v3.png"
+      "IMG-0108-v1.webp",
+      "IMG-0108-v2.webp",
+      "IMG-0108-v3.webp"
     ],
     "inputTokens": 131808,
     "outputTokens": 1439,
@@ -2186,8 +2186,8 @@
     "n": 2,
     "date": "2026-10-12T01:06:30.650Z",
     "files": [
-      "IMG-0123-v1.png",
-      "IMG-0123-v2.png"
+      "IMG-0123-v1.webp",
+      "IMG-0123-v2.webp"
     ],
     "inputTokens": 200292,
     "outputTokens": 895,
@@ -2204,8 +2204,8 @@
     "n": 2,
     "date": "2026-10-12T01:06:30.650Z",
     "files": [
-      "IMG-0120-v1.png",
-      "IMG-0120-v2.png"
+      "IMG-0120-v1.webp",
+      "IMG-0120-v2.webp"
     ],
     "inputTokens": 198533,
     "outputTokens": 894,
@@ -2222,9 +2222,9 @@
     "n": 3,
     "date": "2026-10-12T01:06:22.480Z",
     "files": [
-      "IMG-0114-v1.png",
-      "IMG-0114-v2.png",
-      "IMG-0114-v3.png"
+      "IMG-0114-v1.webp",
+      "IMG-0114-v2.webp",
+      "IMG-0114-v3.webp"
     ],
     "inputTokens": 105407,
     "outputTokens": 757,
@@ -2241,9 +2241,9 @@
     "n": 3,
     "date": "2026-10-12T01:07:06.003Z",
     "files": [
-      "IMG-0109-v1.png",
-      "IMG-0109-v2.png",
-      "IMG-0109-v3.png"
+      "IMG-0109-v1.webp",
+      "IMG-0109-v2.webp",
+      "IMG-0109-v3.webp"
     ],
     "inputTokens": 96344,
     "outputTokens": 610,
@@ -2260,8 +2260,8 @@
     "n": 2,
     "date": "2026-10-12T01:07:25.542Z",
     "files": [
-      "IMG-0121-v1.png",
-      "IMG-0121-v2.png"
+      "IMG-0121-v1.webp",
+      "IMG-0121-v2.webp"
     ],
     "inputTokens": 135045,
     "outputTokens": 774,
@@ -2278,8 +2278,8 @@
     "n": 2,
     "date": "2026-10-12T01:07:17.716Z",
     "files": [
-      "IMG-0124-v1.png",
-      "IMG-0124-v2.png"
+      "IMG-0124-v1.webp",
+      "IMG-0124-v2.webp"
     ],
     "inputTokens": 72093,
     "outputTokens": 582,
@@ -2296,8 +2296,8 @@
     "n": 2,
     "date": "2026-10-12T01:08:39.569Z",
     "files": [
-      "IMG-0122-v1.png",
-      "IMG-0122-v2.png"
+      "IMG-0122-v1.webp",
+      "IMG-0122-v2.webp"
     ],
     "inputTokens": 133815,
     "outputTokens": 833,
@@ -2314,9 +2314,9 @@
     "n": 3,
     "date": "2026-10-12T01:07:57.793Z",
     "files": [
-      "IMG-0115-v1.png",
-      "IMG-0115-v2.png",
-      "IMG-0115-v3.png"
+      "IMG-0115-v1.webp",
+      "IMG-0115-v2.webp",
+      "IMG-0115-v3.webp"
     ],
     "inputTokens": 157817,
     "outputTokens": 1319,
@@ -2333,8 +2333,8 @@
     "n": 2,
     "date": "2026-10-12T01:08:45.394Z",
     "files": [
-      "IMG-0125-v1.png",
-      "IMG-0125-v2.png"
+      "IMG-0125-v1.webp",
+      "IMG-0125-v2.webp"
     ],
     "inputTokens": 69642,
     "outputTokens": 448,
@@ -2351,8 +2351,8 @@
     "n": 2,
     "date": "2026-10-12T01:09:38.444Z",
     "files": [
-      "IMG-0126-v1.png",
-      "IMG-0126-v2.png"
+      "IMG-0126-v1.webp",
+      "IMG-0126-v2.webp"
     ],
     "inputTokens": 316353,
     "outputTokens": 1284,
@@ -2369,9 +2369,9 @@
     "n": 3,
     "date": "2026-10-12T01:09:38.441Z",
     "files": [
-      "IMG-0129-v1.png",
-      "IMG-0129-v2.png",
-      "IMG-0129-v3.png"
+      "IMG-0129-v1.webp",
+      "IMG-0129-v2.webp",
+      "IMG-0129-v3.webp"
     ],
     "inputTokens": 233770,
     "outputTokens": 888,
@@ -2388,8 +2388,8 @@
     "n": 2,
     "date": "2026-10-12T01:10:32.752Z",
     "files": [
-      "IMG-0127-v1.png",
-      "IMG-0127-v2.png"
+      "IMG-0127-v1.webp",
+      "IMG-0127-v2.webp"
     ],
     "inputTokens": 69683,
     "outputTokens": 579,
@@ -2406,8 +2406,8 @@
     "n": 2,
     "date": "2026-10-12T01:11:28.928Z",
     "files": [
-      "IMG-0130-v1.png",
-      "IMG-0130-v2.png"
+      "IMG-0130-v1.webp",
+      "IMG-0130-v2.webp"
     ],
     "inputTokens": 69244,
     "outputTokens": 409,
@@ -2424,8 +2424,8 @@
     "n": 2,
     "date": "2026-10-12T01:12:22.586Z",
     "files": [
-      "IMG-0131-v1.png",
-      "IMG-0131-v2.png"
+      "IMG-0131-v1.webp",
+      "IMG-0131-v2.webp"
     ],
     "inputTokens": 123617,
     "outputTokens": 687,
@@ -2442,9 +2442,9 @@
     "n": 3,
     "date": "2026-10-12T01:11:41.929Z",
     "files": [
-      "IMG-0128-v1.png",
-      "IMG-0128-v2.png",
-      "IMG-0128-v3.png"
+      "IMG-0128-v1.webp",
+      "IMG-0128-v2.webp",
+      "IMG-0128-v3.webp"
     ],
     "inputTokens": 96491,
     "outputTokens": 792,
@@ -2461,8 +2461,8 @@
     "n": 2,
     "date": "2026-10-12T01:15:56.725Z",
     "files": [
-      "IMG-0132-v1.png",
-      "IMG-0132-v2.png"
+      "IMG-0132-v1.webp",
+      "IMG-0132-v2.webp"
     ],
     "inputTokens": 163367,
     "outputTokens": 684,
@@ -2479,9 +2479,9 @@
     "n": 3,
     "date": "2026-10-12T01:22:22.214Z",
     "files": [
-      "IMG-0141-v1.png",
-      "IMG-0141-v2.png",
-      "IMG-0141-v3.png"
+      "IMG-0141-v1.webp",
+      "IMG-0141-v2.webp",
+      "IMG-0141-v3.webp"
     ],
     "inputTokens": 159406,
     "outputTokens": 687,
@@ -2498,9 +2498,9 @@
     "n": 3,
     "date": "2026-10-12T01:22:22.191Z",
     "files": [
-      "IMG-0137-v1.png",
-      "IMG-0137-v2.png",
-      "IMG-0137-v3.png"
+      "IMG-0137-v1.webp",
+      "IMG-0137-v2.webp",
+      "IMG-0137-v3.webp"
     ],
     "inputTokens": 134865,
     "outputTokens": 871,
@@ -2517,9 +2517,9 @@
     "n": 3,
     "date": "2026-10-12T01:22:22.206Z",
     "files": [
-      "IMG-0133-v1.png",
-      "IMG-0133-v2.png",
-      "IMG-0133-v3.png"
+      "IMG-0133-v1.webp",
+      "IMG-0133-v2.webp",
+      "IMG-0133-v3.webp"
     ],
     "inputTokens": 99548,
     "outputTokens": 665,
@@ -2536,8 +2536,8 @@
     "n": 2,
     "date": "2026-10-12T01:23:44.267Z",
     "files": [
-      "IMG-0142-v1.png",
-      "IMG-0142-v2.png"
+      "IMG-0142-v1.webp",
+      "IMG-0142-v2.webp"
     ],
     "inputTokens": 72304,
     "outputTokens": 598,
@@ -2554,9 +2554,9 @@
     "n": 3,
     "date": "2026-10-12T01:24:01.907Z",
     "files": [
-      "IMG-0134-v1.png",
-      "IMG-0134-v2.png",
-      "IMG-0134-v3.png"
+      "IMG-0134-v1.webp",
+      "IMG-0134-v2.webp",
+      "IMG-0134-v3.webp"
     ],
     "inputTokens": 119985,
     "outputTokens": 709,
@@ -2573,9 +2573,9 @@
     "n": 3,
     "date": "2026-10-12T01:23:54.711Z",
     "files": [
-      "IMG-0138-v1.png",
-      "IMG-0138-v2.png",
-      "IMG-0138-v3.png"
+      "IMG-0138-v1.webp",
+      "IMG-0138-v2.webp",
+      "IMG-0138-v3.webp"
     ],
     "inputTokens": 204281,
     "outputTokens": 1516,
@@ -2592,9 +2592,9 @@
     "n": 3,
     "date": "2026-10-12T01:25:10.599Z",
     "files": [
-      "IMG-0145-v1.png",
-      "IMG-0145-v2.png",
-      "IMG-0145-v3.png"
+      "IMG-0145-v1.webp",
+      "IMG-0145-v2.webp",
+      "IMG-0145-v3.webp"
     ],
     "inputTokens": 211452,
     "outputTokens": 784,
@@ -2611,8 +2611,8 @@
     "n": 2,
     "date": "2026-10-12T01:25:44.363Z",
     "files": [
-      "IMG-0149-v1.png",
-      "IMG-0149-v2.png"
+      "IMG-0149-v1.webp",
+      "IMG-0149-v2.webp"
     ],
     "inputTokens": 156335,
     "outputTokens": 661,
@@ -2629,9 +2629,9 @@
     "n": 3,
     "date": "2026-10-12T01:25:21.087Z",
     "files": [
-      "IMG-0135-v1.png",
-      "IMG-0135-v2.png",
-      "IMG-0135-v3.png"
+      "IMG-0135-v1.webp",
+      "IMG-0135-v2.webp",
+      "IMG-0135-v3.webp"
     ],
     "inputTokens": 195185,
     "outputTokens": 877,
@@ -2648,9 +2648,9 @@
     "n": 3,
     "date": "2026-10-12T01:25:30.822Z",
     "files": [
-      "IMG-0139-v1.png",
-      "IMG-0139-v2.png",
-      "IMG-0139-v3.png"
+      "IMG-0139-v1.webp",
+      "IMG-0139-v2.webp",
+      "IMG-0139-v3.webp"
     ],
     "inputTokens": 152635,
     "outputTokens": 946,
@@ -2667,9 +2667,9 @@
     "n": 3,
     "date": "2026-10-12T01:25:00.235Z",
     "files": [
-      "IMG-0143-v1.png",
-      "IMG-0143-v2.png",
-      "IMG-0143-v3.png"
+      "IMG-0143-v1.webp",
+      "IMG-0143-v2.webp",
+      "IMG-0143-v3.webp"
     ],
     "inputTokens": 98253,
     "outputTokens": 1276,
@@ -2686,9 +2686,9 @@
     "n": 3,
     "date": "2026-10-12T01:27:01.140Z",
     "files": [
-      "IMG-0140-v1.png",
-      "IMG-0140-v2.png",
-      "IMG-0140-v3.png"
+      "IMG-0140-v1.webp",
+      "IMG-0140-v2.webp",
+      "IMG-0140-v3.webp"
     ],
     "inputTokens": 308530,
     "outputTokens": 1559,
@@ -2705,8 +2705,8 @@
     "n": 2,
     "date": "2026-10-12T01:26:49.335Z",
     "files": [
-      "IMG-0152-v1.png",
-      "IMG-0152-v2.png"
+      "IMG-0152-v1.webp",
+      "IMG-0152-v2.webp"
     ],
     "inputTokens": 91120,
     "outputTokens": 641,
@@ -2723,9 +2723,9 @@
     "n": 3,
     "date": "2026-10-12T01:26:31.256Z",
     "files": [
-      "IMG-0146-v1.png",
-      "IMG-0146-v2.png",
-      "IMG-0146-v3.png"
+      "IMG-0146-v1.webp",
+      "IMG-0146-v2.webp",
+      "IMG-0146-v3.webp"
     ],
     "inputTokens": 100693,
     "outputTokens": 810,
@@ -2742,8 +2742,8 @@
     "n": 2,
     "date": "2026-10-12T01:26:54.672Z",
     "files": [
-      "IMG-0150-v1.png",
-      "IMG-0150-v2.png"
+      "IMG-0150-v1.webp",
+      "IMG-0150-v2.webp"
     ],
     "inputTokens": 92538,
     "outputTokens": 640,
@@ -2760,9 +2760,9 @@
     "n": 3,
     "date": "2026-10-12T01:26:59.884Z",
     "files": [
-      "IMG-0136-v1.png",
-      "IMG-0136-v2.png",
-      "IMG-0136-v3.png"
+      "IMG-0136-v1.webp",
+      "IMG-0136-v2.webp",
+      "IMG-0136-v3.webp"
     ],
     "inputTokens": 168158,
     "outputTokens": 789,
@@ -2779,8 +2779,8 @@
     "n": 2,
     "date": "2026-10-12T01:27:07.450Z",
     "files": [
-      "IMG-0144-v1.png",
-      "IMG-0144-v2.png"
+      "IMG-0144-v1.webp",
+      "IMG-0144-v2.webp"
     ],
     "inputTokens": 69440,
     "outputTokens": 610,
@@ -2797,8 +2797,8 @@
     "n": 2,
     "date": "2026-10-12T01:28:22.121Z",
     "files": [
-      "IMG-0151-v1.png",
-      "IMG-0151-v2.png"
+      "IMG-0151-v1.webp",
+      "IMG-0151-v2.webp"
     ],
     "inputTokens": 69002,
     "outputTokens": 610,
@@ -2815,9 +2815,9 @@
     "n": 3,
     "date": "2026-10-12T01:28:15.679Z",
     "files": [
-      "IMG-0147-v1.png",
-      "IMG-0147-v2.png",
-      "IMG-0147-v3.png"
+      "IMG-0147-v1.webp",
+      "IMG-0147-v2.webp",
+      "IMG-0147-v3.webp"
     ],
     "inputTokens": 95668,
     "outputTokens": 685,
@@ -2834,8 +2834,8 @@
     "n": 2,
     "date": "2026-10-12T01:28:48.069Z",
     "files": [
-      "IMG-0153-v1.png",
-      "IMG-0153-v2.png"
+      "IMG-0153-v1.webp",
+      "IMG-0153-v2.webp"
     ],
     "inputTokens": 200037,
     "outputTokens": 830,
@@ -2852,8 +2852,8 @@
     "n": 2,
     "date": "2026-10-12T01:30:14.546Z",
     "files": [
-      "IMG-0154-v1.png",
-      "IMG-0154-v2.png"
+      "IMG-0154-v1.webp",
+      "IMG-0154-v2.webp"
     ],
     "inputTokens": 71176,
     "outputTokens": 588,
@@ -2870,9 +2870,9 @@
     "n": 3,
     "date": "2026-10-12T01:29:38.468Z",
     "files": [
-      "IMG-0148-v1.png",
-      "IMG-0148-v2.png",
-      "IMG-0148-v3.png"
+      "IMG-0148-v1.webp",
+      "IMG-0148-v2.webp",
+      "IMG-0148-v3.webp"
     ],
     "inputTokens": 100907,
     "outputTokens": 810,
@@ -2889,9 +2889,9 @@
     "n": 3,
     "date": "2026-10-16T04:52:55.541Z",
     "files": [
-      "IMG-0156-v1.png",
-      "IMG-0156-v2.png",
-      "IMG-0156-v3.png"
+      "IMG-0156-v1.webp",
+      "IMG-0156-v2.webp",
+      "IMG-0156-v3.webp"
     ],
     "inputTokens": 170379,
     "outputTokens": 1001,
@@ -2908,9 +2908,9 @@
     "n": 3,
     "date": "2026-10-16T04:52:55.541Z",
     "files": [
-      "IMG-0155-v1.png",
-      "IMG-0155-v2.png",
-      "IMG-0155-v3.png"
+      "IMG-0155-v1.webp",
+      "IMG-0155-v2.webp",
+      "IMG-0155-v3.webp"
     ],
     "inputTokens": 239421,
     "outputTokens": 1116,
@@ -2927,9 +2927,9 @@
     "n": 3,
     "date": "2026-10-16T04:56:11.309Z",
     "files": [
-      "IMG-0157-v1.png",
-      "IMG-0157-v2.png",
-      "IMG-0157-v3.png"
+      "IMG-0157-v1.webp",
+      "IMG-0157-v2.webp",
+      "IMG-0157-v3.webp"
     ],
     "inputTokens": 156738,
     "outputTokens": 1072,
@@ -2946,9 +2946,9 @@
     "n": 3,
     "date": "2026-10-16T04:56:11.309Z",
     "files": [
-      "IMG-0158-v1.png",
-      "IMG-0158-v2.png",
-      "IMG-0158-v3.png"
+      "IMG-0158-v1.webp",
+      "IMG-0158-v2.webp",
+      "IMG-0158-v3.webp"
     ],
     "inputTokens": 219715,
     "outputTokens": 2073,
@@ -2965,9 +2965,9 @@
     "n": 3,
     "date": "2026-10-16T04:59:36.966Z",
     "files": [
-      "IMG-0159-v1.png",
-      "IMG-0159-v2.png",
-      "IMG-0159-v3.png"
+      "IMG-0159-v1.webp",
+      "IMG-0159-v2.webp",
+      "IMG-0159-v3.webp"
     ],
     "inputTokens": 141285,
     "outputTokens": 935,
@@ -2984,9 +2984,9 @@
     "n": 3,
     "date": "2026-10-16T05:05:06.939Z",
     "files": [
-      "IMG-0162-v1.png",
-      "IMG-0162-v2.png",
-      "IMG-0162-v3.png"
+      "IMG-0162-v1.webp",
+      "IMG-0162-v2.webp",
+      "IMG-0162-v3.webp"
     ],
     "inputTokens": 179970,
     "outputTokens": 2045,
@@ -3003,9 +3003,9 @@
     "n": 3,
     "date": "2026-10-16T05:05:06.939Z",
     "files": [
-      "IMG-0160-v1.png",
-      "IMG-0160-v2.png",
-      "IMG-0160-v3.png"
+      "IMG-0160-v1.webp",
+      "IMG-0160-v2.webp",
+      "IMG-0160-v3.webp"
     ],
     "inputTokens": 107553,
     "outputTokens": 1714,
@@ -3022,9 +3022,9 @@
     "n": 3,
     "date": "2026-10-16T05:05:06.940Z",
     "files": [
-      "IMG-0161-v1.png",
-      "IMG-0161-v2.png",
-      "IMG-0161-v3.png"
+      "IMG-0161-v1.webp",
+      "IMG-0161-v2.webp",
+      "IMG-0161-v3.webp"
     ],
     "inputTokens": 165002,
     "outputTokens": 859,
@@ -3041,9 +3041,9 @@
     "n": 3,
     "date": "2026-10-16T05:18:36.196Z",
     "files": [
-      "IMG-0163-v1.png",
-      "IMG-0163-v2.png",
-      "IMG-0163-v3.png"
+      "IMG-0163-v1.webp",
+      "IMG-0163-v2.webp",
+      "IMG-0163-v3.webp"
     ],
     "inputTokens": 176705,
     "outputTokens": 956,
@@ -3060,9 +3060,9 @@
     "n": 3,
     "date": "2026-10-16T05:18:36.194Z",
     "files": [
-      "IMG-0164-v1.png",
-      "IMG-0164-v2.png",
-      "IMG-0164-v3.png"
+      "IMG-0164-v1.webp",
+      "IMG-0164-v2.webp",
+      "IMG-0164-v3.webp"
     ],
     "inputTokens": 114288,
     "outputTokens": 1009,
@@ -3079,9 +3079,9 @@
     "n": 3,
     "date": "2026-10-16T05:18:36.193Z",
     "files": [
-      "IMG-0166-v1.png",
-      "IMG-0166-v2.png",
-      "IMG-0166-v3.png"
+      "IMG-0166-v1.webp",
+      "IMG-0166-v2.webp",
+      "IMG-0166-v3.webp"
     ],
     "inputTokens": 114411,
     "outputTokens": 1068,
@@ -3098,9 +3098,9 @@
     "n": 3,
     "date": "2026-10-16T05:18:36.204Z",
     "files": [
-      "IMG-0165-v1.png",
-      "IMG-0165-v2.png",
-      "IMG-0165-v3.png"
+      "IMG-0165-v1.webp",
+      "IMG-0165-v2.webp",
+      "IMG-0165-v3.webp"
     ],
     "inputTokens": 115711,
     "outputTokens": 1952,
@@ -3117,9 +3117,9 @@
     "n": 3,
     "date": "2026-10-16T05:20:40.744Z",
     "files": [
-      "IMG-0167-v1.png",
-      "IMG-0167-v2.png",
-      "IMG-0167-v3.png"
+      "IMG-0167-v1.webp",
+      "IMG-0167-v2.webp",
+      "IMG-0167-v3.webp"
     ],
     "inputTokens": 115790,
     "outputTokens": 2019,
@@ -3136,9 +3136,9 @@
     "n": 3,
     "date": "2026-10-16T05:20:41.433Z",
     "files": [
-      "IMG-0168-v1.png",
-      "IMG-0168-v2.png",
-      "IMG-0168-v3.png"
+      "IMG-0168-v1.webp",
+      "IMG-0168-v2.webp",
+      "IMG-0168-v3.webp"
     ],
     "inputTokens": 142155,
     "outputTokens": 1079,
@@ -3155,9 +3155,9 @@
     "n": 3,
     "date": "2026-10-16T05:20:52.966Z",
     "files": [
-      "IMG-0169-v1.png",
-      "IMG-0169-v2.png",
-      "IMG-0169-v3.png"
+      "IMG-0169-v1.webp",
+      "IMG-0169-v2.webp",
+      "IMG-0169-v3.webp"
     ],
     "inputTokens": 146481,
     "outputTokens": 984,
@@ -3174,9 +3174,9 @@
     "n": 3,
     "date": "2026-10-16T05:21:03.309Z",
     "files": [
-      "IMG-0170-v1.png",
-      "IMG-0170-v2.png",
-      "IMG-0170-v3.png"
+      "IMG-0170-v1.webp",
+      "IMG-0170-v2.webp",
+      "IMG-0170-v3.webp"
     ],
     "inputTokens": 141690,
     "outputTokens": 1188,
@@ -3193,9 +3193,9 @@
     "n": 3,
     "date": "2026-10-16T05:22:41.361Z",
     "files": [
-      "IMG-0175-v1.png",
-      "IMG-0175-v2.png",
-      "IMG-0175-v3.png"
+      "IMG-0175-v1.webp",
+      "IMG-0175-v2.webp",
+      "IMG-0175-v3.webp"
     ],
     "inputTokens": 145816,
     "outputTokens": 2268,
@@ -3212,9 +3212,9 @@
     "n": 3,
     "date": "2026-10-16T05:22:41.361Z",
     "files": [
-      "IMG-0176-v1.png",
-      "IMG-0176-v2.png",
-      "IMG-0176-v3.png"
+      "IMG-0176-v1.webp",
+      "IMG-0176-v2.webp",
+      "IMG-0176-v3.webp"
     ],
     "inputTokens": 147129,
     "outputTokens": 1294,
@@ -3231,9 +3231,9 @@
     "n": 3,
     "date": "2026-10-16T05:22:41.362Z",
     "files": [
-      "IMG-0174-v1.png",
-      "IMG-0174-v2.png",
-      "IMG-0174-v3.png"
+      "IMG-0174-v1.webp",
+      "IMG-0174-v2.webp",
+      "IMG-0174-v3.webp"
     ],
     "inputTokens": 119399,
     "outputTokens": 2145,
@@ -3250,9 +3250,9 @@
     "n": 3,
     "date": "2026-10-16T05:26:44.531Z",
     "files": [
-      "IMG-0179-v1.png",
-      "IMG-0179-v2.png",
-      "IMG-0179-v3.png"
+      "IMG-0179-v1.webp",
+      "IMG-0179-v2.webp",
+      "IMG-0179-v3.webp"
     ],
     "inputTokens": 193282,
     "outputTokens": 1422,
@@ -3269,9 +3269,9 @@
     "n": 3,
     "date": "2026-10-16T05:26:44.529Z",
     "files": [
-      "IMG-0182-v1.png",
-      "IMG-0182-v2.png",
-      "IMG-0182-v3.png"
+      "IMG-0182-v1.webp",
+      "IMG-0182-v2.webp",
+      "IMG-0182-v3.webp"
     ],
     "inputTokens": 146823,
     "outputTokens": 1301,
@@ -3288,9 +3288,9 @@
     "n": 3,
     "date": "2026-10-16T05:26:44.525Z",
     "files": [
-      "IMG-0177-v1.png",
-      "IMG-0177-v2.png",
-      "IMG-0177-v3.png"
+      "IMG-0177-v1.webp",
+      "IMG-0177-v2.webp",
+      "IMG-0177-v3.webp"
     ],
     "inputTokens": 179489,
     "outputTokens": 943,
@@ -3307,9 +3307,9 @@
     "n": 3,
     "date": "2026-10-16T05:29:15.108Z",
     "files": [
-      "IMG-0180-v1.png",
-      "IMG-0180-v2.png",
-      "IMG-0180-v3.png"
+      "IMG-0180-v1.webp",
+      "IMG-0180-v2.webp",
+      "IMG-0180-v3.webp"
     ],
     "inputTokens": 146517,
     "outputTokens": 1071,
@@ -3326,9 +3326,9 @@
     "n": 3,
     "date": "2026-10-16T05:29:24.776Z",
     "files": [
-      "IMG-0184-v1.png",
-      "IMG-0184-v2.png",
-      "IMG-0184-v3.png"
+      "IMG-0184-v1.webp",
+      "IMG-0184-v2.webp",
+      "IMG-0184-v3.webp"
     ],
     "inputTokens": 144857,
     "outputTokens": 1008,
@@ -3345,9 +3345,9 @@
     "n": 3,
     "date": "2026-10-16T05:29:15.557Z",
     "files": [
-      "IMG-0183-v1.png",
-      "IMG-0183-v2.png",
-      "IMG-0183-v3.png"
+      "IMG-0183-v1.webp",
+      "IMG-0183-v2.webp",
+      "IMG-0183-v3.webp"
     ],
     "inputTokens": 155807,
     "outputTokens": 1318,

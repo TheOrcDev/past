@@ -1,5 +1,5 @@
 {
-  "id": "crier", "speaker": "Crier", "painting": "art-source/raw/IMG-0028/IMG-0028-v1.png",
+  "id": "crier", "speaker": "Crier", "painting": "art-source/raw/IMG-0028/IMG-0028-v1.webp",
   "height": 470, "feet": [530, 1515], "speech": [560, 0], "subtitle_color": [0.9, 0.84, 0.7], "grid": 28,
   "aliases": ["Barnaby"],
   "bones": [

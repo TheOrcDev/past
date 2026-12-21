@@ -1,6 +1,6 @@
 {
   "display_name": "Sluice house",
-  "now": "art-source/raw/IMG-0077/IMG-0077-v1.png",
+  "now": "art-source/raw/IMG-0077/IMG-0077-v1.webp",
   "walk": [
     [
       100,
@@ -165,5 +165,5 @@
     "aim": 150
   },
   "id": "sluice_house",
-  "then": "art-source/raw/IMG-0097/IMG-0097-v1.png"
+  "then": "art-source/raw/IMG-0097/IMG-0097-v1.webp"
 }

@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/theater_backstage/theater_backstage.gd" id="1_kpv7s"]
-[ext_resource type="Texture2D" path="res://content/rooms/theater_backstage/art/bg_now.png" id="2_hi25m"]
+[ext_resource type="Texture2D" path="res://content/rooms/theater_backstage/art/bg_now.webp" id="2_hi25m"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_r2x1g"]
 [ext_resource type="Texture2D" path="res://content/rooms/theater_backstage/art/depth_now.png" id="4_ne1cp"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_acm8u"]

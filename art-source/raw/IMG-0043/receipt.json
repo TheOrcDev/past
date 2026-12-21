@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0027/IMG-0027-v1.png",
-          "sha256": "388618b140387bbcc631be93ec8cecc601aa232891a37e48c4ea13dad7f605ad"
+          "path": "art-source/raw/IMG-0027/IMG-0027-v1.webp",
+          "sha256": "4bda31b3f7eabda82fcaee4f3d414a314c54aa5970eb840e8f6e26113cefd589"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a stone stair plunging down between high walls to a portcullis gate, at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Wide worn stone steps descend from the top right down to a landing across the middle ground; at the left end of the landing, a massive iron portcullis set in a stone arch, closed, and beyond its bars, fog and the glimmer of black water. A heavy iron chain runs from the portcullis up the wall and away toward a clock tower silhouetted above. Weeds grow in the cracks.\n\nThe lower third of the image is open, walkable ground: the landing in front of the portcullis runs across the lower third. It is lit by pale moonlight with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0043-v1.png",
-          "sha256": "1122879787cdd732eca774e741d662b1c4ce4c5b3253853fc14de86468ff63a4",
-          "mediaType": "image/png"
+          "file": "IMG-0043-v1.webp",
+          "sha256": "7d647fba7cc87b607cdc55b417e46bf5d7a313cc28adc9bc53f3bee56363454c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0043-v2.png",
-          "sha256": "d315a6e35f016393efa0acff6ed636821ead1954d84a6eecc492c657798cad20",
-          "mediaType": "image/png"
+          "file": "IMG-0043-v2.webp",
+          "sha256": "69b30b388aeec95b7215d73335cbda82054b79bd180be964c7d32a39d1eb29df",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0043-v3.png",
-          "sha256": "00ea1ab851cd79495e656953dac634f7d5c543c0237d6481e98db4dd94558690",
-          "mediaType": "image/png"
+          "file": "IMG-0043-v3.webp",
+          "sha256": "3da63a60247d124f200c76dc99b364d569e508a5e85fbf0f5e2e8fad03ad0c8a",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the reference and your exact prompt.",
+            "I\u2019ll generate three wide, opaque images using the reference and your exact prompt.",
             "DONE."
           ]
         }

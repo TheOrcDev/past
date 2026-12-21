@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0081/IMG-0081-v2.png",
-          "sha256": "1468365377192313bb51ac318041ac57d4c987b61cbd8daf1cec915ec8528ae2"
+          "path": "art-source/raw/IMG-0081/IMG-0081-v2.webp",
+          "sha256": "dda02f98756b710095b4105ecd3ddb239f673c4dbda931fe1c79ec598266a42a"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the bronze dedication plaque on the pier from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: the weathered bronze plaque fills the frame, green with verdigris, its raised lettering worn away to illegible bumps; at its centre a sharp, deep raised seal: a quill crossed over a closed book inside an oval border. Moss and stone around the edges, moonlight.\n\nNo readable text: the lettering is worn away. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0102-v1.png",
-          "sha256": "57dfcedc1b18cd5ee0ced77c7ebbc4374d831a289d035e64070dae058bc4c722",
-          "mediaType": "image/png"
+          "file": "IMG-0102-v1.webp",
+          "sha256": "f1e4b503cfc17a7fe05595fc68ad74562450f5646f1a72f56c3ce26475b253e6",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0102-v2.png",
-          "sha256": "78dc97e5e3353be3ed2d8b4fa81054d84c44453d2324f9b10c285bb34856145b",
-          "mediaType": "image/png"
+          "file": "IMG-0102-v2.webp",
+          "sha256": "0529f7319280b44897dfb45894adc1bbe18317be7214797bc3d00a4417d3db78",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque edits using the reference image and your exact prompt.",
+            "I\u2019ll generate two wide, opaque edits using the reference image and your exact prompt.",
             "DONE."
           ]
         }

@@ -1,6 +1,6 @@
 {
   "display_name": "Tavern",
-  "now": "art-source/raw/IMG-0039/IMG-0039-v2.png",
+  "now": "art-source/raw/IMG-0039/IMG-0039-v2.webp",
   "walk": [
     [
       450,
@@ -229,5 +229,5 @@
     "aim": 145
   },
   "id": "tavern_lost_name",
-  "then": "art-source/raw/IMG-0050/IMG-0050-v2.png"
+  "then": "art-source/raw/IMG-0050/IMG-0050-v2.webp"
 }

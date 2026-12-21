@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0009/IMG-0009-v1.png",
-          "sha256": "be0e6249443af830ba43d309003853e8571c8f80fce259d77009fd052e5bc97c"
+          "path": "art-source/raw/IMG-0009/IMG-0009-v1.webp",
+          "sha256": "33abbc15de76abde2178d073d379d3f9762670826fb3729f32b99f2de4bdd818"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the arched gravestone from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: the stone's weathered face fills most of the frame, seen straight on, lit by cold moonlight from the upper left, with fog and dark twisted branches behind it and moss and dead grass at its foot. Keep its shape: the broken upper corner, the crack across the face, and the small worn dove carved at the top of the arch.\n\nCarved into the stone, in deep classic Roman capitals:\n- the name line is shattered: only its first letter, a capital U, survives clearly; everything after the U is chipped and broken away, with only splinters of letter strokes left, impossible to read;\n- below it, smaller and intact but worn, two lines:\nI KNOW YOU ARE HAPPY NOW.\nYOUR DOVE\n\nNo other text, dates or numbers. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0010-v1.png",
-          "sha256": "02d9ea52bb1555bc3ca89cf6db20bbb625ccfaf713a76f0182513b0dad39ec0a",
-          "mediaType": "image/png"
+          "file": "IMG-0010-v1.webp",
+          "sha256": "e123a9a0eddce97d73f5e653948bec8fb2c887b926ecae51af9e0c59a6205a72",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0010-v2.png",
-          "sha256": "a2425273641cdad08be57f808417d970fa0b3e3f5a912fefc61014a53de2c181",
-          "mediaType": "image/png"
+          "file": "IMG-0010-v2.webp",
+          "sha256": "958f836a56bda0fa63d5cd1d691f81aaf3643cc7fd612126674bc3b5e55ea25f",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

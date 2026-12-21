@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/ledger_index/art/bg.png",
+  "background": "res://content/closeups/ledger_index/art/bg.webp",
   "hotspots": [
     {
       "id": "dove",

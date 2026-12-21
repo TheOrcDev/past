@@ -1,8 +1,8 @@
 {
   "id": "ossuary",
   "display_name": "Ossuary",
-  "now": "art-source/raw/IMG-0015/IMG-0015-v1.png",
-  "then": "art-source/raw/IMG-0021/IMG-0021-v2.png",
+  "now": "art-source/raw/IMG-0015/IMG-0015-v1.webp",
+  "then": "art-source/raw/IMG-0021/IMG-0021-v2.webp",
   "walk": [[320, 845], [650, 818], [1500, 815], [1700, 845], [1750, 1040], [250, 1040], [220, 905]],
   "scale_zones": {"far_y": 818, "far_scale": 0.82, "near_y": 1040, "near_scale": 1.05},
   "markers": {"default": [1000, 930], "from_gate": [520, 880]},

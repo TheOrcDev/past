@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/closeups/bell_inscription/bell_inscription.gd" id="1_nyx2d"]
-[ext_resource type="Texture2D" path="res://content/closeups/bell_inscription/art/bg.png" id="2_vii3b"]
+[ext_resource type="Texture2D" path="res://content/closeups/bell_inscription/art/bg.webp" id="2_vii3b"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="3_smsgp"]
 
 [node name="BellInscription" type="Node2D" unique_id=237162159]

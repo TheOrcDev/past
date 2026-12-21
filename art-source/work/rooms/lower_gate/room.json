@@ -1,6 +1,6 @@
 {
   "display_name": "Lower gate",
-  "now": "art-source/raw/IMG-0043/IMG-0043-v1.png",
+  "now": "art-source/raw/IMG-0043/IMG-0043-v1.webp",
   "walk": [
     [
       150,
@@ -150,5 +150,5 @@
     "aim": 220
   },
   "id": "lower_gate",
-  "then": "art-source/raw/IMG-0051/IMG-0051-v2.png"
+  "then": "art-source/raw/IMG-0051/IMG-0051-v2.webp"
 }

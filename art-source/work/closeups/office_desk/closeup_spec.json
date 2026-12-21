@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/office_desk/art/bg.png",
+  "background": "res://content/closeups/office_desk/art/bg.webp",
   "hotspots": [
     {
       "id": "book",

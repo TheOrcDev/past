@@ -25,7 +25,7 @@ Inventory icons for the prologue's puzzle chain (`docs/story/prologue-puzzles.md
   "n": 2,
   "background": "transparent",
   "references": [
-    "art-source/raw/IMG-0013/IMG-0013-v2.png"
+    "art-source/raw/IMG-0013/IMG-0013-v2.webp"
   ],
   "mask": null
 }
@@ -65,7 +65,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T22:06Z | IMG-0019-v1.png, IMG-0019-v2.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T22:06Z | IMG-0019-v1.webp, IMG-0019-v2.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0042/IMG-0042-v1.png",
-          "sha256": "ee270b3e3feed46d0a55c9aa5d146db94ec3ec822db350d83c2c61e3c0aee9b2"
+          "path": "art-source/raw/IMG-0042/IMG-0042-v1.webp",
+          "sha256": "71a47353105fc8ab514d9825ef570c11e08edec9c775e51eb5e618cc4401fb54"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the clock face's frame and glass, the two hands, the walkway and railing, the ladder hatch and the city beyond the glass. Only change the time and the condition.\n\nRestore the same view to how it looked decades earlier, at golden sunset, in full rich warm color, as a painterly gothic matte painting: clean clear glass, the hands gilded, and through the glass the whole old town in its golden age: warm terracotta roofs, gilded spires, banners, a busy market and every lamp lit, under a glowing sunset sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0052-v1.png",
-          "sha256": "ab3c3d5cae18236fd59667cdf0dc939281c477ef1718f12a1cc956bed93b43eb",
-          "mediaType": "image/png"
+          "file": "IMG-0052-v1.webp",
+          "sha256": "b2774e653e72b6a3aa8044dd0f72846ba659457c3a0a543c1be952ee2e0c81c3",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0052-v2.png",
-          "sha256": "536ebbe9a2846bc1d6dc1d204aef53edc7356d611533b043e4a523b5a439a6a8",
-          "mediaType": "image/png"
+          "file": "IMG-0052-v2.webp",
+          "sha256": "321bb94a7f42a006715c44316d42f661e8809927bd33e777f897e7ba0bcc4631",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using your prompt exactly, each with the attached image as its reference.",
+            "I\u2019ll generate two edits using your prompt exactly, each with the attached image as its reference.",
             "DONE."
           ]
         }

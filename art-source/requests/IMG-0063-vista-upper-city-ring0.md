@@ -25,7 +25,7 @@ Ring 0 of chapter 3 (the upper city)'s discovery reveal (`art-pipeline.md` §5B)
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0027/IMG-0027-v1.png"
+    "art-source/raw/IMG-0027/IMG-0027-v1.webp"
   ],
   "mask": null
 }
@@ -61,7 +61,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T00:02Z | IMG-0063-v1.png, IMG-0063-v2.png | openai/gpt-image-2.5-flare | 3072x1072 / high | 0.091 |
+| 1 | 2026-10-12T00:02Z | IMG-0063-v1.webp, IMG-0063-v2.webp | openai/gpt-image-2.5-flare | 3072x1072 / high | 0.091 |
 
 ## Review
 

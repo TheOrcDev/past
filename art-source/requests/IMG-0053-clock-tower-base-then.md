@@ -25,7 +25,7 @@ The past layer of `clock_tower_base`, an edit of IMG-0040 v2.
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0040/IMG-0040-v2.png"
+    "art-source/raw/IMG-0040/IMG-0040-v2.webp"
   ],
   "mask": null
 }
@@ -64,7 +64,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T23:02Z | IMG-0053-v1.png, IMG-0053-v2.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T23:02Z | IMG-0053-v1.webp, IMG-0053-v2.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

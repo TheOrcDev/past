@@ -10,7 +10,7 @@ extends CanvasLayer
 ## A menu entry was chosen; `Menus` runs it.
 signal chosen(id: StringName)
 
-const ART := "res://content/rooms/cemetery_grave/art/bg_now.png"
+const ART := "res://content/rooms/cemetery_grave/art/bg_now.webp"
 ## How far the painting is shrunk before it is scaled back up: the blur.
 const BLUR_DIVISOR := 8
 const DRIFT_SECONDS := 28.0

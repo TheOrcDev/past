@@ -52,6 +52,25 @@ export function pngSize(data: Uint8Array): { width: number; height: number } | n
   return { width: view.getUint32(16), height: view.getUint32(20) };
 }
 
+/** Filename suffix matching the attached image's bytes (style keys may be WebP). */
+export function imageExtension(data: Uint8Array): string {
+  if (
+    data.length >= 12 &&
+    data[0] === 0x52 &&
+    data[1] === 0x49 &&
+    data[2] === 0x46 &&
+    data[3] === 0x46 &&
+    data[8] === 0x57 &&
+    data[9] === 0x45 &&
+    data[10] === 0x42 &&
+    data[11] === 0x50
+  ) {
+    return ".webp";
+  }
+  if (data.length >= 3 && data[0] === 0xff && data[1] === 0xd8 && data[2] === 0xff) return ".jpg";
+  return ".png";
+}
+
 /** The shape asked of the image tool, from the request's size. */
 export function orientation(size: string): string {
   const [width, height] = size.split("x").map(Number);
@@ -125,7 +144,7 @@ export function makeSolGenerate(options: SolOptions): GenerateFn {
 
     mkdirSync(options.workDir, { recursive: true });
     const attachments = references.map((data, index) => {
-      const path = join(options.workDir, `reference-${index + 1}.png`);
+      const path = join(options.workDir, `reference-${index + 1}${imageExtension(data)}`);
       writeFileSync(path, data);
       return path;
     });
@@ -144,7 +163,7 @@ export function makeSolGenerate(options: SolOptions): GenerateFn {
     const dir = join(generatedRoot, events.threadId);
     const files = existsSync(dir)
       ? readdirSync(dir)
-          .filter((file) => file.endsWith(".png"))
+          .filter((file) => file.endsWith(".png") || file.endsWith(".webp") || file.endsWith(".jpg"))
           .map((file) => join(dir, file))
           .sort((a, b) => statSync(a).mtimeMs - statSync(b).mtimeMs)
       : [];
@@ -152,7 +171,11 @@ export function makeSolGenerate(options: SolOptions): GenerateFn {
 
     const warnings: unknown[] = [];
     if (files.length !== call.n) warnings.push({ type: "count", message: `asked for ${call.n} images, Sol made ${files.length}` });
-    const images = files.map((path) => ({ base64: "", uint8Array: new Uint8Array(readFileSync(path)), mediaType: "image/png" }));
+    const images = files.map((path) => ({
+      base64: "",
+      uint8Array: new Uint8Array(readFileSync(path)),
+      mediaType: path.endsWith(".webp") ? "image/webp" : path.endsWith(".jpg") || path.endsWith(".jpeg") ? "image/jpeg" : "image/png",
+    }));
     return {
       images,
       warnings,

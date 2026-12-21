@@ -25,8 +25,8 @@ Room 6 of chapter 1, `canal_bridge` (`docs/story/atlas.md`, `docs/story/ch1-puzz
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0027/IMG-0027-v1.png",
-    "docs/reference/concept-04-city-triptych.png"
+    "art-source/raw/IMG-0027/IMG-0027-v1.webp",
+    "docs/reference/concept-04-city-triptych.webp"
   ],
   "mask": null
 }
@@ -69,7 +69,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T22:54Z | IMG-0037-v1.png, IMG-0037-v2.png, IMG-0037-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T22:54Z | IMG-0037-v1.webp, IMG-0037-v2.webp, IMG-0037-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

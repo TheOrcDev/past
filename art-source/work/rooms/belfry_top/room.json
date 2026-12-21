@@ -1,6 +1,6 @@
 {
   "display_name": "The belfry",
-  "now": "art-source/raw/IMG-0141/IMG-0141-v2.png",
+  "now": "art-source/raw/IMG-0141/IMG-0141-v2.webp",
   "walk": [
     [
       560,
@@ -99,5 +99,5 @@
     "aim": 200
   },
   "id": "belfry_top",
-  "then": "art-source/raw/IMG-0151/IMG-0151-v1.png"
+  "then": "art-source/raw/IMG-0151/IMG-0151-v1.webp"
 }

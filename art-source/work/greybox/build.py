@@ -126,7 +126,7 @@ def gate_room() -> dict:
             cv2.line(value, (x, 30), (x - 6, 130), 0.5, 2, cv2.LINE_AA)
 
     art = "content/rooms/greybox_gate/art"
-    save(ROOT / art / "bg_now.png", finish(img))
+    save(ROOT / art / "bg_now.webp", finish(img))
     save(ROOT / art / "gate.png", prop(bars, (x1 - x0, y1 - y0 + 10)))
     save(ROOT / art / "rag.png", prop(rag, (RAG[2] - RAG[0], RAG[3] - RAG[1])))
     gate_poly = [[x0, y1], [x0, y0 + 80], [(x0 + x1) // 2, y0 - 30], [x1, y0 + 80], [x1, y1]]
@@ -134,7 +134,7 @@ def gate_room() -> dict:
     return {
         "display_name": "Gatehouse",
         "layers": {"now": [
-            {"name": "Background", "texture": f"{res}/bg_now.png"},
+            {"name": "Background", "texture": f"{res}/bg_now.webp"},
             {"name": "Gate", "texture": f"{res}/gate.png", "position": [x0, y0]},
             {"name": "Rag", "texture": f"{res}/rag.png", "position": [RAG[0], RAG[1]]},
         ]},
@@ -189,8 +189,8 @@ def chapel_room() -> dict:
         cv2.line(value, (20, 60), (16, 98), 0.8, 3, cv2.LINE_AA)
 
     art = "content/rooms/greybox_chapel/art"
-    save(ROOT / art / "bg_now.png", finish(chapel(False)))
-    save(ROOT / art / "bg_then.png", finish(chapel(True), warm=True))
+    save(ROOT / art / "bg_now.webp", finish(chapel(False)))
+    save(ROOT / art / "bg_then.webp", finish(chapel(True), warm=True))
     save(ROOT / art / "flask.png", prop(flask, (FLASK[2] - FLASK[0], FLASK[3] - FLASK[1])))
     res = "res://" + art
     x0, y0, x1, y1 = ALTAR
@@ -198,10 +198,10 @@ def chapel_room() -> dict:
         "display_name": "Chapel",
         "layers": {
             "now": [
-                {"name": "Background", "texture": f"{res}/bg_now.png"},
+                {"name": "Background", "texture": f"{res}/bg_now.webp"},
                 {"name": "Flask", "texture": f"{res}/flask.png", "position": [FLASK[0], FLASK[1]]},
             ],
-            "then": [{"name": "Background", "texture": f"{res}/bg_then.png"}],
+            "then": [{"name": "Background", "texture": f"{res}/bg_then.webp"}],
         },
         "walk": {"now": WALK, "then": WALK},
         "scale_zones": SCALE,
@@ -234,10 +234,10 @@ def courtyard_room() -> dict:
     cv2.ellipse(img, ((MILESTONE[0] + MILESTONE[2]) // 2, MILESTONE[1] + 18), (25, 22), 0, 180, 360, 0.48, -1, cv2.LINE_AA)
     box(img, (MILESTONE[0], MILESTONE[1] + 18, MILESTONE[2], MILESTONE[3]), 0.48)
     art = "content/rooms/greybox_courtyard/art"
-    save(ROOT / art / "bg_now.png", finish(img))
+    save(ROOT / art / "bg_now.webp", finish(img))
     return {
         "display_name": "Courtyard",
-        "layers": {"now": [{"name": "Background", "texture": f"res://{art}/bg_now.png"}]},
+        "layers": {"now": [{"name": "Background", "texture": f"res://{art}/bg_now.webp"}]},
         "walk": {"now": WALK},
         "scale_zones": SCALE,
         "markers": {"default": [500, 960], "from_gate": [260, 980]},
@@ -277,13 +277,13 @@ def land(scale: float, origin: tuple[int, int]) -> np.ndarray:
 
 def vista() -> dict:
     art = "content/cutscenes/greybox_vista/art"
-    save(ROOT / art / "ring0.png", finish_vista(land(1.0, (0, 0))))
-    save(ROOT / art / "ring1.png", finish_vista(land(2.0, RING1_AT)))
+    save(ROOT / art / "ring0.webp", finish_vista(land(1.0, (0, 0))))
+    save(ROOT / art / "ring1.webp", finish_vista(land(2.0, RING1_AT)))
     res = "res://" + art
     return {
         "rings": [
-            {"texture": f"{res}/ring0.png", "position": [0.0, 0.0], "scale": 1.0},
-            {"texture": f"{res}/ring1.png", "position": [float(RING1_AT[0]), float(RING1_AT[1])], "scale": 0.5},
+            {"texture": f"{res}/ring0.webp", "position": [0.0, 0.0], "scale": 1.0},
+            {"texture": f"{res}/ring1.webp", "position": [float(RING1_AT[0]), float(RING1_AT[1])], "scale": 0.5},
         ],
         "world_size": list(VISTA),
         "feather": 0.08,

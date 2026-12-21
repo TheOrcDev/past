@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         },
         {
-          "path": "art-source/raw/IMG-0063/IMG-0063-v1.png",
-          "sha256": "58db2e7b42e05e4f95a7e387f0dffdbbaedab5f895866a286b94d3bcf3cbeae8"
+          "path": "art-source/raw/IMG-0063/IMG-0063-v1.webp",
+          "sha256": "550649f81910c0d7b3dbcbd67b5e67aff0a40e9f8f36be70e688d628ceab2c6f"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a narrow, orderly clerk's chamber in a gothic records hall at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A tall standing desk on the left with stacks of papers squared exactly. The back wall is a grid of hundreds of pigeonholes, each with a rolled paper. On the right, a huge round steel vault door with a ring of brass letter dials around a central wheel. A narrow door on the far left.\n\nThe lower third of the image is open, walkable ground: the polished floor runs across the lower third. It is lit by a single lamp on the desk and moonlight with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0113-v1.png",
-          "sha256": "d9d2d50164a9516d041738a77a969fe47d406c2a54bb12c3ec613bac6ce8afcf",
-          "mediaType": "image/png"
+          "file": "IMG-0113-v1.webp",
+          "sha256": "160215f0d706bf8d9cd811cc7b81be5cad18f2f1108c2a7eafbcb2a79713e7d3",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0113-v2.png",
-          "sha256": "cd02f162e3f1de16c480d337aae37cb890a3d6b1ff21bdd0a89d41c4e78f87c0",
-          "mediaType": "image/png"
+          "file": "IMG-0113-v2.webp",
+          "sha256": "c8e09b6abf6bf70980dfe3b426adf2fb710105a291f8bb2b69fbb50436224fdf",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0113-v3.png",
-          "sha256": "3385f0b4b0e8732c403ae9fcdbfcd3d2b370adbe75040bcb40c357a6ea4da8a3",
-          "mediaType": "image/png"
+          "file": "IMG-0113-v3.webp",
+          "sha256": "abf0476b2330350fa9c2e3da4ff04fd4773eb48be8c593924f7ea51042ac5495",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,8 +82,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque scenes using both references and your prompt exactly as written.",
-            "Two images are complete. I’m generating the third with the same references and exact prompt.",
+            "I\u2019ll generate three wide, opaque scenes using both references and your prompt exactly as written.",
+            "Two images are complete. I\u2019m generating the third with the same references and exact prompt.",
             "DONE."
           ]
         }

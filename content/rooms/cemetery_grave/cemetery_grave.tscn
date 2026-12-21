@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/cemetery_grave/cemetery_grave.gd" id="1_t15s2"]
-[ext_resource type="Texture2D" path="res://content/rooms/cemetery_grave/art/bg_now.png" id="2_busjn"]
+[ext_resource type="Texture2D" path="res://content/rooms/cemetery_grave/art/bg_now.webp" id="2_busjn"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_ubsci"]
 [ext_resource type="Texture2D" path="res://content/rooms/cemetery_grave/art/depth_now.png" id="4_0p6gd"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_8eo58"]

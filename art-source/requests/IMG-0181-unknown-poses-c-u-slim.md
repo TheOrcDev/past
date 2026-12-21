@@ -26,8 +26,8 @@ Plan 010: the front and back sheets copied the mannequin's heavy build and cut t
   "background": "transparent",
   "references": [
     "art-source/work/characters/unknown2/guides/sheets/poses_c_u.png",
-    "art-source/raw/IMG-0157/IMG-0157-v2.png",
-    "art-source/raw/IMG-0160/IMG-0160-v3.png"
+    "art-source/raw/IMG-0157/IMG-0157-v2.webp",
+    "art-source/raw/IMG-0160/IMG-0160-v3.webp"
   ],
   "mask": null
 }

@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/greybox_courtyard/greybox_courtyard.gd" id="1_4kh5i"]
-[ext_resource type="Texture2D" path="res://content/rooms/greybox_courtyard/art/bg_now.png" id="2_0f46f"]
+[ext_resource type="Texture2D" path="res://content/rooms/greybox_courtyard/art/bg_now.webp" id="2_0f46f"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="3_sgw35"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="4_x5usk"]
 [ext_resource type="Script" path="res://src/core/exit.gd" id="5_fjghn"]

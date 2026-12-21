@@ -1,6 +1,6 @@
 {
   "display_name": "Gate of the Hall of Records",
-  "now": "art-source/raw/IMG-0109/IMG-0109-v1.png",
+  "now": "art-source/raw/IMG-0109/IMG-0109-v1.webp",
   "walk": [
     [
       100,
@@ -173,5 +173,5 @@
     "aim": 160
   },
   "id": "records_gate",
-  "then": "art-source/raw/IMG-0126/IMG-0126-v1.png"
+  "then": "art-source/raw/IMG-0126/IMG-0126-v1.webp"
 }

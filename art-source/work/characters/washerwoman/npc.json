@@ -1,5 +1,5 @@
 {
-  "id": "washerwoman", "speaker": "Washerwoman", "painting": "art-source/raw/IMG-0085/IMG-0085-v1.png",
+  "id": "washerwoman", "speaker": "Washerwoman", "painting": "art-source/raw/IMG-0085/IMG-0085-v1.webp",
   "height": 330, "feet": [500, 1430], "speech": [560, 60], "subtitle_color": [0.92, 0.8, 0.78], "grid": 28,
   "aliases": ["Maud"],
   "bones": [

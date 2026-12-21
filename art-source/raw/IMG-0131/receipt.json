@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0114/IMG-0114-v3.png",
-          "sha256": "0a11c7d96af90a0780ec713c4abaf6556e3fc3c4103a88a97a537c0b8950e5c0"
+          "path": "art-source/raw/IMG-0114/IMG-0114-v3.webp",
+          "sha256": "e0be9dca9fd4c624c7fe4fc886f394fc92244678e28e60392db04e7b969c4a1f"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the empty lectern from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: the slanted top of the ornate lectern fills the frame: a clean rectangle in the thick dust where a huge book lay, and loose open brass chains with an unlocked padlock hanging off the sides, moonlight from above.\n\nNo readable text, letters or numbers anywhere. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0131-v1.png",
-          "sha256": "2e4addfea6bb2272a7598dbcb704b2a0390a5a736189bab197bccd15bb86576a",
-          "mediaType": "image/png"
+          "file": "IMG-0131-v1.webp",
+          "sha256": "a22078ae72e5d58b50e24d5a1e0ada016188274effb911454f083b627b6d0caa",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0131-v2.png",
-          "sha256": "e0a2283012c77327bcaf7f0439180d6f30237ac4474316ad27d606134a74fc91",
-          "mediaType": "image/png"
+          "file": "IMG-0131-v2.webp",
+          "sha256": "f63727a5135856d4bde8a591ba244728848319f46bed3b1673b376d90cc50555",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque edits using your exact prompt and the attached reference.",
+            "I\u2019ll generate two wide, opaque edits using your exact prompt and the attached reference.",
             "DONE."
           ]
         }

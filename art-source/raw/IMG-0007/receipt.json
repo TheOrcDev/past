@@ -1,6 +1,6 @@
 {
   "id": "IMG-0007",
-  "title": "Cemetery vista, ring 1 (2× detail)",
+  "title": "Cemetery vista, ring 1 (2\u00d7 detail)",
   "rounds": [
     {
       "round": 1,
@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/work/reveal/cemetery/ring1_source.png",
-          "sha256": "817ab066a3cc4c6c3df81ab67113718e66fc2225dc4f4cecfb64512514164ca5"
+          "path": "art-source/work/reveal/cemetery/ring1_source.webp",
+          "sha256": "4032dba35d39a90df6367aea826207b98f3eef268e465aaf551e95d8254f5959"
         }
       ],
       "mask": null,
       "prompt": "This image is a crop from a wide painting of a misty gothic cemetery at night. Repaint it as a full-resolution painting of the same view. Keep the composition, the horizon, the shapes, the values and every object exactly where they are, so it lines up with the crop when scaled up.\n\nAdd the fine detail a closer view would show: weathered stone and moss on the graves, cracks, wrought-iron fence detail, grass and dead weeds, wet cobblestones on the path, drifting fog. The same monochrome greyscale ink-wash style as the source.\n\nNo people, figures or creatures. No text, watermark or border.",
       "files": [
         {
-          "file": "IMG-0007-v1.png",
-          "sha256": "0cc7f5f6f0c92f0403316dc1b72db8a44de5b20bd1d03ebb21dd342346cc43ee",
-          "mediaType": "image/png"
+          "file": "IMG-0007-v1.webp",
+          "sha256": "8b6ce325d748a9e8ff8c21504eda102c363c2df1e2a489013ec4af66faf7190d",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0007-v2.png",
-          "sha256": "1eecf5df010dfc72442f12cb19d14c1873b5d59b74c0084bee7f8d54d1653367",
-          "mediaType": "image/png"
+          "file": "IMG-0007-v2.webp",
+          "sha256": "a5596122aec48a597a8ac301d36fb6cd75b406b7d741fa7965ab0ace80350bbc",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

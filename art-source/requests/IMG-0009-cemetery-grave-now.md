@@ -29,7 +29,7 @@ of the opening reveal (IMG-0006) and follow the room composition rules
   "quality": "medium",
   "n": 2,
   "background": "opaque",
-  "references": ["art-source/raw/IMG-0006/IMG-0006-v1.png"],
+  "references": ["art-source/raw/IMG-0006/IMG-0006-v1.webp"],
   "mask": null
 }
 ```
@@ -74,7 +74,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-10T20:21Z | IMG-0009-v1.png, IMG-0009-v2.png | openai/gpt-image-2.5-flare | 2560x1440 / medium | 0.056 |
+| 1 | 2026-10-10T20:21Z | IMG-0009-v1.webp, IMG-0009-v2.webp | openai/gpt-image-2.5-flare | 2560x1440 / medium | 0.056 |
 
 ## Review
 

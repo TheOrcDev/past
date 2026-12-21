@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0075/IMG-0075-v1.png",
-          "sha256": "8414c115e60182f6570bfa4578557456b208025389d4f16b54a4af73a3c11b97"
+          "path": "art-source/raw/IMG-0075/IMG-0075-v1.webp",
+          "sha256": "11ee966d938163d3de60cb13e8726e259c68a6f182a895e5860be73bb6f5df8c"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: every house, the sluice house and its door and window, the rooftops, the chapel spire and the landing. Only change the time and the condition.\n\nRestore the same street to how it looked decades earlier, before the flood, on a bright morning, in full rich warm color, as a painterly gothic matte painting: no floodwater: a dry cobbled street between the houses with a narrow clear canal running down its side, gardens and window boxes, the sluice house's door open with a keeper's bench beside it, laundry in bright colors on the lines, the chapel spire whole with its bell, warm sunshine. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0092-v1.png",
-          "sha256": "0b9798400377c0675310b328f96db3cdf1616837100199a62cc8554c1b5fc0e7",
-          "mediaType": "image/png"
+          "file": "IMG-0092-v1.webp",
+          "sha256": "19a1383a8d26ee89f76d642565555af133ac101e0fee509d674ffd0db45a9dbf",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0092-v2.png",
-          "sha256": "c75c21cf6e170edc68e24c277a47566fc37d380a73f68b65191b77163371e31f",
-          "mediaType": "image/png"
+          "file": "IMG-0092-v2.webp",
+          "sha256": "d64f0abac0a11459fa415fcef4a10381b0efecde0ad8d0e63a44d5e3a0201c34",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using your exact prompt and the attached image.",
+            "I\u2019ll generate two edits using your exact prompt and the attached image.",
             "DONE."
           ]
         }

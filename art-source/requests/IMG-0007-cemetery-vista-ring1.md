@@ -26,7 +26,7 @@ reveal starts. The geometry is in `art-source/work/reveal/cemetery/rings.json`.
   "quality": "medium",
   "n": 2,
   "background": "opaque",
-  "references": ["art-source/work/reveal/cemetery/ring1_source.png"],
+  "references": ["art-source/work/reveal/cemetery/ring1_source.webp"],
   "mask": null
 }
 ```
@@ -65,7 +65,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-10T09:05Z | IMG-0007-v1.png, IMG-0007-v2.png | openai/gpt-image-2.5-sunburst | 3072x1072 / medium | 0.030 |
+| 1 | 2026-10-10T09:05Z | IMG-0007-v1.webp, IMG-0007-v2.webp | openai/gpt-image-2.5-sunburst | 3072x1072 / medium | 0.030 |
 
 ## Review
 

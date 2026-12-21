@@ -1,6 +1,6 @@
 {
   "display_name": "Drowned chapel",
-  "now": "art-source/raw/IMG-0078/IMG-0078-v3.png",
+  "now": "art-source/raw/IMG-0078/IMG-0078-v3.webp",
   "walk": [
     [
       880,
@@ -164,5 +164,5 @@
     "aim": 200
   },
   "id": "drowned_chapel",
-  "then": "art-source/raw/IMG-0090/IMG-0090-v2.png"
+  "then": "art-source/raw/IMG-0090/IMG-0090-v2.webp"
 }

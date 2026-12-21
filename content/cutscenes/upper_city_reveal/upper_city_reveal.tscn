@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" path="res://src/systems/cinematics/reveal_stage.gd" id="1_mgoow"]
 [ext_resource type="Script" path="res://src/systems/cinematics/reveal.gd" id="2_hp3bx"]
-[ext_resource type="Texture2D" path="res://content/cutscenes/upper_city_reveal/art/ring0.png" id="3_um53k"]
-[ext_resource type="Texture2D" path="res://content/cutscenes/upper_city_reveal/art/ring1.png" id="4_1frak"]
-[ext_resource type="Texture2D" path="res://content/cutscenes/upper_city_reveal/art/ring2.png" id="5_7cesi"]
+[ext_resource type="Texture2D" path="res://content/cutscenes/upper_city_reveal/art/ring0.webp" id="3_um53k"]
+[ext_resource type="Texture2D" path="res://content/cutscenes/upper_city_reveal/art/ring1.webp" id="4_1frak"]
+[ext_resource type="Texture2D" path="res://content/cutscenes/upper_city_reveal/art/ring2.webp" id="5_7cesi"]
 [ext_resource type="Script" path="res://src/systems/unknown/unknown_body.gd" id="6_eq27g"]
 [ext_resource type="Resource" path="res://content/characters/unknown/unknown_sprites.tres" id="7_pt5k8"]
 

@@ -1,11 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/aqueduct_foot/aqueduct_foot.gd" id="1_ncwac"]
-[ext_resource type="Texture2D" path="res://content/rooms/aqueduct_foot/art/bg_now.png" id="2_2ynma"]
+[ext_resource type="Texture2D" path="res://content/rooms/aqueduct_foot/art/bg_now.webp" id="2_2ynma"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_08m3w"]
 [ext_resource type="Texture2D" path="res://content/rooms/aqueduct_foot/art/depth_now.png" id="4_bu2ip"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_b62y4"]
-[ext_resource type="Texture2D" path="res://content/rooms/aqueduct_foot/art/bg_then.png" id="6_sfgf1"]
+[ext_resource type="Texture2D" path="res://content/rooms/aqueduct_foot/art/bg_then.webp" id="6_sfgf1"]
 [ext_resource type="Script" path="res://src/systems/effects/dust_motes.gd" id="7_rrcma"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="8_4d5gs"]
 [ext_resource type="Script" path="res://src/core/exit.gd" id="9_ditxw"]

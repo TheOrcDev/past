@@ -25,7 +25,7 @@ The `unsent_letter` close-up in `dove_room` (`docs/story/ch4-puzzles.md`).
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0017/IMG-0017-v3.png"
+    "art-source/raw/IMG-0017/IMG-0017-v3.webp"
   ],
   "mask": null
 }
@@ -68,7 +68,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T01:25Z | IMG-0145-v1.png, IMG-0145-v2.png, IMG-0145-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T01:25Z | IMG-0145-v1.webp, IMG-0145-v2.webp, IMG-0145-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

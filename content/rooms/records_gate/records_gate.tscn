@@ -1,11 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/records_gate/records_gate.gd" id="1_ieav5"]
-[ext_resource type="Texture2D" path="res://content/rooms/records_gate/art/bg_now.png" id="2_pom0e"]
+[ext_resource type="Texture2D" path="res://content/rooms/records_gate/art/bg_now.webp" id="2_pom0e"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_rnwk1"]
 [ext_resource type="Texture2D" path="res://content/rooms/records_gate/art/depth_now.png" id="4_1vr4e"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_2sk4h"]
-[ext_resource type="Texture2D" path="res://content/rooms/records_gate/art/bg_then.png" id="6_i4ghf"]
+[ext_resource type="Texture2D" path="res://content/rooms/records_gate/art/bg_then.webp" id="6_i4ghf"]
 [ext_resource type="Script" path="res://src/systems/effects/dust_motes.gd" id="7_ua00d"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="8_n2a0d"]
 [ext_resource type="Script" path="res://src/core/exit.gd" id="9_chybt"]

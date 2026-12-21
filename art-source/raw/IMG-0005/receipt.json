@@ -12,26 +12,34 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0001/IMG-0001-v1.png",
-          "sha256": "1ea2d102a8e59a2eead4d5e9457dc883a20072c8cffefccf5eecc3dd10ee6634"
+          "path": "art-source/raw/IMG-0001/IMG-0001-v1.webp",
+          "sha256": "7b4902391948ae3640c88bcecc9e4ac4ee47798c089de9f87d70020a5d8f4be2"
         },
         {
-          "path": "docs/reference/concept-05-cathedral-then.png",
-          "sha256": "87b6cb98487885b551c2172cb7c1423e29fdbe379e35519fd703a8066e2a66b6"
+          "path": "docs/reference/concept-05-cathedral-then.webp",
+          "sha256": "1bfa01d474e78b978c532986f97bd5f46c574fff66e8dba21030cca5c4744dd3"
         }
       ],
       "mask": null,
       "prompt": "Edit the first image: show this exact cathedral nave as it looked in its golden age, before it fell into ruin. Keep the composition, camera, perspective and every architectural element exactly where it is. The pillars, arches, rose window, altar, the statue on its pedestal at the left, the chandeliers, the banners and the line of the floor must all line up with the first image, so the two pictures can be crossfaded.\n\nRestore it to full color:\n- the stone is clean white and cream marble with gold ornament;\n- the stained-glass windows glow in rich, saturated colors, and the rose window blazes with color;\n- deep blue banners embroidered with gold hang whole;\n- the chandeliers hold lit candles, and white lilies stand in tall golden vases;\n- the floor is polished marble that reflects the warm light;\n- warm golden sunlight streams through the windows in visible rays, and the air is clear and bright, with no fog.\n\nUse the second image only as a guide for the colors, materials and mood, not for the composition.\n\nNo people, figures or creatures. No text, watermark or border.",
       "files": [
         {
-          "file": "IMG-0005-v1.png",
-          "sha256": "b295e3f673be5761b43d9212dbed15be85cc28e969aa8444e2b93fc89e847d80",
-          "mediaType": "image/png"
+          "file": "IMG-0005-v1.webp",
+          "sha256": "5c20121d00bfd07057ce466da7025309030817f5e2f9d5f63b76e6ec0a62eabb",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0005-v2.png",
-          "sha256": "93dc63420125e94f75426e813116be1e4f68f3dd4e320e9bb3e301ad58e237b8",
-          "mediaType": "image/png"
+          "file": "IMG-0005-v2.webp",
+          "sha256": "80e3f6bb3affd650103c180335d44628d5db6d18c318bd38e3de57c6a03433b5",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

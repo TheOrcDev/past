@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0037/IMG-0037-v1.png",
-          "sha256": "a11e4711f0eaa6c29474d071a755afad10ef4b4a5a2f66592e99d555b0640ed5"
+          "path": "art-source/raw/IMG-0037/IMG-0037-v1.webp",
+          "sha256": "c2ea9336719d89ae89b0a9c327386b1256abdd2ad2c490e2d5126b0aa839eb03"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the bridge and its lamp, the canal, the houses on both banks, the moored boat, the quay and the clock tower. Only change the time and the condition.\n\nRestore the same canal bridge to how it looked decades earlier, on a golden afternoon, in full rich warm color, as a painterly gothic matte painting: clear green water reflecting the sky, the moored boat freshly painted red and blue, flower pots along the bridge's parapet, laundry and bunting between the houses, the lamp lit warm, the clock tower's face gilded, a warm sunset sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0046-v1.png",
-          "sha256": "0876d7a24c79fd400016c355f519c0c53bcbe7403fc0fffb0f40eb335dfa7350",
-          "mediaType": "image/png"
+          "file": "IMG-0046-v1.webp",
+          "sha256": "b5f5238462de0e880f70bddb1c41132ee3c757ecc0fc92ab821cbe81257bece3",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0046-v2.png",
-          "sha256": "7356f37ecfdae7c8c409841a9fa44b6819bb944f05e3a53d370883f5279e05e8",
-          "mediaType": "image/png"
+          "file": "IMG-0046-v2.webp",
+          "sha256": "bad34a57c2372bfb1e4b4c4df2cfccee5ea52b923980f5a446d96e940aabfc99",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque edits using your prompt verbatim.",
+            "I\u2019ll generate two wide, opaque edits using your prompt verbatim.",
             "DONE."
           ]
         }

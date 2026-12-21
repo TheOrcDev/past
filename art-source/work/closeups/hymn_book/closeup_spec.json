@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/hymn_book/art/bg.png",
+  "background": "res://content/closeups/hymn_book/art/bg.webp",
   "hotspots": [
     {
       "id": "words",

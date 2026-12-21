@@ -25,7 +25,7 @@ Room 10 of chapter 4, `grave_at_dawn` (atlas): the epilogue. The same compositio
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0009/IMG-0009-v1.png"
+    "art-source/raw/IMG-0009/IMG-0009-v1.webp"
   ],
   "mask": null
 }
@@ -61,7 +61,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T01:23Z | IMG-0142-v1.png, IMG-0142-v2.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T01:23Z | IMG-0142-v1.webp, IMG-0142-v2.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

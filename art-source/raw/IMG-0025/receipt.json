@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0015/IMG-0015-v1.png",
-          "sha256": "5fd82fbffc58e1b5962178062a210b6c64d9c2f44ca303d050c237e23d99b6e7"
+          "path": "art-source/raw/IMG-0015/IMG-0015-v1.webp",
+          "sha256": "9a6b7967017399e8dbb7cdaac1f230b8dc3153ab60394ea464ee1509a5c9fec6"
         }
       ],
       "mask": null,
       "prompt": "A close-up of one of the arched burial niches in the back wall from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: a single stone niche fills the frame straight on: inside it, a small stone urn and a dry, crumbling wreath; below it, a rectangular stone name plaque scraped smooth, covered in fresh, careful chisel marks where letters used to be. Candle stubs and skulls at the edges, cold moonlight from above.\n\nNo readable text, letters or numbers anywhere. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0025-v1.png",
-          "sha256": "480018e523a7c10879f0e1718d067c74bd46306d387c67161a0872dc1e955043",
-          "mediaType": "image/png"
+          "file": "IMG-0025-v1.webp",
+          "sha256": "387ffd1042a65c0bfd46657c829a24e84f81bb2a7a22f2d7cbecbee3ddc3f8a4",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0025-v2.png",
-          "sha256": "7d6fd93dfecabe4968772f18dd159bae3ca11ba7b26c93b73ebe0857b7667bfb",
-          "mediaType": "image/png"
+          "file": "IMG-0025-v2.webp",
+          "sha256": "18732e3af978abb2036f1438d5de6d399172651b316c5e6722285d2011e41f6c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque images using the reference and your exact prompt.",
+            "I\u2019ll generate two wide, opaque images using the reference and your exact prompt.",
             "DONE."
           ]
         }

@@ -25,6 +25,7 @@ Bun loads it automatically. Agents never write, print or commit `.env`.
 | `art/` | Image processing (Python, `uv`), from plan 002 |
 | `audio/` | ElevenLabs pipeline (Bun + TypeScript), from plan 003 |
 | `blender/` | Character build, rig, keyframe and render scripts, from plan 002 |
+| `compress_media.py` | PNG → WebP q90 for painterly LFS images (decision #57). Sprite sheets, depth maps and cutouts stay PNG. |
 
 ## Gateway credentials
 

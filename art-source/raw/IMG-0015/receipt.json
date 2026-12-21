@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/style/cathedral-nave-now-style-key.png",
-          "sha256": "1ea2d102a8e59a2eead4d5e9457dc883a20072c8cffefccf5eecc3dd10ee6634"
+          "path": "art-source/style/cathedral-nave-now-style-key.webp",
+          "sha256": "7b4902391948ae3640c88bcecc9e4ac4ee47798c089de9f87d70020a5d8f4be2"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a low vaulted crypt beneath a cemetery chapel: an ossuary, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: The side walls are built of stacked skulls and long bones in neat rows. Along the back wall, three tiers of small arched burial niches, each with a small stone name plaque scraped smooth and blank. Stubs of melted candles stand on ledges. High on the right, on a stone ledge just below the vault, a crow's nest of twigs glinting with small scraps of metal and glass. On the left, a narrow stone stair climbs up to a heavy wooden door.\n\nThe lower third of the image is open, walkable ground: the crypt's stone floor is clear and open in the middle. It is lit by a pale shaft of moonlight falling from an iron grate in the vault onto the floor with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0015-v1.png",
-          "sha256": "5fd82fbffc58e1b5962178062a210b6c64d9c2f44ca303d050c237e23d99b6e7",
-          "mediaType": "image/png"
+          "file": "IMG-0015-v1.webp",
+          "sha256": "9a6b7967017399e8dbb7cdaac1f230b8dc3153ab60394ea464ee1509a5c9fec6",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0015-v2.png",
-          "sha256": "cb14f1ab7c50f42a7598b8c32b089c9f08530ea42ef1b833d687aa4392105337",
-          "mediaType": "image/png"
+          "file": "IMG-0015-v2.webp",
+          "sha256": "e6f23004e14222790096729b66c044b45bcb47da0d9a83bc1133836b82d84ddd",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0015-v3.png",
-          "sha256": "e1010111ec88fdbb0bdf36ac839ca1795b8fdc8ecfa35eb9656cddb639d2d8d6",
-          "mediaType": "image/png"
+          "file": "IMG-0015-v3.webp",
+          "sha256": "5df2a0778f5362d3f7d825a0a7f22adbc25f53e010b1fbc2f1caffe90aece3f3",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the attached reference and your prompt exactly as written.",
+            "I\u2019ll generate three wide, opaque images using the attached reference and your prompt exactly as written.",
             "DONE."
           ]
         }

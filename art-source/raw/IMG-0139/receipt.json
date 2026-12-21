@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0017/IMG-0017-v3.png",
-          "sha256": "a66436e3476179ff8d3fa127202b2a2a4309e0f2788e15d1229c22a60d564b2a"
+          "path": "art-source/raw/IMG-0017/IMG-0017-v3.webp",
+          "sha256": "51b7903026405ea7f649d11289caea651978b2dfb39ffb551027ffff2218016b"
         },
         {
-          "path": "art-source/raw/IMG-0064/IMG-0064-v1.png",
-          "sha256": "a8400af03b8f535b02032ab1de3370e18a70c8d6a2864046219aa3ad6a9454f6"
+          "path": "art-source/raw/IMG-0064/IMG-0064-v1.webp",
+          "sha256": "7220ecfe7a29824da30b978a2f7f10e87d03ad8843e04f4c83bbe16d35fb6f9d"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the inside of a tall gothic bell tower with a spiral stone stair at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A stone spiral stair winds up the inside walls of a square tower; thick bell ropes hang straight down the middle from the darkness above. Narrow lancet windows let in moonlight. A door at the bottom left, the stair rising out of frame at the top right.\n\nThe lower third of the image is open, walkable ground: the stone landing at the bottom of the stair runs across the lower third. It is lit by moonlight from lancet windows with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0139-v1.png",
-          "sha256": "b4859fa86dfb9bf79426bc5156205e8bb2aa1c37dc6b102e685989cd9857f750",
-          "mediaType": "image/png"
+          "file": "IMG-0139-v1.webp",
+          "sha256": "d48531a09a4878fb0850f12d08fa6cf50baabf760b6e4b98679c5ebec9835561",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0139-v2.png",
-          "sha256": "0f6a4b2fa4b837d7b1f12b6ab11481bc17f468173e131ea1d3be417a8301912c",
-          "mediaType": "image/png"
+          "file": "IMG-0139-v2.webp",
+          "sha256": "aaa8be73542f82a82686d972f94b748969ce37bf3b8b0ef708e56dbeb7a22052",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0139-v3.png",
-          "sha256": "36ba9c5976905ed76ab77fb0a14a9cc0774ebb10f4d8fcd54726277c4b42ef30",
-          "mediaType": "image/png"
+          "file": "IMG-0139-v3.webp",
+          "sha256": "bccdf9702deadd58bc71d5e6988301e8cd5f809e9be8e15a35b750289c338940",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,7 +82,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using your prompt exactly and both references each time.",
+            "I\u2019ll generate three wide, opaque images using your prompt exactly and both references each time.",
             "DONE."
           ]
         }

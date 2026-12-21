@@ -1,8 +1,8 @@
 {
   "id": "choir_loft",
   "display_name": "Choir loft",
-  "now": "art-source/raw/IMG-0017/IMG-0017-v3.png",
-  "then": "art-source/raw/IMG-0023/IMG-0023-v2.png",
+  "now": "art-source/raw/IMG-0017/IMG-0017-v3.webp",
+  "then": "art-source/raw/IMG-0023/IMG-0023-v2.webp",
   "walk": [[80, 805], [650, 800], [1100, 795], [1500, 835], [1700, 885], [1750, 1040], [150, 1040], [70, 905]],
   "scale_zones": {"far_y": 798, "far_scale": 0.82, "near_y": 1040, "near_scale": 1.05},
   "markers": {"default": [800, 910], "from_cloister": [190, 850]},

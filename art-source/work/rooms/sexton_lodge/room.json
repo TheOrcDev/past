@@ -1,8 +1,8 @@
 {
   "id": "sexton_lodge",
   "display_name": "Gravedigger's lodge",
-  "now": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-  "then": "art-source/raw/IMG-0020/IMG-0020-v1.png",
+  "now": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+  "then": "art-source/raw/IMG-0020/IMG-0020-v1.webp",
   "walk": [[300, 800], [600, 748], [1350, 748], [1600, 792], [1660, 840], [1750, 1040], [150, 1040], [180, 880]],
   "scale_zones": {"far_y": 750, "far_scale": 0.8, "near_y": 1040, "near_scale": 1.05},
   "markers": {"default": [820, 900], "from_gate": [470, 820]},

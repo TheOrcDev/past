@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         },
         {
-          "path": "art-source/raw/IMG-0062/IMG-0062-v1.png",
-          "sha256": "ed051eeb78e48107feb34bb73402af5139a6dcfd4f62b8f13d063ba93a70ac95"
+          "path": "art-source/raw/IMG-0062/IMG-0062-v1.webp",
+          "sha256": "a88daed730eb776cd03b32c84443ace04a2387c2cecf0c9e1054d6f04aa09366"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the inside of an old stone sluice house built over a channel, at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: The floor is a stone gallery above a dark rushing channel. In the centre, a huge iron gate wheel on a geared spindle, rusted solid. On the right, a tall gauge post marked with levels, drowned in silt. On the left, a sloping desk with a pinned yellowed paper petition, and a high window with a stone ledge through which moonlight falls. Chains, levers and rust everywhere.\n\nThe lower third of the image is open, walkable ground: the stone gallery floor runs across the lower third. It is lit by moonlight through the high window with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0077-v1.png",
-          "sha256": "815d4c4337ef7e387cb7f2026328ffc841a8ca6cc5fe73b0e54dc74ca653ba5d",
-          "mediaType": "image/png"
+          "file": "IMG-0077-v1.webp",
+          "sha256": "f880d86f5c585aced325d398340f4a3600b3c9215c36befaaf19019be23ad91a",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0077-v2.png",
-          "sha256": "722bf7ec5aa6b78483bf78fc3bc2dbee4adfa7f0e45d6ae38f13c341222d992e",
-          "mediaType": "image/png"
+          "file": "IMG-0077-v2.webp",
+          "sha256": "5393fa9d4bd65dde70f31b54391430d72415ac10a13f1b80b9f8f9f0cc4fa4b6",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0077-v3.png",
-          "sha256": "0402efa3dcd32eade5a4b986c6bef43dfde5df5ec98431ec1f4677bea5c9bef3",
-          "mediaType": "image/png"
+          "file": "IMG-0077-v3.webp",
+          "sha256": "84b216074d943a777d3ad8a12ebce1d306eefe8f1484ea943e29eeda3d32e693",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,7 +82,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using both references and your prompt exactly as provided.",
+            "I\u2019ll generate three wide, opaque images using both references and your prompt exactly as provided.",
             "DONE."
           ]
         }

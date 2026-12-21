@@ -1,7 +1,7 @@
 {
   "rings": [
     {
-      "texture": "res://content/cutscenes/greybox_vista/art/ring0.png",
+      "texture": "res://content/cutscenes/greybox_vista/art/ring0.webp",
       "position": [
         0.0,
         0.0
@@ -9,7 +9,7 @@
       "scale": 1.0
     },
     {
-      "texture": "res://content/cutscenes/greybox_vista/art/ring1.png",
+      "texture": "res://content/cutscenes/greybox_vista/art/ring1.webp",
       "position": [
         768.0,
         450.0

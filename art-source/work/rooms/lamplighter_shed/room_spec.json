@@ -4,13 +4,13 @@
     "now": [
       {
         "name": "Background",
-        "texture": "res://content/rooms/lamplighter_shed/art/bg_now.png"
+        "texture": "res://content/rooms/lamplighter_shed/art/bg_now.webp"
       }
     ],
     "then": [
       {
         "name": "Background",
-        "texture": "res://content/rooms/lamplighter_shed/art/bg_then.png"
+        "texture": "res://content/rooms/lamplighter_shed/art/bg_then.webp"
       }
     ]
   },

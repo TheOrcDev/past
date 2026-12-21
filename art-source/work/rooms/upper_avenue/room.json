@@ -1,6 +1,6 @@
 {
   "display_name": "Upper avenue",
-  "now": "art-source/raw/IMG-0104/IMG-0104-v1.png",
+  "now": "art-source/raw/IMG-0104/IMG-0104-v1.webp",
   "walk": [
     [
       100,
@@ -238,5 +238,5 @@
     "aim": 200
   },
   "id": "upper_avenue",
-  "then": "art-source/raw/IMG-0120/IMG-0120-v1.png"
+  "then": "art-source/raw/IMG-0120/IMG-0120-v1.webp"
 }

@@ -25,7 +25,7 @@ Ring 1 of `old_town_reveal`: the centre of ring 0 repainted with twice the detai
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/work/reveal/old_town_reveal/ring1_source.png"
+    "art-source/work/reveal/old_town_reveal/ring1_source.webp"
   ],
   "mask": null
 }
@@ -64,7 +64,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T00:04Z | IMG-0065-v1.png, IMG-0065-v2.png | openai/gpt-image-2.5-sunburst | 3072x1072 / high | 0.091 |
+| 1 | 2026-10-12T00:04Z | IMG-0065-v1.webp, IMG-0065-v2.webp | openai/gpt-image-2.5-sunburst | 3072x1072 / high | 0.091 |
 
 ## Review
 

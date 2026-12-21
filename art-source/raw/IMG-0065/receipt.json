@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/work/reveal/old_town_reveal/ring1_source.png",
-          "sha256": "4e802ae733bec01f5e5feea17c2bc6667442d85a9b2f665428abb55f49a67fef"
+          "path": "art-source/work/reveal/old_town_reveal/ring1_source.webp",
+          "sha256": "8473ecb07d18076c49699a14bbad20bc5c6841db35ce94728378edda099a2354"
         }
       ],
       "mask": null,
       "prompt": "This image is a crop from a wide painting of a ruined gothic old town at night seen from the cathedral steps. Repaint it as a full-resolution painting of the same view. Keep the composition, the horizon, the shapes, the values and every object exactly where they are, so it lines up with the crop when scaled up.\n\nAdd the fine detail a closer view would show: worn flagstones and puddles on the landing, carved stone balustrades, gabled rooftops with slates and chimneys, cold pale lamps in narrow streets, wet cobblestones, drifting fog. The same monochrome greyscale ink-wash style as the source.\n\nNo people, figures or creatures. No text, watermark or border.",
       "files": [
         {
-          "file": "IMG-0065-v1.png",
-          "sha256": "5bbc1a0fe520ec76a0f70e8526b607870469e93ca8667d66e7b9c873921c007a",
-          "mediaType": "image/png"
+          "file": "IMG-0065-v1.webp",
+          "sha256": "5f4c07a72298d1b9f6ec3e2a4b5f18735dee48b6e426a1f45cb9536498b030fe",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0065-v2.png",
-          "sha256": "bf65fb6b12fa91f38cb130de3ca8ca8cc3f3f0301465aecae831f8b5b18e2373",
-          "mediaType": "image/png"
+          "file": "IMG-0065-v2.webp",
+          "sha256": "e07db55ba829b9bd7c178c6fdbfb7dcc0e67bd3dbdb061bf3b54652cd8e05598",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

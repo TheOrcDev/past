@@ -25,8 +25,8 @@ Room 9 of chapter 3, `magistrate_office` (`docs/story/atlas.md`, `docs/story/ch3
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0014/IMG-0014-v2.png",
-    "art-source/raw/IMG-0063/IMG-0063-v1.png"
+    "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+    "art-source/raw/IMG-0063/IMG-0063-v1.webp"
   ],
   "mask": null
 }
@@ -69,7 +69,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T01:02Z | IMG-0112-v1.png, IMG-0112-v2.png, IMG-0112-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T01:02Z | IMG-0112-v1.webp, IMG-0112-v2.webp, IMG-0112-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

@@ -1,7 +1,7 @@
 {
   "id": "pawn_shop",
   "display_name": "The Broker's shop",
-  "now": "art-source/raw/IMG-0036/IMG-0036-v2.png",
+  "now": "art-source/raw/IMG-0036/IMG-0036-v2.webp",
   "walk": [
     [
       150,
@@ -243,5 +243,5 @@
     ],
     "aim": 135
   },
-  "then": "art-source/raw/IMG-0058/IMG-0058-v1.png"
+  "then": "art-source/raw/IMG-0058/IMG-0058-v1.webp"
 }

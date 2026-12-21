@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         },
         {
-          "path": "art-source/raw/IMG-0063/IMG-0063-v1.png",
-          "sha256": "58db2e7b42e05e4f95a7e387f0dffdbbaedab5f895866a286b94d3bcf3cbeae8"
+          "path": "art-source/raw/IMG-0063/IMG-0063-v1.webp",
+          "sha256": "550649f81910c0d7b3dbcbd67b5e67aff0a40e9f8f36be70e688d628ceab2c6f"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the backstage area of an old theatre at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Ropes, pulleys and sandbags hang from the flies. A wooden rack holds three large marionettes on strings: a robed magistrate with a book, a small dove-like woman in a veil, and a thin clerk holding a real long feather quill. Stacked painted flats, a costume trunk, a trapdoor in the floor. On the left, a gap in the curtains back to the stage.\n\nThe lower third of the image is open, walkable ground: the wooden stage floor runs across the lower third. It is lit by a single cold work light with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0108-v1.png",
-          "sha256": "c2a6fac4bdd7eb425117c388523fc2d47d0133d27d4f8b09adb11eaca1af6982",
-          "mediaType": "image/png"
+          "file": "IMG-0108-v1.webp",
+          "sha256": "25e4c27cc2b5985d9eb8c73e84f60e6bf0abbd73858f18f848a174a9b076b408",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0108-v2.png",
-          "sha256": "598fd948310fa1987a2be41bd1f3dda58387242a87684a5c9bda4cb6a4816b07",
-          "mediaType": "image/png"
+          "file": "IMG-0108-v2.webp",
+          "sha256": "ed469af8253714af654c8b1ea643053ec6cd53404a15cf55a5d36398579c6d9c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0108-v3.png",
-          "sha256": "34b824327037f6a0066eadd081141ff180ea058be3ed8d281547ccdf1447706b",
-          "mediaType": "image/png"
+          "file": "IMG-0108-v3.webp",
+          "sha256": "abd7d88dc4d8c10e2d47fe158fd63a0bd0857c794da42426276de6af76f92fae",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,8 +82,8 @@
             }
           ],
           "messages": [
-            "I’ll use the image generation tool for three separate edits, each with both references and your prompt verbatim.",
-            "Two images are complete. I’m generating the third with the same references and unchanged prompt.",
+            "I\u2019ll use the image generation tool for three separate edits, each with both references and your prompt verbatim.",
+            "Two images are complete. I\u2019m generating the third with the same references and unchanged prompt.",
             "DONE."
           ]
         }

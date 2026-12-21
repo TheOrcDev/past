@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0033/IMG-0033-v1.png",
-          "sha256": "741a52715c196aa2d69ee9cc30c5258aa1cce2f6ba5b85703b5df1f5ad4736c9"
+          "path": "art-source/raw/IMG-0033/IMG-0033-v1.webp",
+          "sha256": "6b0e00c1d91bd276109198aab581cfd5941ffa3966461773169558e872ea4817"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: every lamp post, the shed door and ladder on the left, the houses and shopfronts, the street's curve and the market beyond. Only change the time and the condition.\n\nRestore the same street to how it looked decades earlier, on a summer evening, in full rich warm color, as a painterly gothic matte painting: every lamp burning with a warm golden flame that lights the walls around it, painted shutters open, bright shop signs, flower boxes in every window, the shed door painted green, the market beyond lit and busy-looking, a warm dusk sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0045-v1.png",
-          "sha256": "d2500145a5e5deb7cb0bb9e3232f4e85b00aafb365725a8e6d2b8bac7c0cfd76",
-          "mediaType": "image/png"
+          "file": "IMG-0045-v1.webp",
+          "sha256": "71e7626b890301a70e698065a002e238c61ec57b888320e75c63a9e55ac8f42c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0045-v2.png",
-          "sha256": "749201eb159266d7496f17d5c61356ad4c88fa59d7b6a0fe2c50aa5f1996807d",
-          "mediaType": "image/png"
+          "file": "IMG-0045-v2.webp",
+          "sha256": "e946cdcebd915abe7fe19b64fac9391d97606d60555eb9604917227985a57393",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque edits using the attached image and your exact prompt.",
+            "I\u2019ll generate two wide, opaque edits using the attached image and your exact prompt.",
             "DONE."
           ]
         }

@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0063/IMG-0063-v1.png",
-          "sha256": "58db2e7b42e05e4f95a7e387f0dffdbbaedab5f895866a286b94d3bcf3cbeae8"
+          "path": "art-source/raw/IMG-0063/IMG-0063-v1.webp",
+          "sha256": "550649f81910c0d7b3dbcbd67b5e67aff0a40e9f8f36be70e688d628ceab2c6f"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the front of an ornate baroque theatre in a gothic upper city at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A grand carved facade with columns, masks and a dark marquee of unlit bulbs. Its tall double doors in the centre are wrapped in a heavy iron chain with a padlock. Torn, peeling posters on boards either side of the doors (unreadable), one large playbill frame on the left. Steps up to the doors. On the left, the avenue continues.\n\nThe lower third of the image is open, walkable ground: the paved forecourt in front of the steps runs across the lower third. It is lit by pale moonlight with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0106-v1.png",
-          "sha256": "f01e26de5691f2b243172a846204485892d1861c99444ec51a46f250b33cf086",
-          "mediaType": "image/png"
+          "file": "IMG-0106-v1.webp",
+          "sha256": "282fee5d4e1ae02fcbadfaefd6dbeb6f10580619c25113875e58f74087b78192",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0106-v2.png",
-          "sha256": "7f0a52d8fbad626875c83888ce799219abc2667f9af851651566123f49e48b29",
-          "mediaType": "image/png"
+          "file": "IMG-0106-v2.webp",
+          "sha256": "f3226b77db486c2b50bc3c245f0a3c4625e4cd840a9f262cb3b324bd3da658db",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0106-v3.png",
-          "sha256": "cd57b9d3592fb8496c9e7f04acfc1d3cbb84b9624d82de9059e8cde50ccabd32",
-          "mediaType": "image/png"
+          "file": "IMG-0106-v3.webp",
+          "sha256": "69ebc3a915626649e0da7dc20928442fc3b1938c7a38be38b96924cb41c92e90",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque scenes using the reference and your exact prompt.",
+            "I\u2019ll generate three wide, opaque scenes using the reference and your exact prompt.",
             "DONE."
           ]
         }

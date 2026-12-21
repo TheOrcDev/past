@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0038/IMG-0038-v3.png",
-          "sha256": "d4b0c87a107bc178de73365d91fad3f710f1dfd825b8a26e7fe6061a61186e62"
+          "path": "art-source/raw/IMG-0038/IMG-0038-v3.webp",
+          "sha256": "fadec7a2c6b837ef1921f68eba4250520224d78b6a6cc56586babd426e4031e7"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the notice board, every door, the steps, the tavern door and sign, the balconies and laundry lines. Only change the time and the condition.\n\nRestore the same alley to how it looked decades earlier, on a bright spring morning, in full rich warm color, as a painterly gothic matte painting: every door painted a different color with a shining brass nameplate above it, the notice board holding cheerful handbills for fairs and concerts, flower pots on the steps, colorful laundry on the lines, the tavern sign freshly painted with a picture of a tankard, warm morning sunlight. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0060-v1.png",
-          "sha256": "6c4864b14c5fefaa213c7d908894f86fe3a24ed4e17307fffcb7ae1823a7e2f6",
-          "mediaType": "image/png"
+          "file": "IMG-0060-v1.webp",
+          "sha256": "b717cc1800eca2370fd59384b0d3665f2224d6d97579a67c80e1af039996cc89",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0060-v2.png",
-          "sha256": "b7e783f36b2d352821691195f1b274f5c61fb6d03263d13a06d5189cd685de66",
-          "mediaType": "image/png"
+          "file": "IMG-0060-v2.webp",
+          "sha256": "c54c11af0efb5459232e7381aa524d562936751e027beda13cdeb0a3c99ba0d4",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque edits using the supplied image and exact prompt.",
+            "I\u2019ll generate two wide, opaque edits using the supplied image and exact prompt.",
             "DONE."
           ]
         }

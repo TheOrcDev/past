@@ -25,7 +25,7 @@ The past layer of `choir_loft` (atlas P5), an edit of IMG-0017 v3. The vision "T
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0017/IMG-0017-v3.png"
+    "art-source/raw/IMG-0017/IMG-0017-v3.webp"
   ],
   "mask": null
 }
@@ -65,7 +65,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T22:13Z | IMG-0023-v1.png, IMG-0023-v2.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T22:13Z | IMG-0023-v1.webp, IMG-0023-v2.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

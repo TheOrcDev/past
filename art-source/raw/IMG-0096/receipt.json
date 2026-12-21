@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0079/IMG-0079-v1.png",
-          "sha256": "e369aabb251916c0bd655c31104dfcb4f1ce007a947b8527b471aa6ee63d1cf4"
+          "path": "art-source/raw/IMG-0079/IMG-0079-v1.webp",
+          "sha256": "51b3706383adf9118615aa96d39daedbf7728da47dbba9d5eba025ba4c33ef79"
         }
       ],
       "mask": null,
-      "prompt": "Edit this image in place. Keep absolutely everything exactly the same — composition, every shape, value, texture, fog and light — and remove only the folded canvas stretcher leaning against the wall on the right, filling where it was with what would naturally be behind it, in the same monochrome greyscale ink-wash style. No other change. No people, text or border.",
+      "prompt": "Edit this image in place. Keep absolutely everything exactly the same \u2014 composition, every shape, value, texture, fog and light \u2014 and remove only the folded canvas stretcher leaning against the wall on the right, filling where it was with what would naturally be behind it, in the same monochrome greyscale ink-wash style. No other change. No people, text or border.",
       "files": [
         {
-          "file": "IMG-0096-v1.png",
-          "sha256": "c3399e199fefb21961e35eb62ccea378921c8b45582e386bb574d1474d52db80",
-          "mediaType": "image/png"
+          "file": "IMG-0096-v1.webp",
+          "sha256": "879b713a540d4ab00b19945bb8cf604d02be41cd5f1e537176e0dd51b048e7c0",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0096-v2.png",
-          "sha256": "cb098650eca8e3aa147c756dc6afb6852d4877a835b37d1c1709defca061a51b",
-          "mediaType": "image/png"
+          "file": "IMG-0096-v2.webp",
+          "sha256": "cbd7a16cc1ae920f36fa3317dfd803f5f65dc00d93fca930bfe633be8789b54e",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll run the image edit twice using your prompt exactly.",
+            "I\u2019ll run the image edit twice using your prompt exactly.",
             "DONE"
           ]
         }

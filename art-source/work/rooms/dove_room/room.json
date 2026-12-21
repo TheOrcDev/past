@@ -1,6 +1,6 @@
 {
   "display_name": "The Dove's room",
-  "now": "art-source/raw/IMG-0137/IMG-0137-v1.png",
+  "now": "art-source/raw/IMG-0137/IMG-0137-v1.webp",
   "now_grade": "keep",
   "walk": [
     [
@@ -183,5 +183,5 @@
     "aim": 200
   },
   "id": "dove_room",
-  "then": "art-source/raw/IMG-0150/IMG-0150-v1.png"
+  "then": "art-source/raw/IMG-0150/IMG-0150-v1.webp"
 }
