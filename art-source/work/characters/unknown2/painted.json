@@ -9,7 +9,7 @@
  "sheets": {
   "walk_r": {
    "view": "r",
-   "raw": "art-source/raw/IMG-0160/IMG-0160-v3.png",
+   "raw": "art-source/raw/IMG-0160/IMG-0160-v3.webp",
    "crop": [
     34,
     125,
@@ -70,7 +70,7 @@
   },
   "poses_a_r": {
    "view": "r",
-   "raw": "art-source/raw/IMG-0165/IMG-0165-v1.png",
+   "raw": "art-source/raw/IMG-0165/IMG-0165-v1.webp",
    "thin": 5,
    "cells": [
     [
@@ -125,7 +125,7 @@
   },
   "poses_b_r": {
    "view": "r",
-   "raw": "art-source/raw/IMG-0166/IMG-0166-v1.png",
+   "raw": "art-source/raw/IMG-0166/IMG-0166-v1.webp",
    "thin": 5,
    "cells": [
     [
@@ -180,7 +180,7 @@
   },
   "walk_d": {
    "view": "d",
-   "raw": "art-source/raw/IMG-0174/IMG-0174-v2.png",
+   "raw": "art-source/raw/IMG-0174/IMG-0174-v2.webp",
    "crop": [
     34,
     125,
@@ -242,7 +242,7 @@
   },
   "poses_a_d": {
    "view": "d",
-   "raw": "art-source/raw/IMG-0176/IMG-0176-v1.png",
+   "raw": "art-source/raw/IMG-0176/IMG-0176-v1.webp",
    "thin": 5,
    "cells": [
     [
@@ -298,7 +298,7 @@
   },
   "poses_b_d": {
    "view": "d",
-   "raw": "art-source/raw/IMG-0177/IMG-0177-v1.png",
+   "raw": "art-source/raw/IMG-0177/IMG-0177-v1.webp",
    "thin": 5,
    "cells": [
     [
@@ -354,7 +354,7 @@
   },
   "walk_u": {
    "view": "u",
-   "raw": "art-source/raw/IMG-0175/IMG-0175-v2.png",
+   "raw": "art-source/raw/IMG-0175/IMG-0175-v2.webp",
    "crop": [
     34,
     125,
@@ -416,7 +416,7 @@
   },
   "poses_a_u": {
    "view": "u",
-   "raw": "art-source/raw/IMG-0179/IMG-0179-v1.png",
+   "raw": "art-source/raw/IMG-0179/IMG-0179-v1.webp",
    "thin": 5,
    "cells": [
     [
@@ -472,7 +472,7 @@
   },
   "poses_b_u": {
    "view": "u",
-   "raw": "art-source/raw/IMG-0180/IMG-0180-v1.png",
+   "raw": "art-source/raw/IMG-0180/IMG-0180-v1.webp",
    "thin": 5,
    "cells": [
     [
@@ -528,7 +528,7 @@
   },
   "poses_c2_r": {
    "view": "r",
-   "raw": "art-source/raw/IMG-0182/IMG-0182-v1.png",
+   "raw": "art-source/raw/IMG-0182/IMG-0182-v1.webp",
    "thin": 5,
    "cells": [
     [
@@ -583,7 +583,7 @@
   },
   "poses_c2_d": {
    "view": "d",
-   "raw": "art-source/raw/IMG-0183/IMG-0183-v1.png",
+   "raw": "art-source/raw/IMG-0183/IMG-0183-v1.webp",
    "thin": 5,
    "squeeze": 0.8,
    "cells": [
@@ -639,7 +639,7 @@
   },
   "poses_c2_u": {
    "view": "u",
-   "raw": "art-source/raw/IMG-0184/IMG-0184-v1.png",
+   "raw": "art-source/raw/IMG-0184/IMG-0184-v1.webp",
    "thin": 5,
    "squeeze": 0.8,
    "cells": [

@@ -31,7 +31,9 @@ and the gateway models stay for masks, exact sizes and fallbacks (decisions
    generation block (model, size, quality, number of variants, references,
    mask) and its prompt, and set `status: open`.
 2. Run `bun tools/images/run.ts IMG-####`. The tool:
-   - writes the variants unmodified to `art-source/raw/IMG-####/`;
+   - writes the variants unmodified to `art-source/raw/IMG-####/` (the API's
+     bytes, usually PNG; `python3 tools/compress_media.py` then stores
+     painterly output as WebP q90 for Git LFS, decision #57);
    - writes `receipt.json` with the model, prompt, parameters, references,
      token usage and cost;
    - adds a Delivery row and sets `status: delivered`;
@@ -45,8 +47,10 @@ and the gateway models stay for masks, exact sizes and fallbacks (decisions
    Claude accepts its own recommended variant and records why (decision #29).
    `operator-approval: required` now means "show the operator the result",
    not "wait". The operator can overrule any pick.
-4. Files in `art-source/raw/` are never edited, renamed or deleted. Processing
-   writes to `art-source/work/`, and shipping assets go into the Godot project.
+4. Files in `art-source/raw/` are never regenerated, overwritten or deleted.
+   Storage-format conversion to WebP (decision #57) is the exception, for Git
+   LFS size. Processing writes to `art-source/work/`, and shipping assets go
+   into the Godot project.
 
 ## Board
 

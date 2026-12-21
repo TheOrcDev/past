@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0063/IMG-0063-v1.png",
-          "sha256": "58db2e7b42e05e4f95a7e387f0dffdbbaedab5f895866a286b94d3bcf3cbeae8"
+          "path": "art-source/raw/IMG-0063/IMG-0063-v1.webp",
+          "sha256": "550649f81910c0d7b3dbcbd67b5e67aff0a40e9f8f36be70e688d628ceab2c6f"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a grand, severe gothic avenue in the upper city at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Tall stern buildings with columns and dark windows line both sides. Left of centre, a tall stone plinth with a robed magistrate's statue whose head has been knocked off; edicts are carved into the plinth. On the left, an archway leading off toward a bare square with a gallows silhouetted beyond. Centre right, the avenue continues to a baroque theatre front with a dark marquee. At the far right end of the avenue, the vast dark facade and great gate of the Hall of Records. Iron lamp posts with cold flames.\n\nThe lower third of the image is open, walkable ground: the broad flagstone avenue runs across the whole lower third. It is lit by pale moonlight with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0104-v1.png",
-          "sha256": "712ceb4dc5ed30a1de1ca322185984203fe6fa266b33c283a2d5d78f1528eb48",
-          "mediaType": "image/png"
+          "file": "IMG-0104-v1.webp",
+          "sha256": "701d3f5b3b135796cfe9c42dcab8b71d20fcf578ee6f121ed03d935ce2a7ea01",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0104-v2.png",
-          "sha256": "b6826a8d51f5691722c28ed7033e16bd8f2c05570614c3ccac2354c3931e8d11",
-          "mediaType": "image/png"
+          "file": "IMG-0104-v2.webp",
+          "sha256": "7f781cb1a87a7ce28e0b4508fe6ebea338411f33407c190581ea1d7028512a1c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0104-v3.png",
-          "sha256": "c3a93c64d0e1405635e0e55e24ee9a72d229392e3373ba4f4d5c4ca08ce13758",
-          "mediaType": "image/png"
+          "file": "IMG-0104-v3.webp",
+          "sha256": "3988a7afb997a9de31e16c0bfdccf2b50a4128873414d3f77daccccc407428e5",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the attached reference and your prompt exactly.",
+            "I\u2019ll generate three wide, opaque images using the attached reference and your prompt exactly.",
             "DONE."
           ]
         }

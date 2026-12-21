@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0015/IMG-0015-v1.png",
-          "sha256": "5fd82fbffc58e1b5962178062a210b6c64d9c2f44ca303d050c237e23d99b6e7"
+          "path": "art-source/raw/IMG-0015/IMG-0015-v1.webp",
+          "sha256": "9a6b7967017399e8dbb7cdaac1f230b8dc3153ab60394ea464ee1509a5c9fec6"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the stair and door on the left, the skull walls, the three tiers of niches, the vault and its grate, the ledges and the floor. Only change the time and the condition.\n\nRestore the same ossuary to how it looked decades earlier, when it was tended, in full rich warm color, as a painterly gothic matte painting: every niche plaque freshly painted with gold lettering (unreadable at this distance), fresh flowers and wreaths laid in the niches, rows of lit candles on every ledge in warm amber light, clean swept stone, the crow's nest gone from the ledge, a warm glow of sunset through the vault grate. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0021-v1.png",
-          "sha256": "8ca00ea68e6d69d6d7920878fa676b01555ea2afe157cfeb746c64937eb1153e",
-          "mediaType": "image/png"
+          "file": "IMG-0021-v1.webp",
+          "sha256": "e5f865e4fceff18aaaa4b89c34450387019d0bd4a79e8535708164723b989e31",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0021-v2.png",
-          "sha256": "4ed69feb2623b083de5c808e33b1567433ab15c3398fe0da59518df2a8bf6489",
-          "mediaType": "image/png"
+          "file": "IMG-0021-v2.webp",
+          "sha256": "b26ca5695e2f1af58be6ddd57a196c66779e25e086675f3dae48463be2a5cf77",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque edits using your prompt exactly as provided.",
+            "I\u2019ll generate two wide, opaque edits using your prompt exactly as provided.",
             "DONE."
           ]
         }

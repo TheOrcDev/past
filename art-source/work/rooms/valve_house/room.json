@@ -1,6 +1,6 @@
 {
   "display_name": "Valve house",
-  "now": "art-source/raw/IMG-0083/IMG-0083-v2.png",
+  "now": "art-source/raw/IMG-0083/IMG-0083-v2.webp",
   "walk": [
     [
       150,
@@ -156,5 +156,5 @@
     "aim": 220
   },
   "id": "valve_house",
-  "then": "art-source/raw/IMG-0091/IMG-0091-v2.png"
+  "then": "art-source/raw/IMG-0091/IMG-0091-v2.webp"
 }

@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0038/IMG-0038-v3.png",
-          "sha256": "d4b0c87a107bc178de73365d91fad3f710f1dfd825b8a26e7fe6061a61186e62"
+          "path": "art-source/raw/IMG-0038/IMG-0038-v3.webp",
+          "sha256": "fadec7a2c6b837ef1921f68eba4250520224d78b6a6cc56586babd426e4031e7"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the wooden notice board of edicts from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: the weathered notice board fills the frame: several pinned paper proclamations, curling and water-stained, each closed with the same worn wax seal. The largest notice, in the middle, is clear and legible.\n\nOn the largest notice, in old printed capitals, exactly:\nBY ORDER OF THE HIGH MAGISTRATE\nA NAME IS A PRIVILEGE, NOT A RIGHT\nand beneath it, in smaller italic print, exactly:\nPosted at the eleventh bell\n\nEvery other notice is illegible. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0055-v1.png",
-          "sha256": "88281555d5a4a11be390ca03f2b034890a5435b5a279c5f8d80fd7b43e0bd43e",
-          "mediaType": "image/png"
+          "file": "IMG-0055-v1.webp",
+          "sha256": "2e329b7f349e760c6fc04ccd5437a95648bd85cca323db46f615656956e33ab6",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0055-v2.png",
-          "sha256": "46b2fa91cff382a50df2e6cebadb560827fc5dd73f61fe2165a7d915ab8d8b44",
-          "mediaType": "image/png"
+          "file": "IMG-0055-v2.webp",
+          "sha256": "9a14089cbcddf4b18db5fe2f253e46b8d1ff4c9990f43763568d888a22e14b3c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0055-v3.png",
-          "sha256": "c5b366b1413bf9a3929055b1e2659b4616c73106a244998f52a516ea724a84e0",
-          "mediaType": "image/png"
+          "file": "IMG-0055-v3.webp",
+          "sha256": "6bedad6ecbda10cb47916f1a4acea11555737f09b63f1fcdc0c54b47d5ec2a81",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque edits using the reference image and your exact prompt.",
+            "I\u2019ll generate three wide, opaque edits using the reference image and your exact prompt.",
             "DONE."
           ]
         }

@@ -25,7 +25,7 @@ A clean plate for `hospice_on_stilts`: the same image without the folded canvas 
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0079/IMG-0079-v1.png"
+    "art-source/raw/IMG-0079/IMG-0079-v1.webp"
   ],
   "mask": null
 }
@@ -60,7 +60,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T00:31Z | IMG-0096-v1.png, IMG-0096-v2.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T00:31Z | IMG-0096-v1.webp, IMG-0096-v2.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

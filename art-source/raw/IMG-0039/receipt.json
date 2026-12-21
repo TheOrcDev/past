@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the interior of an old, low-beamed tavern at night, empty, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A long bar on the right with tankards and empty bottles, and a big tarnished mirror on the wall behind it. Overturned stools and chairs around round tables. On the left, a large stone fireplace, cold, with a mantelpiece holding a single short candle stub in a little brass holder. A slate board on the back wall, covered in chalked sums and scratched-out lines. Low heavy beams overhead; a door at the back.\n\nThe lower third of the image is open, walkable ground: the flagstone floor between the tables is open across the room. It is lit by pale moonlight through small leaded windows with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0039-v1.png",
-          "sha256": "0d6514726b40ab77f15bf27038b4eb1ea2124e3d95ee5627b8f20dbafd8c8626",
-          "mediaType": "image/png"
+          "file": "IMG-0039-v1.webp",
+          "sha256": "3b3e7ded3fbff7afd1b14113781869638c16d5e420afce4159d91e3ac1dcdd7c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0039-v2.png",
-          "sha256": "bc4faab55013c7c367d8f8e1b1996786ab9be544b68a7f0a623add5b032d2d35",
-          "mediaType": "image/png"
+          "file": "IMG-0039-v2.webp",
+          "sha256": "c3074ac66b57732051df239e6cca4432946e106622d8a76bec95e56989b56f4b",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0039-v3.png",
-          "sha256": "8295e1c10daa276abaab7a1d80734b3dea999df9796f40cc3a409ee89df6ab52",
-          "mediaType": "image/png"
+          "file": "IMG-0039-v3.webp",
+          "sha256": "9792d23cb9832991595d10b62cfdd934b8db6dc2bcfb8872163ba5825d188828",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque tavern scenes using the reference and your exact prompt.",
+            "I\u2019ll generate three wide, opaque tavern scenes using the reference and your exact prompt.",
             "DONE."
           ]
         }

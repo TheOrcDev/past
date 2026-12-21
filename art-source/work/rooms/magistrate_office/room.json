@@ -1,6 +1,6 @@
 {
   "display_name": "The Magistrate's office",
-  "now": "art-source/raw/IMG-0112/IMG-0112-v1.png",
+  "now": "art-source/raw/IMG-0112/IMG-0112-v1.webp",
   "walk": [
     [
       200,
@@ -246,5 +246,5 @@
     "aim": 190
   },
   "id": "magistrate_office",
-  "then": "art-source/raw/IMG-0125/IMG-0125-v1.png"
+  "then": "art-source/raw/IMG-0125/IMG-0125-v1.webp"
 }

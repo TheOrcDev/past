@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/bell_stair/bell_stair.gd" id="1_8im6w"]
-[ext_resource type="Texture2D" path="res://content/rooms/bell_stair/art/bg_now.png" id="2_nyyu7"]
+[ext_resource type="Texture2D" path="res://content/rooms/bell_stair/art/bg_now.webp" id="2_nyyu7"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_wia41"]
 [ext_resource type="Texture2D" path="res://content/rooms/bell_stair/art/depth_now.png" id="4_ynkvd"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_myeup"]

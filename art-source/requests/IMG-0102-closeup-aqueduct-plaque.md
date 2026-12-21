@@ -25,7 +25,7 @@ The `aqueduct_plaque` close-up at `aqueduct_foot`: the seal is the seal on Unkno
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0081/IMG-0081-v2.png"
+    "art-source/raw/IMG-0081/IMG-0081-v2.webp"
   ],
   "mask": null
 }
@@ -62,7 +62,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T00:33Z | IMG-0102-v1.png, IMG-0102-v2.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T00:33Z | IMG-0102-v1.webp, IMG-0102-v2.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

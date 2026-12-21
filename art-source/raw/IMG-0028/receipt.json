@@ -12,27 +12,39 @@
       "background": "transparent",
       "references": [
         {
-          "path": "art-source/raw/IMG-0013/IMG-0013-v2.png",
-          "sha256": "aea3ec9ef0da502490ee6ecc801c0a0d4cd1f6bcf806d4f9b16ec70c8cb05977"
+          "path": "art-source/raw/IMG-0013/IMG-0013-v2.webp",
+          "sha256": "58858dcacd08dd22650169017445fcdecd484abf590de29d2c8da8fe03e5a9e0"
         }
       ],
       "mask": null,
       "prompt": "A single full-body character for a dark gothic point-and-click adventure game, painted in the same monochrome greyscale ink-wash matte-painting style as the reference image: the old town Crier: a tall, thin man in a long, many-caped greatcoat and a battered tricorn hat, a roll of old proclamations under his left arm and a large brass handbell raised high in his right hand.\n\nThey are a grey shade of a person: solid, made of mid and light greys with soft ink texture, never pure black, with no visible face (his face is lost in the shadow under his tricorn and the high turned-up collar of his coat). Pose: standing tall and theatrical, mid-announcement, the handbell raised beside his head, facing three-quarters to the viewer's right. Shown whole from head to feet, facing three-quarters to the viewer's left, filling most of the image height, with a little space around them. Even soft light from the upper left with a gentle cool rim light. On a fully transparent background, with no ground, shadow or scenery.\n\nNo text, labels, letters or numbers. No other figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0028-v1.png",
-          "sha256": "b1340862e2ddfd202f11a10539d451420f82ebaf3722b3e66579708e0352414b",
-          "mediaType": "image/png"
+          "file": "IMG-0028-v1.webp",
+          "sha256": "bb880e2b0ec3e828999ec6d38207bb7c890732273574ac7bdeb928ca86305333",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0028-v2.png",
-          "sha256": "e0ca75c8e3ffd5f85013df009e4b5960442b198e59b5c1cf65de953579f62447",
-          "mediaType": "image/png"
+          "file": "IMG-0028-v2.webp",
+          "sha256": "2e60f7b79f4d16a8a89aa394f27a621824ce7c322251f32e947d9937ffbd8086",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0028-v3.png",
-          "sha256": "a39eb6a9d0d2c66c33a9560220e631255f6ef54827ac5df33bd0904b8eaf763a",
-          "mediaType": "image/png"
+          "file": "IMG-0028-v3.webp",
+          "sha256": "2327585ced505827dd03d460e042440cefcbfa8abe70fa3cdf9d4c9da5b39c88",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three portrait variants from the reference, each with a transparent background and your exact prompt.",
-            "Two variants are generated. I’m generating the third with the same reference and exact prompt.",
+            "I\u2019ll generate three portrait variants from the reference, each with a transparent background and your exact prompt.",
+            "Two variants are generated. I\u2019m generating the third with the same reference and exact prompt.",
             "DONE."
           ]
         }

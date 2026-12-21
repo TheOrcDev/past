@@ -12,22 +12,30 @@
       "background": "transparent",
       "references": [
         {
-          "path": "art-source/raw/IMG-0019/IMG-0019-v1.png",
-          "sha256": "f8670baab6b1c2568c6f603d94836a194b305fc0d253ca248c88420c3649001d"
+          "path": "art-source/raw/IMG-0019/IMG-0019-v1.webp",
+          "sha256": "6602e6cd47945205a8e226346c7a83d1898e3826dd24f589a7d4f606a8c0fe77"
         }
       ],
       "mask": null,
       "prompt": "A sheet of four separate inventory item icons for a dark gothic point-and-click adventure game, painted in the monochrome greyscale ink-wash style of the reference image, each object drawn whole and alone, in a two by two grid with generous empty space between them, nothing overlapping or touching:\n\n1. a large rough rectangular block of carved grey stone, broken at one end; 2. a small old iron key with a dove-shaped bow; 3. a folded, sealed paper letter with a broken red wax seal; 4. an enormous ancient leather-bound book with brass corners and clasps, closed.\n\nEach object is lit from the upper left with a soft rim light, slightly three-quarter view, as a clean cut-out on a fully transparent background, with no shadows, labels, frames or scenery. No text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0144-v1.png",
-          "sha256": "dbec9643e159d0de51ddca5afa66ce715439bf55de9bae5e569487e7d15c2af3",
-          "mediaType": "image/png"
+          "file": "IMG-0144-v1.webp",
+          "sha256": "1814c6fd64cafb27ccabc856557fc717c0b7df7fe2b25c29707cf36c50e71a18",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0144-v2.png",
-          "sha256": "239ce209f9ccf657ea2b64e9d58d912c7f98d057a530fbce630fffc769cd58ec",
-          "mediaType": "image/png"
+          "file": "IMG-0144-v2.webp",
+          "sha256": "e2a022134cf11e16b94c3eae6d9a017be1db93ce9f72b4415d802d343798ceae",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate the two sheets using the attached reference and your exact prompt.",
+            "I\u2019ll generate the two sheets using the attached reference and your exact prompt.",
             "DONE."
           ]
         }

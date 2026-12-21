@@ -25,7 +25,7 @@ The Broker (`docs/story/cast.md`), the pawnbroker in `pawn_shop`. One painting, 
   "n": 3,
   "background": "transparent",
   "references": [
-    "art-source/raw/IMG-0013/IMG-0013-v2.png"
+    "art-source/raw/IMG-0013/IMG-0013-v2.webp"
   ],
   "mask": null
 }
@@ -65,7 +65,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T22:51Z | IMG-0030-v1.png, IMG-0030-v2.png, IMG-0030-v3.png | codex/gpt-6.1-sol | 1440x2560 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T22:51Z | IMG-0030-v1.webp, IMG-0030-v2.webp, IMG-0030-v3.webp | codex/gpt-6.1-sol | 1440x2560 / high | 0 (ChatGPT plan) |
 
 ## Review
 

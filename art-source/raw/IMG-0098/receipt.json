@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0081/IMG-0081-v2.png",
-          "sha256": "1468365377192313bb51ac318041ac57d4c987b61cbd8daf1cec915ec8528ae2"
+          "path": "art-source/raw/IMG-0081/IMG-0081-v2.webp",
+          "sha256": "dda02f98756b710095b4105ecd3ddb239f673c4dbda931fe1c79ec598266a42a"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the pier and its arch, the stair, the bronze plaque, the footing, the trees and the arches beyond. Only change the time and the condition.\n\nRestore the same place to how it looked on the day the aqueduct was opened, decades earlier, in full rich warm color, as a painterly gothic matte painting: the bronze plaque new and gleaming gold, a red ribbon stretched across the pier's arch, blue and gold banners and bunting on the pier and the stair, the trees green, a dry grassy meadow with a gravel path instead of floodwater, flower garlands, a bright festive afternoon sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0098-v1.png",
-          "sha256": "9ef5b3bdc784a7f6a361028e0ae1869b8dc32ed86741a79ac7110778dbba2203",
-          "mediaType": "image/png"
+          "file": "IMG-0098-v1.webp",
+          "sha256": "16bd5ae19d7d83a8d161f2f8fb1a3e4d0b4abaef55eebd08e86457fcc1fbf4f9",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0098-v2.png",
-          "sha256": "1585d92962b0c2cc37a0a247cbd8f11b4a1623dffd2e8cf3859121c9a85337cc",
-          "mediaType": "image/png"
+          "file": "IMG-0098-v2.webp",
+          "sha256": "e7878f6a6e87ebffc8fdd46acfd55e547da4a876bf411412e983694be043b3e6",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate both edits with the exact prompt and the attached image.",
+            "I\u2019ll generate both edits with the exact prompt and the attached image.",
             "DONE."
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "id": "broker", "speaker": "Broker", "painting": "art-source/raw/IMG-0030/IMG-0030-v1.png",
+  "id": "broker", "speaker": "Broker", "painting": "art-source/raw/IMG-0030/IMG-0030-v1.webp",
   "height": 400, "feet": [640, 1515], "speech": [560, 0], "subtitle_color": [0.82, 0.9, 0.78], "grid": 28,
   "aliases": ["Fennick"],
   "bones": [

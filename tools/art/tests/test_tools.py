@@ -110,6 +110,15 @@ def test_pack_trims_frames_and_records_regions(tmp_path):
         assert region[: pack.BORDER].max() == 0
 
 
+def test_webp_save_round_trips(tmp_path):
+    image = texture()
+    path = tmp_path / "bg.webp"
+    save(path, image)
+    back = load(path)
+    assert back.shape == image.shape
+    assert abs(float(back.mean()) - float(image.mean())) < 3
+
+
 def test_grey_alpha_png_round_trips(tmp_path):
     grey = np.arange(48, dtype=np.uint8).reshape(6, 8) * 5
     alpha = (255 - grey).astype(np.uint8)

@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0062/IMG-0062-v1.png",
-          "sha256": "ed051eeb78e48107feb34bb73402af5139a6dcfd4f62b8f13d063ba93a70ac95"
+          "path": "art-source/raw/IMG-0062/IMG-0062-v1.webp",
+          "sha256": "a88daed730eb776cd03b32c84443ace04a2387c2cecf0c9e1054d6f04aa09366"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a rotting wooden ferry jetty on black floodwater in a drowned gothic city at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A long wooden jetty on stilts reaches out into still black water from the right; mooring posts with ropes; a lantern on a hook; an empty mooring space alongside the jetty's end on the left where a narrow boat would tie up. A painted fare board on a post, blank and peeling. Drowned houses with only their upper floors above water stand around, laundry lines strung between them. Back right, the stone stair leads up out of the water.\n\nThe lower third of the image is open, walkable ground: the planks of the jetty run across the lower third, wide enough to walk on. It is lit by pale moonlight on the water with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0074-v1.png",
-          "sha256": "997cffb4e954e49e21aa5021cac83df74d5f98588f185d85bef2aa8b378a426e",
-          "mediaType": "image/png"
+          "file": "IMG-0074-v1.webp",
+          "sha256": "cb6221ba3598abe6dd05a835836d6892614f89a76d127d951a561ae7b3005596",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0074-v2.png",
-          "sha256": "0b310a418fa44b578f4b22e313c8742e165a89072c4b18f0733d218f13d18dc4",
-          "mediaType": "image/png"
+          "file": "IMG-0074-v2.webp",
+          "sha256": "26f3e95bbca6f822760348912bbd56252099b59fc2e83fa50f0926fd8c00c1fa",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0074-v3.png",
-          "sha256": "1ce093d004d410f012dba046bea5ebcc2db22e65ca3f498dfbef432cbdc85747",
-          "mediaType": "image/png"
+          "file": "IMG-0074-v3.webp",
+          "sha256": "3cec491f5a1cce8e217b02cc8b2b80f1270f6a81a9d4e40d60c543c87990aad3",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque scenes using the attached reference and your prompt exactly as written.",
+            "I\u2019ll generate three wide, opaque scenes using the attached reference and your prompt exactly as written.",
             "DONE."
           ]
         }

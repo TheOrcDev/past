@@ -3,8 +3,8 @@
 Run from the repository root:
     uv run --project tools/art python art-source/work/closeups/tombstone/build.py
 
-Input (accepted, art-source/style/): tombstone-closeup.png (IMG-0010 v1).
-Outputs: content/closeups/tombstone/art/bg.png and
+Input (accepted, art-source/style/): tombstone-closeup.webp (IMG-0010 v1).
+Outputs: content/closeups/tombstone/art/bg.webp and
 art-source/work/closeups/tombstone/closeup_spec.json for addons/past_tools/new_closeup.gd.
 """
 
@@ -27,9 +27,9 @@ DOVE = [[820, 160], [1130, 160], [1130, 400], [820, 400]]
 
 
 def main() -> None:
-    save(ART / "bg.png", grade.monochrome(grade.resize(load(ROOT / "art-source/style/tombstone-closeup.png"), SIZE)))
+    save(ART / "bg.webp", grade.monochrome(grade.resize(load(ROOT / "art-source/style/tombstone-closeup.webp"), SIZE)))
     spec = {
-        "background": f"{RES}/bg.png",
+        "background": f"{RES}/bg.webp",
         "hotspots": [
             {"id": "name", "name": "The name", "polygon": NAME},
             {"id": "inscription", "name": "The inscription", "polygon": INSCRIPTION},

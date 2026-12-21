@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0062/IMG-0062-v1.png",
-          "sha256": "ed051eeb78e48107feb34bb73402af5139a6dcfd4f62b8f13d063ba93a70ac95"
+          "path": "art-source/raw/IMG-0062/IMG-0062-v1.webp",
+          "sha256": "a88daed730eb776cd03b32c84443ace04a2387c2cecf0c9e1054d6f04aa09366"
         },
         {
-          "path": "docs/reference/concept-03-swamp-ruins.png",
-          "sha256": "dbfd2ccb9582e31abb9d590ad3c67f9b4037fd42d1f669cc11afff0f2091f1eb"
+          "path": "docs/reference/concept-03-swamp-ruins.webp",
+          "sha256": "5db311ea30f12a7b9d663c748199c869b2bbe15bce02c9e757d8866e95997993"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a drowned forest of dead trees standing in mirror-still water, at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Tall dead trees rise from still black water, their reflections perfect; mist drifts between the trunks. A huge fallen trunk lies across the water from the left foreground into the distance like a bridge. Beyond, the tall arches of a ruined stone aqueduct march through the trees from left to right.\n\nThe lower third of the image is open, walkable ground: a muddy bank on the left and the broad fallen trunk running across the lower third make the walkable ground. It is lit by pale moonlight through mist with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0080-v1.png",
-          "sha256": "56bf0e69a775e50f1230caf308607e5fa9d4f7d31d72285e96ba1ffd38720448",
-          "mediaType": "image/png"
+          "file": "IMG-0080-v1.webp",
+          "sha256": "fb2166b88819007768847746f3a95efffd352531afa0301c7a66f08e9d5263f0",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0080-v2.png",
-          "sha256": "4698f63630b3053304ceafd7287cd1b3e180d0d80cd72e0c88472490889a127e",
-          "mediaType": "image/png"
+          "file": "IMG-0080-v2.webp",
+          "sha256": "137d1c8b9b2de4bbf3593fc233f6b29dc9be4d8e4d1b3d875247789086d74c8f",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0080-v3.png",
-          "sha256": "9511241f8613a665dab637e39d8dac349304c7b92f399bd98cf1a0caaa11077d",
-          "mediaType": "image/png"
+          "file": "IMG-0080-v3.webp",
+          "sha256": "33c20833f3408bb478ca1ca2b85db6661bac703e673f91feb8907b23a45bfa4a",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,7 +82,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque scenes using both references and your exact prompt.",
+            "I\u2019ll generate three wide, opaque scenes using both references and your exact prompt.",
             "DONE."
           ]
         }

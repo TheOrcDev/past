@@ -26,8 +26,8 @@ Plan 010: key drawings for Unknown's limited animation (reaching out to use some
   "background": "transparent",
   "references": [
     "art-source/work/characters/unknown2/guides/sheets/poses_b_u.png",
-    "art-source/raw/IMG-0157/IMG-0157-v2.png",
-    "art-source/raw/IMG-0160/IMG-0160-v3.png"
+    "art-source/raw/IMG-0157/IMG-0157-v2.webp",
+    "art-source/raw/IMG-0160/IMG-0160-v3.webp"
   ],
   "mask": null
 }

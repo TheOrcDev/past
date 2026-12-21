@@ -26,8 +26,8 @@ Plan 010: the old rig's low pick-up was a deep squat on tiptoe that painted as a
   "background": "transparent",
   "references": [
     "art-source/work/characters/unknown2/guides/sheets/poses_c2_u.png",
-    "art-source/raw/IMG-0157/IMG-0157-v2.png",
-    "art-source/raw/IMG-0160/IMG-0160-v3.png"
+    "art-source/raw/IMG-0157/IMG-0157-v2.webp",
+    "art-source/raw/IMG-0160/IMG-0160-v3.webp"
   ],
   "mask": null
 }
@@ -67,7 +67,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-16T05:29Z | IMG-0184-v1.png, IMG-0184-v2.png, IMG-0184-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-16T05:29Z | IMG-0184-v1.webp, IMG-0184-v2.webp, IMG-0184-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

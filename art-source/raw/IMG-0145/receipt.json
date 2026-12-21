@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0017/IMG-0017-v3.png",
-          "sha256": "a66436e3476179ff8d3fa127202b2a2a4309e0f2788e15d1229c22a60d564b2a"
+          "path": "art-source/raw/IMG-0017/IMG-0017-v3.webp",
+          "sha256": "51b7903026405ea7f649d11289caea651978b2dfb39ffb551027ffff2218016b"
         }
       ],
       "mask": null,
       "prompt": "A close-up of a folded letter on a small writing desk, opened from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: an old handwritten letter on cream paper, opened flat on a wooden desk by moonlight, a broken red wax seal beside it, a few short lines in a hurried, slanting man's hand, then a signature.\n\nThe letter reads exactly, and nothing else is readable:\nElise.\nI can't undo it. I'm sorry.\nI was afraid of a city that remembered.\nand the signature is a single letter:\nU\nNo people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0145-v1.png",
-          "sha256": "c1f4a1e73d8d61ce87e5a875e2b33da35b6257e413cf3a5c7a1cc5632599af01",
-          "mediaType": "image/png"
+          "file": "IMG-0145-v1.webp",
+          "sha256": "a21f78bc83ab6de3831e40b6a299994f9b73abd7e780f3d71d0fd033adec0fd0",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0145-v2.png",
-          "sha256": "e084a85abc36b42dbcde5c670e6141731c334a4397bbcfa991b0a1b03491d766",
-          "mediaType": "image/png"
+          "file": "IMG-0145-v2.webp",
+          "sha256": "99609b5a0bf33a0eeaaded8eb19f7fe293053c15750467792d7a7fb8440a725c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0145-v3.png",
-          "sha256": "f105beeb79e6b08129868286f1bbd6b55ba13e6b5927a6d1c131e7ebd50d11fd",
-          "mediaType": "image/png"
+          "file": "IMG-0145-v3.webp",
+          "sha256": "b3aa91b4886179d6ab9483e4f5bba712f7e3dbdea08d2bed469ae8b262d977e9",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three edits using the attached image and your exact prompt.",
+            "I\u2019ll generate three edits using the attached image and your exact prompt.",
             "DONE."
           ]
         }

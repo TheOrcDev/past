@@ -1,6 +1,6 @@
 {
   "display_name": "Drowned street",
-  "now": "art-source/raw/IMG-0075/IMG-0075-v1.png",
+  "now": "art-source/raw/IMG-0075/IMG-0075-v1.webp",
   "walk": [
     [
       200,
@@ -246,8 +246,8 @@
     "aim": 200
   },
   "id": "drowned_street",
-  "then": "art-source/raw/IMG-0092/IMG-0092-v1.png",
-  "plate": "art-source/raw/IMG-0095/IMG-0095-v1.png",
+  "then": "art-source/raw/IMG-0092/IMG-0092-v1.webp",
+  "plate": "art-source/raw/IMG-0095/IMG-0095-v1.webp",
   "props": {
     "Crate": [
       [

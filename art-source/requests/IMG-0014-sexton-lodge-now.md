@@ -25,7 +25,7 @@ Room P2, `sexton_lodge` (`docs/story/atlas.md`): inside the Gravedigger's lodge.
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/style/cathedral-nave-now-style-key.png"
+    "art-source/style/cathedral-nave-now-style-key.webp"
   ],
   "mask": null
 }
@@ -69,7 +69,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T22:03Z | IMG-0014-v1.png, IMG-0014-v2.png, IMG-0014-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T22:03Z | IMG-0014-v1.webp, IMG-0014-v2.webp, IMG-0014-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

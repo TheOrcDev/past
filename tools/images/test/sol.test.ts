@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { readLedger } from "../src/ledger";
 import { parseRequest } from "../src/request";
 import { runRequest } from "../src/run-request";
-import { makeSolGenerate, orientation, parseEvents, pngSize, solInstructions, type CodexRunner } from "../src/sol";
+import { imageExtension, makeSolGenerate, orientation, parseEvents, pngSize, solInstructions, type CodexRunner } from "../src/sol";
 import { requestText } from "./fixtures";
 
 /** A PNG header claiming 1672x941. */
@@ -38,6 +38,8 @@ afterEach(() => rmSync(root, { recursive: true, force: true }));
 describe("sol helpers", () => {
   test("reads a PNG's size and the codex events", () => {
     expect(pngSize(PNG)).toEqual({ width: 1672, height: 941 });
+    expect(imageExtension(PNG)).toBe(".png");
+    expect(imageExtension(new Uint8Array([0x52, 0x49, 0x46, 0x46, 0, 0, 0, 0, 0x57, 0x45, 0x42, 0x50]))).toBe(".webp");
     const events = parseEvents('{"type":"thread.started","thread_id":"t"}\nnoise\n{"type":"turn.completed","usage":{"input_tokens":3,"output_tokens":4}}');
     expect(events).toMatchObject({ threadId: "t", inputTokens: 3, outputTokens: 4 });
   });

@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "docs/reference/concept-01-cemetery-vista.png",
-          "sha256": "0e7de18a6fbf8c8bb85c78139398d6432a5d0c6f62ba6b4520f83d815dd483f0"
+          "path": "docs/reference/concept-01-cemetery-vista.webp",
+          "sha256": "8b2433e0729c0e970bda89a3b85df971698d040d6e4f1db6df15cdd5c19ead5e"
         }
       ],
       "mask": null,
       "prompt": "Edit this image: remove the walking shadow figure on the path at the left completely, and paint in the path, fog and graves where it stood, so that nothing of the figure remains.\n\nKeep everything else exactly as it is: the composition, the cemetery, the angel statues, the mausoleums, the fences, the cathedral city with its spires, the bridges, the moon and the fog. Keep the same monochrome greyscale ink-wash style. Do not crop or widen anything.\n\nNo people, figures or creatures anywhere. No text, watermark or border.",
       "files": [
         {
-          "file": "IMG-0006-v1.png",
-          "sha256": "3503a9275ce3a14b27c173c2320bf3c8fe5660c9c91917fe7ca42dca9fbf8b45",
-          "mediaType": "image/png"
+          "file": "IMG-0006-v1.webp",
+          "sha256": "44c8391a63a929e815a606844b065534c911ebcf3a210bc35bf97fcf60fcb9d6",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0006-v2.png",
-          "sha256": "2e5206a1e465f560415ee48611af91f0abbf0ef3998b1079e45f78e72cf4acce",
-          "mediaType": "image/png"
+          "file": "IMG-0006-v2.webp",
+          "sha256": "535613fe4fad7ad20fdb67923580b764b4e2ece5a8123396130906dce6846e88",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

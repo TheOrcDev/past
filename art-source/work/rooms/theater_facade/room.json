@@ -1,6 +1,6 @@
 {
   "display_name": "Theatre",
-  "now": "art-source/raw/IMG-0106/IMG-0106-v1.png",
+  "now": "art-source/raw/IMG-0106/IMG-0106-v1.webp",
   "walk": [
     [
       100,
@@ -201,5 +201,5 @@
     "aim": 160
   },
   "id": "theater_facade",
-  "then": "art-source/raw/IMG-0122/IMG-0122-v1.png"
+  "then": "art-source/raw/IMG-0122/IMG-0122-v1.webp"
 }

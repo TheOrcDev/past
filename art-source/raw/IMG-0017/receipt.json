@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/style/cathedral-nave-now-style-key.png",
-          "sha256": "1ea2d102a8e59a2eead4d5e9457dc883a20072c8cffefccf5eecc3dd10ee6634"
+          "path": "art-source/style/cathedral-nave-now-style-key.webp",
+          "sha256": "7b4902391948ae3640c88bcecc9e4ac4ee47798c089de9f87d70020a5d8f4be2"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the choir loft of a ruined gothic cathedral: a high wooden gallery above the nave, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: On the left, a towering wall of tall organ pipes, dusty and some bent, above a wooden organ console with broken keys. Across the middle, toppled wooden music stands lie on the floor; one music stand still stands upright near the centre, holding a single open hymn book. On the right, a carved stone balustrade at the gallery's edge looks out over the vast ruined nave below, with shafts of moonlight and a broken rose window far away. Torn banners hang from the vault. A small arched doorway at the far left leads to a stair down.\n\nThe lower third of the image is open, walkable ground: the gallery's wooden floor runs across the whole width in front of the stands. It is lit by shafts of pale moonlight from the nave's windows with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0017-v1.png",
-          "sha256": "ae92d66df11bc64ebdb7e82c8071a96070446a177a8d0ae1e69e917162967212",
-          "mediaType": "image/png"
+          "file": "IMG-0017-v1.webp",
+          "sha256": "3d5836a2783c69ec952a390050b0c32614e394dca707188e104d51c33c51b08b",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0017-v2.png",
-          "sha256": "23ceaf09fe110801463ca4542edb48103d1023369053fc5d8045eeb1980552f4",
-          "mediaType": "image/png"
+          "file": "IMG-0017-v2.webp",
+          "sha256": "1d7d29965b2319e12056f5f581206dd2392ad875edf1494e08cd8e40b935db3d",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0017-v3.png",
-          "sha256": "a66436e3476179ff8d3fa127202b2a2a4309e0f2788e15d1229c22a60d564b2a",
-          "mediaType": "image/png"
+          "file": "IMG-0017-v3.webp",
+          "sha256": "51b7903026405ea7f649d11289caea651978b2dfb39ffb551027ffff2218016b",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the reference and your prompt exactly.",
+            "I\u2019ll generate three wide, opaque images using the reference and your prompt exactly.",
             "DONE."
           ]
         }

@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the inside of a great clock tower's mechanism at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Towering iron gears and wheels of every size fill the space, meshed into each other; a huge pendulum hangs still in the centre. On the right, the escapement: a large toothed escape wheel with its anchor and pallet pin hanging loose, and beside it a square iron winding post. Pale light falls through the backs of the clock face's glass high above. A wooden ladder on the left climbs up to a high gallery; an open trapdoor in the floor at the left.\n\nThe lower third of the image is open, walkable ground: a wooden gallery floor runs in front of the machinery across the whole width. It is lit by shafts of pale moonlight through the clock face's glass with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0041-v1.png",
-          "sha256": "a6548c1d6962750fab74ff5a23c6b69820df0a62a728673f249e6ae2a9be01eb",
-          "mediaType": "image/png"
+          "file": "IMG-0041-v1.webp",
+          "sha256": "41f9b543603a3da4c74061bb87aff64736af696dd30f6aee0f7e63ef923e0a53",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0041-v2.png",
-          "sha256": "be377700e19c5cb4bbeac9b33f9f3dfcf9d2fd30d9d9c13ce3d873b5287034e3",
-          "mediaType": "image/png"
+          "file": "IMG-0041-v2.webp",
+          "sha256": "485547a915a8e2761bc1c4e766205b7335dab58b941b3d28043a7629a6845517",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0041-v3.png",
-          "sha256": "63f1ac9249d0d290b68de2bdb106cb84c55e15852ce7dc177c43404e85de8013",
-          "mediaType": "image/png"
+          "file": "IMG-0041-v3.webp",
+          "sha256": "26ccc9b6380a433ebc14ba956095c80f98eadc97b551df828cf5118513201216",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the reference and your prompt exactly.",
+            "I\u2019ll generate three wide, opaque images using the reference and your prompt exactly.",
             "DONE."
           ]
         }

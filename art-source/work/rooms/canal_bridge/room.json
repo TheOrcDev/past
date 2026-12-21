@@ -1,6 +1,6 @@
 {
   "display_name": "Canal bridge",
-  "now": "art-source/raw/IMG-0037/IMG-0037-v1.png",
+  "now": "art-source/raw/IMG-0037/IMG-0037-v1.webp",
   "walk": [
     [
       150,
@@ -280,5 +280,5 @@
     "aim": 200
   },
   "id": "canal_bridge",
-  "then": "art-source/raw/IMG-0046/IMG-0046-v1.png"
+  "then": "art-source/raw/IMG-0046/IMG-0046-v1.webp"
 }

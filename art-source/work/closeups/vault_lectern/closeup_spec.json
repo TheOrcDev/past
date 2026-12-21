@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/vault_lectern/art/bg.png",
+  "background": "res://content/closeups/vault_lectern/art/bg.webp",
   "hotspots": [
     {
       "id": "dust",

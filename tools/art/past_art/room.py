@@ -101,9 +101,9 @@ def build(room_json: Path, root: Path) -> dict:
             save(art / f"prop_{name.lower()}.png", rgba)
             props.append({"name": name, "texture": f"{res}/prop_{name.lower()}.png", "position": [rect[0], rect[1]]})
         now = plate
-    save(art / "bg_now.png", now)
+    save(art / "bg_now.webp", now)
     save(art / "depth_now.png", depth.estimate(grade.resize(now_key, (SIZE[0] // 2, SIZE[1] // 2))[:, :, :3]))
-    layers = {"now": [{"name": "Background", "texture": f"{res}/bg_now.png"}] + props}
+    layers = {"now": [{"name": "Background", "texture": f"{res}/bg_now.webp"}] + props}
     walk = {"now": spec["walk"]}
     report = {"room": room_id, "walk_area_luminance_now": grade.region_luminance(now, masks.polygon_mask(SIZE, spec["walk"]))}
 
@@ -112,8 +112,8 @@ def build(room_json: Path, root: Path) -> dict:
         then_key = load(root / spec["then"])
         registration = align.register(now_key, then_key)
         then = grade.resize(align.warp(then_key, registration, (now_key.shape[1], now_key.shape[0])), SIZE)
-        save(art / "bg_then.png", then)
-        layers["then"] = [{"name": "Background", "texture": f"{res}/bg_then.png"}]
+        save(art / "bg_then.webp", then)
+        layers["then"] = [{"name": "Background", "texture": f"{res}/bg_then.webp"}]
         walk["then"] = spec.get("walk_then", spec["walk"])
         report["then_alignment_p90_px"] = round(registration.residual_p90_px, 2)
 
@@ -199,7 +199,7 @@ def closeup(closeup_json: Path, root: Path) -> dict:
     art = root / "content/closeups" / closeup_id / "art"
     art.mkdir(parents=True, exist_ok=True)
     image = grade.resize(load(root / spec["image"]), SIZE)
-    save(art / "bg.png", image if spec.get("grade") == "keep" else grade.monochrome(image))
+    save(art / "bg.webp", image if spec.get("grade") == "keep" else grade.monochrome(image))
     out = closeup_json.parent / "closeup_spec.json"
-    out.write_text(json.dumps({"background": f"res://content/closeups/{closeup_id}/art/bg.png", "hotspots": spec["hotspots"]}, indent=2) + "\n")
+    out.write_text(json.dumps({"background": f"res://content/closeups/{closeup_id}/art/bg.webp", "hotspots": spec["hotspots"]}, indent=2) + "\n")
     return {"closeup": closeup_id, "spec": str(out)}

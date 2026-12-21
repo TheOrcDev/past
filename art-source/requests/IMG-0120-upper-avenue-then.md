@@ -25,7 +25,7 @@ The past layer of `upper_avenue`, an edit of IMG-0104-v1.
   "n": 2,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0104/IMG-0104-v1.png"
+    "art-source/raw/IMG-0104/IMG-0104-v1.webp"
   ],
   "mask": null
 }
@@ -64,7 +64,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T01:06Z | IMG-0120-v1.png, IMG-0120-v2.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T01:06Z | IMG-0120-v1.webp, IMG-0120-v2.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

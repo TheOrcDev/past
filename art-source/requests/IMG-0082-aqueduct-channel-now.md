@@ -25,7 +25,7 @@ Room 10 of chapter 2, `aqueduct_channel` (`docs/story/atlas.md`, `docs/story/ch2
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0062/IMG-0062-v1.png"
+    "art-source/raw/IMG-0062/IMG-0062-v1.webp"
   ],
   "mask": null
 }
@@ -68,7 +68,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T00:30Z | IMG-0082-v1.png, IMG-0082-v2.png, IMG-0082-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T00:30Z | IMG-0082-v1.webp, IMG-0082-v2.webp, IMG-0082-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

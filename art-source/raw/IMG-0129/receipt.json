@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0111/IMG-0111-v2.png",
-          "sha256": "130470b00b905fbb9ccc82235a74cb91d79c55fe474cee81f0e59a52758baf14"
+          "path": "art-source/raw/IMG-0111/IMG-0111-v2.webp",
+          "sha256": "ed3df585be92fac15959460ee1ab0986be06aaf0f32bd966cd284996be244f22"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the enormous open index ledger on the reading lectern from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: the two open pages fill the frame: dense columns of tiny handwritten index entries, almost all struck through with single lines. On the left page, one entry stands out, larger and clear. At the very bottom of the right page, the last entry, in a different, tidier hand, also clear.\n\nThe clear entry on the left page reads exactly:\nSinger, cathedral choir, called the Dove\nStruck by the High Magistrate's own hand, at his own desk\nThe last entry at the bottom right reads exactly:\nThe High Magistrate\nEverything else is illegible. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0129-v1.png",
-          "sha256": "54327bcc7a540ded745a0fb8c1001031be58ddbf9e85c460a50e0e522bdd9b1b",
-          "mediaType": "image/png"
+          "file": "IMG-0129-v1.webp",
+          "sha256": "12d8c9b04528022b6b666d69794713d4cc52dd24226827c89799f865d5f4f669",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0129-v2.png",
-          "sha256": "6acbbc9997c0c5735ede25509d15d1c59174fd651082db912c587074e91936d2",
-          "mediaType": "image/png"
+          "file": "IMG-0129-v2.webp",
+          "sha256": "70717f76c6c3b522738a76367113d6f75813c72a73048d0575957b54dd2ed5e7",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0129-v3.png",
-          "sha256": "f33f989920879211f389de7f031cdc80753a1afb186c1afc0a3bcc3b031d61b2",
-          "mediaType": "image/png"
+          "file": "IMG-0129-v3.webp",
+          "sha256": "c184c4853fe06074ae33e9c116a996e3692696ffd05e15a7305dd2c234074d07",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the reference and your exact prompt.",
+            "I\u2019ll generate three wide, opaque images using the reference and your exact prompt.",
             "Two images are complete. The third is generating.",
             "DONE."
           ]

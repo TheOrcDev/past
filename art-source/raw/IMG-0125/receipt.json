@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0112/IMG-0112-v1.png",
-          "sha256": "134171a0878727d880dc66317770a865e5336b844b43d9e665319ceeec62b554"
+          "path": "art-source/raw/IMG-0112/IMG-0112-v1.webp",
+          "sha256": "98cce5c50da47905f72b4d26f39a3ba1741c64697d2925659b7642437de35c98"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the desk and its chair, the portrait, the window, the fireplace, the bookshelves and the door. Only change the time and the condition.\n\nRestore the same office to how it looked decades earlier, late at night while the Magistrate worked, in full rich warm color, as a painterly gothic matte painting: a roaring fire in the fireplace, the portrait whole showing a stern dark-robed man with his face lost in deep shadow, candles lit on the desk, and on the desk an enormous open ledger with a quill lying across it and an inkwell, warm firelight, a dark night outside the window. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0125-v1.png",
-          "sha256": "6f1b09d4c7b3c86eecf60c6dbe711dca1a5cc931739ceb21a758bf28fd90b240",
-          "mediaType": "image/png"
+          "file": "IMG-0125-v1.webp",
+          "sha256": "c9b12606a615499fd907326039eaf32b692fce98d140e9b5426b1167ecfaeb3f",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0125-v2.png",
-          "sha256": "8b6c1aabf5471c8704c09030bf6b67f560ca58f655f86e713708683c9283ddec",
-          "mediaType": "image/png"
+          "file": "IMG-0125-v2.webp",
+          "sha256": "6530566045e9674b2cb8ce7fa522902d70833fc43e319316862f4bdbfa170dbf",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using the supplied image and your exact prompt.",
+            "I\u2019ll generate two edits using the supplied image and your exact prompt.",
             "DONE."
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/aqueduct_plaque/art/bg.png",
+  "background": "res://content/closeups/aqueduct_plaque/art/bg.webp",
   "hotspots": [
     {
       "id": "seal",

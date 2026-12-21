@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/closeups/ledger_index/ledger_index.gd" id="1_xxh87"]
-[ext_resource type="Texture2D" path="res://content/closeups/ledger_index/art/bg.png" id="2_5e8te"]
+[ext_resource type="Texture2D" path="res://content/closeups/ledger_index/art/bg.webp" id="2_5e8te"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="3_evkno"]
 
 [node name="LedgerIndex" type="Node2D" unique_id=2047776176]

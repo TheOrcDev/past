@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/closeups/escapement/escapement.gd" id="1_f6hkp"]
-[ext_resource type="Texture2D" path="res://content/closeups/escapement/art/bg.png" id="2_tqd0s"]
+[ext_resource type="Texture2D" path="res://content/closeups/escapement/art/bg.webp" id="2_tqd0s"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="3_76i5b"]
 
 [node name="Escapement" type="Node2D" unique_id=856812549]

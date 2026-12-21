@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a small, cluttered lamplighter's workshop at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Every bare plaster wall is covered floor to ceiling in scratched tally marks in groups of five. Shelves of oil jars and tins on the back wall; coils of lamp wick hanging from pegs; a long brass lighting pole leaning in a corner. A workbench on the right with a lamp chimney and neat tools. A small wooden door on the left. A round window high on the back wall.\n\nThe lower third of the image is open, walkable ground: a worn wooden floor runs across the room, clear in the middle. It is lit by pale moonlight from the round window with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0034-v1.png",
-          "sha256": "3cd342e864e542b1d23516b8b8c7588e79ba1ec6b60cfc8fa8d5b23f6fee47bb",
-          "mediaType": "image/png"
+          "file": "IMG-0034-v1.webp",
+          "sha256": "c6b72c824c37267cd17f8f58ef3acb15e4cf5c631bb3ae39a886cd6124862d25",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0034-v2.png",
-          "sha256": "791bd2bdb60ebaa8cd680ada7dd4b3f607abbc77710807a56d2674378029c699",
-          "mediaType": "image/png"
+          "file": "IMG-0034-v2.webp",
+          "sha256": "f2c84744593f95f457428b6e555a6f5923ce74fb6bda4e81b63bf122e6e686ae",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0034-v3.png",
-          "sha256": "ad27f1568dbcadc4fff3aedc2fa835e3accbf8a8866777eadbd4ca6d7b6d6cec",
-          "mediaType": "image/png"
+          "file": "IMG-0034-v3.webp",
+          "sha256": "7e80eeb91e18b5310717a0911b9bb938a31d8aaae0320ee89e6ef56e9ea6afa4",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the attached reference and your exact prompt.",
-            "Two images are generated. I’m generating the third with the same reference and exact prompt.",
+            "I\u2019ll generate three wide, opaque images using the attached reference and your exact prompt.",
+            "Two images are generated. I\u2019m generating the third with the same reference and exact prompt.",
             "DONE."
           ]
         }

@@ -26,11 +26,11 @@ were, and one flashback at a time they show him who he was.
 
 | Concept | What it shows |
 |---|---|
-| ![](reference/concept-01-cemetery-vista.png) | Moonlit cemetery above the cathedral city. This is the scale a discovery reveal pulls back to. |
-| ![](reference/concept-02-cathedral-now.png) | Cathedral nave now: ruined, grey and flooded. |
-| ![](reference/concept-05-cathedral-then.png) | The same nave then, in a flashback: whole, golden, in color. |
-| ![](reference/concept-03-swamp-ruins.png) | Drowned forest with a ruined aqueduct. |
-| ![](reference/concept-04-city-triptych.png) | City streets, a canal bridge and an archway. |
+| ![](reference/concept-01-cemetery-vista.webp) | Moonlit cemetery above the cathedral city. This is the scale a discovery reveal pulls back to. |
+| ![](reference/concept-02-cathedral-now.webp) | Cathedral nave now: ruined, grey and flooded. |
+| ![](reference/concept-05-cathedral-then.webp) | The same nave then, in a flashback: whole, golden, in color. |
+| ![](reference/concept-03-swamp-ruins.webp) | Drowned forest with a ruined aqueduct. |
+| ![](reference/concept-04-city-triptych.webp) | City streets, a canal bridge and an archway. |
 
 ## 2. Unknown
 

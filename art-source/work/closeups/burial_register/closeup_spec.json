@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/burial_register/art/bg.png",
+  "background": "res://content/closeups/burial_register/art/bg.webp",
   "hotspots": [
     {
       "id": "entry",

@@ -6,11 +6,11 @@ ring is a 2x detail repaint of a 1536x536 crop of the ring outside it, centred
 on Unknown as far as the edges allow (art-pipeline.md §5B, as the cemetery's
 hand-written build did).
 
-- `sources` writes ring1_source.png (from ring 0) and, when ring 1 is given,
-  ring2_source.png: the crops scaled to 3072x1072, references for the repaint
+- `sources` writes ring1_source.webp (from ring 0) and, when ring 1 is given,
+  ring2_source.webp: the crops scaled to 3072x1072, references for the repaint
   requests.
 - `build` registers and level-matches the rings, grades them monochrome and
-  writes content/cutscenes/<id>/art/ring*.png and reveal_spec.json for
+  writes content/cutscenes/<id>/art/ring*.webp and reveal_spec.json for
   addons/past_tools/new_reveal.gd.
 """
 
@@ -53,7 +53,7 @@ def sources(reveal_json: Path, root: Path) -> dict:
             break
         outer = load(root / spec[outer_key])
         x, y, w, h = crop
-        path = reveal_json.parent / f"ring{index}_source.png"
+        path = reveal_json.parent / f"ring{index}_source.webp"
         save(path, grade.resize(outer[y : y + h, x : x + w], geometry["size"]))
         out[f"ring{index}_source"] = str(path)
     return {**out, "crops": geometry["crops"], "zoom_point": geometry["zoom"]}
@@ -80,8 +80,8 @@ def build(reveal_json: Path, root: Path) -> dict:
             x, y, _, _ = geometry["crops"][index - 1]
             position = [position[0] + x * scale, position[1] + y * scale]
             scale *= 0.5
-        save(art / f"ring{index}.png", grade.monochrome(image))
-        placements.append({"texture": f"{res}/ring{index}.png", "position": position, "scale": scale})
+        save(art / f"ring{index}.webp", grade.monochrome(image))
+        placements.append({"texture": f"{res}/ring{index}.webp", "position": position, "scale": scale})
     h, w = ring0.shape[:2]
     feet = spec["feet"]
     reveal = {

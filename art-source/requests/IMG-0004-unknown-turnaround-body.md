@@ -26,7 +26,7 @@ IMG-0003 is the same sheet with tendrils.
   "quality": "medium",
   "n": 2,
   "background": "transparent",
-  "references": ["docs/reference/concept-04-city-triptych.png"],
+  "references": ["docs/reference/concept-04-city-triptych.webp"],
   "mask": null
 }
 ```
@@ -73,8 +73,8 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-10T08:12Z | IMG-0004-v1.png, IMG-0004-v2.png | openai/gpt-image-2.5-flare | 3072x1024 / medium | 0.041 |
-| 2 | 2026-10-10T08:44Z | IMG-0004-v3.png, IMG-0004-v4.png | openai/gpt-image-2.5-flare | 3072x1024 / medium | 0.041 |
+| 1 | 2026-10-10T08:12Z | IMG-0004-v1.webp, IMG-0004-v2.webp | openai/gpt-image-2.5-flare | 3072x1024 / medium | 0.041 |
+| 2 | 2026-10-10T08:44Z | IMG-0004-v3.webp, IMG-0004-v4.webp | openai/gpt-image-2.5-flare | 3072x1024 / medium | 0.041 |
 
 ## Review
 
@@ -85,4 +85,4 @@ Filled in by Claude and the operator.
 | 1 | 2026-10-10T08:13Z | Waiting for operator approval. | Clean body silhouettes, usable for modeling. Same build note as IMG-0003: more muscular than the concept. Revise together with IMG-0003 if the operator wants him leaner. |
 | 1 | 2026-10-10T08:44Z | **revise** | Operator: make him leaner. Round 2 asks for a wiry, gaunt build with long limbs, narrow shoulders and almost no muscle definition. |
 | 2 | 2026-10-10T08:48Z | Waiting for operator approval. Claude recommends **v4**; v3 is rejected. | v4 is a clean, lean body with consistent views, good for modeling. v3 added a tattered loincloth that wasn't asked for. |
-| 2 | 2026-10-10T09:03Z | **accepted: v4** | Operator picked row 4 (v4). Copied to `art-source/style/unknown-turnaround-body.png`. |
+| 2 | 2026-10-10T09:03Z | **accepted: v4** | Operator picked row 4 (v4). Copied to `art-source/style/unknown-turnaround-body.webp`. |

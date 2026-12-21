@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0039/IMG-0039-v2.png",
-          "sha256": "bc4faab55013c7c367d8f8e1b1996786ab9be544b68a7f0a623add5b032d2d35"
+          "path": "art-source/raw/IMG-0039/IMG-0039-v2.webp",
+          "sha256": "c3074ac66b57732051df239e6cca4432946e106622d8a76bec95e56989b56f4b"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the slate board of debts on the tavern wall from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: a framed slate fills the frame: two chalked columns of debts, each line a scratched-out name followed by a small sum. Every name has been struck through with hard, angry chalk lines until it is unreadable; the sums are still clear.\n\nOnly small numbers are readable (sums such as 3, 12, 7, 20); every name is scratched out and illegible. No other text. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0056-v1.png",
-          "sha256": "74e2cdc3475b224e156f23debb15407b32e6352c03c216337cbfb850a56d403d",
-          "mediaType": "image/png"
+          "file": "IMG-0056-v1.webp",
+          "sha256": "3a1621c28e7ecade3822a26597e333d063c22dfd7b39192b6161be5e3af07891",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0056-v2.png",
-          "sha256": "00db9e2930daca2f4c468e3e9e20e2d1591aafa772efe0968f7b201371ed1380",
-          "mediaType": "image/png"
+          "file": "IMG-0056-v2.webp",
+          "sha256": "29b55e5e59c9172af34bd2f5d4b0d5b2e235e9f6439c08bf4edb7cb990ea8430",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque edits using the reference image and your exact prompt.",
+            "I\u2019ll generate two wide, opaque edits using the reference image and your exact prompt.",
             "DONE."
           ]
         }

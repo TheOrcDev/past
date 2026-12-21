@@ -1,11 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/gallows_square/gallows_square.gd" id="1_do7fx"]
-[ext_resource type="Texture2D" path="res://content/rooms/gallows_square/art/bg_now.png" id="2_77q0g"]
+[ext_resource type="Texture2D" path="res://content/rooms/gallows_square/art/bg_now.webp" id="2_77q0g"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_mrego"]
 [ext_resource type="Texture2D" path="res://content/rooms/gallows_square/art/depth_now.png" id="4_nxhie"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_6y1fp"]
-[ext_resource type="Texture2D" path="res://content/rooms/gallows_square/art/bg_then.png" id="6_xc67c"]
+[ext_resource type="Texture2D" path="res://content/rooms/gallows_square/art/bg_then.webp" id="6_xc67c"]
 [ext_resource type="Script" path="res://src/systems/effects/dust_motes.gd" id="7_xu0mn"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="8_ecbro"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="9_j2irs"]

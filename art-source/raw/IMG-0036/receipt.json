@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the narrow interior of a cluttered pawnbroker's shop at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Every wall is crowded with stopped clocks, dolls, music boxes, rings on velvet trays and framed portraits turned to face the wall. A long wooden counter runs across the middle ground with a brass hand-scale on it. Behind the counter on the right, a tall locked glass-fronted cabinet holding a single heavy ring on a cushion. On the left, the shop door with a little bell above it, and the bay window full of clocks.\n\nThe lower third of the image is open, walkable ground: the wooden floor in front of the counter runs across the room. It is lit by pale moonlight through the bay window and dusty glass with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0036-v1.png",
-          "sha256": "0c9d5995e9c1bbbeefd4bedd37348b5ee127969a8273fb30011f1e9c4974a6a6",
-          "mediaType": "image/png"
+          "file": "IMG-0036-v1.webp",
+          "sha256": "5bb43c1f4de7db90efc6b2a58685abba5f3b49dafc6b21e8ad5810f440cbd920",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0036-v2.png",
-          "sha256": "a8110c5d60853e8ad1faf7ebe209cd33643d888fdce09bf5f2ce24073b38c767",
-          "mediaType": "image/png"
+          "file": "IMG-0036-v2.webp",
+          "sha256": "409ccf82eb9587526c6fe91a404a5ca5467fccf35c81fb86e63cd08bb396d5a9",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0036-v3.png",
-          "sha256": "2d08315a7346e49d0ed65bc913dbf4a77c532509ba51b7d4f8cc27df04d6a5dc",
-          "mediaType": "image/png"
+          "file": "IMG-0036-v3.webp",
+          "sha256": "161d9175a32a9fc59a955b5e6920c81de8d899c2fdee35f1859401cad4e7e8d7",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,9 +78,9 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the attached reference and your exact prompt.",
-            "I’m using the imagegen skill for these three reference-based generations.",
-            "Two images are complete. I’m generating the third with the same reference and exact prompt.",
+            "I\u2019ll generate three wide, opaque images using the attached reference and your exact prompt.",
+            "I\u2019m using the imagegen skill for these three reference-based generations.",
+            "Two images are complete. I\u2019m generating the third with the same reference and exact prompt.",
             "DONE."
           ]
         }

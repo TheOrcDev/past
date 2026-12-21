@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/covered_bridge/covered_bridge.gd" id="1_hr8lv"]
-[ext_resource type="Texture2D" path="res://content/rooms/covered_bridge/art/bg_now.png" id="2_f6y4u"]
+[ext_resource type="Texture2D" path="res://content/rooms/covered_bridge/art/bg_now.webp" id="2_f6y4u"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_tjt1v"]
 [ext_resource type="Texture2D" path="res://content/rooms/covered_bridge/art/depth_now.png" id="4_kjvsg"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_m33xp"]

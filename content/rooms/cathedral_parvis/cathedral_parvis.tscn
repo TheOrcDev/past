@@ -1,11 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/cathedral_parvis/cathedral_parvis.gd" id="1_htbul"]
-[ext_resource type="Texture2D" path="res://content/rooms/cathedral_parvis/art/bg_now.png" id="2_rogg4"]
+[ext_resource type="Texture2D" path="res://content/rooms/cathedral_parvis/art/bg_now.webp" id="2_rogg4"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_qn5o1"]
 [ext_resource type="Texture2D" path="res://content/rooms/cathedral_parvis/art/depth_now.png" id="4_n3u44"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_43dma"]
-[ext_resource type="Texture2D" path="res://content/rooms/cathedral_parvis/art/bg_then.png" id="6_77nvq"]
+[ext_resource type="Texture2D" path="res://content/rooms/cathedral_parvis/art/bg_then.webp" id="6_77nvq"]
 [ext_resource type="Script" path="res://src/systems/effects/dust_motes.gd" id="7_5f276"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="8_2r2t8"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="9_wtnk6"]

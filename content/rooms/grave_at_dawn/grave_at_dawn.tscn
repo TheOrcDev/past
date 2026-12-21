@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/grave_at_dawn/grave_at_dawn.gd" id="1_uautr"]
-[ext_resource type="Texture2D" path="res://content/rooms/grave_at_dawn/art/bg_now.png" id="2_mltxh"]
+[ext_resource type="Texture2D" path="res://content/rooms/grave_at_dawn/art/bg_now.webp" id="2_mltxh"]
 [ext_resource type="Script" path="res://src/systems/effects/dust_motes.gd" id="3_slasn"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="4_kmboq"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="5_0smko"]

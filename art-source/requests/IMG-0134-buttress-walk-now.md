@@ -25,7 +25,7 @@ Room 2 of chapter 4, `buttress_walk` (`docs/story/atlas.md`, `docs/story/ch4-puz
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0064/IMG-0064-v1.png"
+    "art-source/raw/IMG-0064/IMG-0064-v1.webp"
   ],
   "mask": null
 }
@@ -68,7 +68,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T01:24Z | IMG-0134-v1.png, IMG-0134-v2.png, IMG-0134-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T01:24Z | IMG-0134-v1.webp, IMG-0134-v2.webp, IMG-0134-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

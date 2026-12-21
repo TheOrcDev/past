@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0017/IMG-0017-v3.png",
-          "sha256": "a66436e3476179ff8d3fa127202b2a2a4309e0f2788e15d1229c22a60d564b2a"
+          "path": "art-source/raw/IMG-0017/IMG-0017-v3.webp",
+          "sha256": "51b7903026405ea7f649d11289caea651978b2dfb39ffb551027ffff2218016b"
         },
         {
-          "path": "art-source/raw/IMG-0064/IMG-0064-v1.png",
-          "sha256": "a8400af03b8f535b02032ab1de3370e18a70c8d6a2864046219aa3ad6a9454f6"
+          "path": "art-source/raw/IMG-0064/IMG-0064-v1.webp",
+          "sha256": "7220ecfe7a29824da30b978a2f7f10e87d03ad8843e04f4c83bbe16d35fb6f9d"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a small attic room under a cathedral's roof at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A narrow bed with a patched quilt on the left; a small writing desk under a round window in the centre with a folded letter on it; on the wall, a faded choir banner that is a soft, faint blue, the only color in the image; keepsakes on a shelf: a hymn book, a white feather, a little carved dove. A ladder up to a trapdoor on the right.\n\nThe lower third of the image is open, walkable ground: the attic floorboards run across the lower third. It is lit by moonlight through the round window with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0137-v1.png",
-          "sha256": "4a6b9d6d5beadba086c569bf0ca5d1831af74d8efbb957a50163b65552ab2f36",
-          "mediaType": "image/png"
+          "file": "IMG-0137-v1.webp",
+          "sha256": "fb1e8fdeb0c1a0e7e60de2c9da2db1d8d44f9d2c370f5323a522977087b1a90a",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0137-v2.png",
-          "sha256": "04d356550abd39a886f0bff4e3fc126e3897ec4441df0712753ef8f5339cb6c1",
-          "mediaType": "image/png"
+          "file": "IMG-0137-v2.webp",
+          "sha256": "8938a4978d4314a58c92c77ce646849a4f0335f1a13a3ee8686ac778267c5053",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0137-v3.png",
-          "sha256": "6e1ee397dae3f0a015d7ebb34f0554ef652350ef8ba1e2e13fe2767b471d5319",
-          "mediaType": "image/png"
+          "file": "IMG-0137-v3.webp",
+          "sha256": "adb9634df6d3d6a8619a3695ef5b805f50088bb654f5c021aa7153dfeba2dedb",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,7 +82,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using both references and your prompt exactly as written.",
+            "I\u2019ll generate three wide, opaque images using both references and your prompt exactly as written.",
             "DONE."
           ]
         }

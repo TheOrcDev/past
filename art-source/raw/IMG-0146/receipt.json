@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0111/IMG-0111-v2.png",
-          "sha256": "130470b00b905fbb9ccc82235a74cb91d79c55fe474cee81f0e59a52758baf14"
+          "path": "art-source/raw/IMG-0111/IMG-0111-v2.webp",
+          "sha256": "ed3df585be92fac15959460ee1ab0986be06aaf0f32bd966cd284996be244f22"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the great Ledger of Names, held open from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: an enormous ancient book open to its first page, held up close by moonlight: the page is ruled, almost entirely blank except for its first line, handwritten and struck through with a single hard line. On the facing page, filled with tiny struck-through names, the very last line at the bottom is in a different, tidier hand, also struck through.\n\nThe first line reads exactly: Edmund Vey\nThe last line at the bottom of the facing page reads exactly: The High Magistrate\nAll other names are tiny and illegible. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0146-v1.png",
-          "sha256": "822a0140c362168976cad611e16f23d1ad5c496517dd740a396ab4a1975400b4",
-          "mediaType": "image/png"
+          "file": "IMG-0146-v1.webp",
+          "sha256": "d2d1fc221106781fdccc7f372b80354023a9da8d733a892f7dc12b6da57bc52a",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0146-v2.png",
-          "sha256": "dbc2627aa1e8e324670738f36e7a27c090c245a372e1c3f85ab8f3b9080b5634",
-          "mediaType": "image/png"
+          "file": "IMG-0146-v2.webp",
+          "sha256": "2787a4f5081b84cf377b9feac481f2b2a55d9d26e7e42192c6ae88664e7cb357",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0146-v3.png",
-          "sha256": "b1bff098004a2c94cba88b16c148efe2e923d52a347a142d748a2b5c6722ad38",
-          "mediaType": "image/png"
+          "file": "IMG-0146-v3.webp",
+          "sha256": "e5c3cf484313ed644fa44b97bc758c34a0877771614dc6c9a685cebf26bb1363",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images from the attached reference using your prompt exactly.",
+            "I\u2019ll generate three wide, opaque images from the attached reference using your prompt exactly.",
             "DONE."
           ]
         }

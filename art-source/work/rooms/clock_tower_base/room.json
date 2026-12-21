@@ -1,7 +1,7 @@
 {
   "id": "clock_tower_base",
   "display_name": "Clock tower",
-  "now": "art-source/raw/IMG-0040/IMG-0040-v2.png",
+  "now": "art-source/raw/IMG-0040/IMG-0040-v2.webp",
   "walk": [
     [
       100,
@@ -272,5 +272,5 @@
     ],
     "aim": 160
   },
-  "then": "art-source/raw/IMG-0053/IMG-0053-v1.png"
+  "then": "art-source/raw/IMG-0053/IMG-0053-v1.webp"
 }

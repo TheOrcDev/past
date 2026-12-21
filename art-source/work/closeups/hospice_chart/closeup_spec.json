@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/hospice_chart/art/bg.png",
+  "background": "res://content/closeups/hospice_chart/art/bg.webp",
   "hotspots": [
     {
       "id": "names",

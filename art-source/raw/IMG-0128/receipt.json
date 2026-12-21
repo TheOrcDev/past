@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0106/IMG-0106-v1.png",
-          "sha256": "f01e26de5691f2b243172a846204485892d1861c99444ec51a46f250b33cf086"
+          "path": "art-source/raw/IMG-0106/IMG-0106-v1.webp",
+          "sha256": "282fee5d4e1ae02fcbadfaefd6dbeb6f10580619c25113875e58f74087b78192"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the old playbill in its frame beside the theatre doors from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: a tattered theatre playbill fills the frame, with an engraved border of masks and a woodcut of a puppet magistrate holding a great book over tiny figures.\n\nThe large title reads exactly:\nTHE MAGISTRATE AND THE BOOK\nand a smaller line beneath reads exactly:\nAll parts played by the company\nNo other readable text. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0128-v1.png",
-          "sha256": "d719e6e89bc09992c17a3e9d652fb4d9c06c08b719c32900a50a511a29f2526c",
-          "mediaType": "image/png"
+          "file": "IMG-0128-v1.webp",
+          "sha256": "676fa2e1d6e8b9e92bdc719fdb421740fcee81529d1cd7146316078ba90747a2",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0128-v2.png",
-          "sha256": "0a9e59fef6c14c11dc24c540433dd87a99e184260ec509e07c9ae45f0190c6e9",
-          "mediaType": "image/png"
+          "file": "IMG-0128-v2.webp",
+          "sha256": "ec9c3d0690cb3c800e0e03e1c02457db7ec14f25a8903473aa57467da56e1dab",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0128-v3.png",
-          "sha256": "bd622cb5f703976434434224d1965336faf40193bbe74ec59203f23156e7329d",
-          "mediaType": "image/png"
+          "file": "IMG-0128-v3.webp",
+          "sha256": "35464031087b531816b238b159d8dde9f7f7476fbdcf5790c75070be9773ca23",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque edits using the reference image and your prompt exactly.",
+            "I\u2019ll generate three wide, opaque edits using the reference image and your prompt exactly.",
             "DONE."
           ]
         }

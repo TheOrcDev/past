@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0027/IMG-0027-v1.png",
-          "sha256": "388618b140387bbcc631be93ec8cecc601aa232891a37e48c4ea13dad7f605ad"
+          "path": "art-source/raw/IMG-0027/IMG-0027-v1.webp",
+          "sha256": "4bda31b3f7eabda82fcaee4f3d414a314c54aa5970eb840e8f6e26113cefd589"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a steep, narrow stepped alley between tall gothic houses at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Front doors line both sides of the alley, and above every door is a pale rectangle where a brass nameplate has been pried off, the screw holes still showing. On the left, a wooden notice board crowded with pinned paper edicts with wax seals, unreadable at this distance. At the top of the alley on the right, a low tavern doorway under a hanging signboard painted over blank. Laundry lines and iron balconies overhead.\n\nThe lower third of the image is open, walkable ground: the alley's stone landing and the bottom of its steps run across the foreground. It is lit by pale moonlight with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0038-v1.png",
-          "sha256": "78d520a88d65b4133ea83189614bb6f610394cf77beff54e91bf1f8faccad459",
-          "mediaType": "image/png"
+          "file": "IMG-0038-v1.webp",
+          "sha256": "6b447924d794b5d1a2439918ae1d9b5ff5d1fbd3a05e0ce8a570cef66439465b",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0038-v2.png",
-          "sha256": "4b790fc9e73e2e18fe56fc33079d1fdaa345220729aad1673a47bbd5a2abaffe",
-          "mediaType": "image/png"
+          "file": "IMG-0038-v2.webp",
+          "sha256": "3feb97a8443eeb30105019b47605c979ce5bd677e7089cf082823ac7ddb21bee",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0038-v3.png",
-          "sha256": "d4b0c87a107bc178de73365d91fad3f710f1dfd825b8a26e7fe6061a61186e62",
-          "mediaType": "image/png"
+          "file": "IMG-0038-v3.webp",
+          "sha256": "fadec7a2c6b837ef1921f68eba4250520224d78b6a6cc56586babd426e4031e7",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque variants using the reference and your exact prompt.",
+            "I\u2019ll generate three wide, opaque variants using the reference and your exact prompt.",
             "DONE."
           ]
         }

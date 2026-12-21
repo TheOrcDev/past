@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0104/IMG-0104-v1.png",
-          "sha256": "712ceb4dc5ed30a1de1ca322185984203fe6fa266b33c283a2d5d78f1528eb48"
+          "path": "art-source/raw/IMG-0104/IMG-0104-v1.webp",
+          "sha256": "701d3f5b3b135796cfe9c42dcab8b71d20fcf578ee6f121ed03d935ce2a7ea01"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the buildings, the archway, the plinth and the statue, the lamps, the theatre and the Hall of Records. Only change the time and the condition.\n\nRestore the same avenue to how it looked decades earlier, on the day of a grand parade, in full rich warm color, as a painterly gothic matte painting: the statue whole with a stern bearded head and gilded robes, blue and gold banners hanging from every building, bunting across the avenue, flower petals on the paving, lamps lit warm, a bright afternoon sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0120-v1.png",
-          "sha256": "48a33114e6610b509d2e99318aea0d497094f9ed607bad800ad4a61384e2e875",
-          "mediaType": "image/png"
+          "file": "IMG-0120-v1.webp",
+          "sha256": "099da7d1d3e23ad9a4c8d494cfe6a22b802204d9906b86cd6a09ab027f0b44ae",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0120-v2.png",
-          "sha256": "22036155aca2fc50c3d47024f46ac1c59667bc3c6c4ac771fe143a6c0a0b28fa",
-          "mediaType": "image/png"
+          "file": "IMG-0120-v2.webp",
+          "sha256": "704053640cbbedcbbc0938cb963cc72b5f02a7ca8611dda103b6dfc5247f59df",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits from the attached image using your exact prompt.",
+            "I\u2019ll generate two edits from the attached image using your exact prompt.",
             "DONE."
           ]
         }

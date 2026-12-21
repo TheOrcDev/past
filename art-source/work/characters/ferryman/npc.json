@@ -1,5 +1,5 @@
 {
-  "id": "ferryman", "speaker": "Ferryman", "painting": "art-source/raw/IMG-0084/IMG-0084-v1.png",
+  "id": "ferryman", "speaker": "Ferryman", "painting": "art-source/raw/IMG-0084/IMG-0084-v1.webp",
   "height": 560, "feet": [520, 1380], "speech": [440, 0], "subtitle_color": [0.75, 0.85, 0.9], "grid": 28,
   "aliases": ["Corin"],
   "bones": [

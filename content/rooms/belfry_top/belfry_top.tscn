@@ -1,11 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/belfry_top/belfry_top.gd" id="1_sksrh"]
-[ext_resource type="Texture2D" path="res://content/rooms/belfry_top/art/bg_now.png" id="2_v06ms"]
+[ext_resource type="Texture2D" path="res://content/rooms/belfry_top/art/bg_now.webp" id="2_v06ms"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_hdqlh"]
 [ext_resource type="Texture2D" path="res://content/rooms/belfry_top/art/depth_now.png" id="4_i0m8p"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_8j7b8"]
-[ext_resource type="Texture2D" path="res://content/rooms/belfry_top/art/bg_then.png" id="6_0orsh"]
+[ext_resource type="Texture2D" path="res://content/rooms/belfry_top/art/bg_then.webp" id="6_0orsh"]
 [ext_resource type="Script" path="res://src/systems/effects/dust_motes.gd" id="7_ykks0"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="8_3i2ov"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="9_26d5o"]

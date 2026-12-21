@@ -12,27 +12,39 @@
       "background": "transparent",
       "references": [
         {
-          "path": "art-source/raw/IMG-0013/IMG-0013-v2.png",
-          "sha256": "aea3ec9ef0da502490ee6ecc801c0a0d4cd1f6bcf806d4f9b16ec70c8cb05977"
+          "path": "art-source/raw/IMG-0013/IMG-0013-v2.webp",
+          "sha256": "58858dcacd08dd22650169017445fcdecd484abf590de29d2c8da8fe03e5a9e0"
         }
       ],
       "mask": null,
       "prompt": "A single full-body character for a dark gothic point-and-click adventure game, painted in the same monochrome greyscale ink-wash matte-painting style as the reference image: the Plague Doctor: a slender woman in a long waxed coat, leather gloves and a wide-brimmed hat, wearing a long-beaked plague mask with round glass eyepieces, leaning on a slim cane.\n\nThey are a grey shade of a person: solid, made of mid and light greys with soft ink texture, never pure black, with no visible face (her face is entirely hidden by the beaked mask). Pose: standing very straight, one hand on the cane, the other holding a small book to her chest, facing three-quarters to the viewer's right. Shown whole from head to feet, facing three-quarters to the viewer's left, filling most of the image height, with a little space around them. Even soft light from the upper left with a gentle cool rim light. On a fully transparent background, with no ground, shadow or scenery.\n\nNo text, labels, letters or numbers. No other figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0086-v1.png",
-          "sha256": "83185f34f7d7949828e7990c14f93c1ff106a85fcd6de8780e0311bc95745cfa",
-          "mediaType": "image/png"
+          "file": "IMG-0086-v1.webp",
+          "sha256": "caa14d15e5aa1393e91b9d8ad7b7d348482aeca73bcf75110f5f78a7a459550c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0086-v2.png",
-          "sha256": "640db28ce6a9879af846e7a71a9c61ab3cf1ed45af9a96a3297696fdf0e67482",
-          "mediaType": "image/png"
+          "file": "IMG-0086-v2.webp",
+          "sha256": "d721a8bc19ff96734e3cece961e598e941bf6b53bb53e3ae75aa99ab97ca8a81",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0086-v3.png",
-          "sha256": "50ab299b68c41bd2e86ffb9bbb675214ce8ab062d2e41b0a470de024be34e22f",
-          "mediaType": "image/png"
+          "file": "IMG-0086-v3.webp",
+          "sha256": "66cfe3c4273f7f6c6f266808b2ff0e3577b418222875b9cf9d7a3560092d0fb8",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three portrait images using your exact prompt and the attached reference, each with a transparent background.",
-            "Two images are complete. I’m generating the third with the same prompt and reference.",
+            "I\u2019ll generate three portrait images using your exact prompt and the attached reference, each with a transparent background.",
+            "Two images are complete. I\u2019m generating the third with the same prompt and reference.",
             "DONE."
           ]
         }

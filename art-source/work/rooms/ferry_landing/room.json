@@ -1,6 +1,6 @@
 {
   "display_name": "Ferry landing",
-  "now": "art-source/raw/IMG-0074/IMG-0074-v1.png",
+  "now": "art-source/raw/IMG-0074/IMG-0074-v1.webp",
   "walk": [
     [
       560,
@@ -190,5 +190,5 @@
     "aim": 200
   },
   "id": "ferry_landing",
-  "then": "art-source/raw/IMG-0089/IMG-0089-v2.png"
+  "then": "art-source/raw/IMG-0089/IMG-0089-v2.webp"
 }

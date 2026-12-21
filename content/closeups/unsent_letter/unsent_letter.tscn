@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/closeups/unsent_letter/unsent_letter.gd" id="1_70lh7"]
-[ext_resource type="Texture2D" path="res://content/closeups/unsent_letter/art/bg.png" id="2_r0jq0"]
+[ext_resource type="Texture2D" path="res://content/closeups/unsent_letter/art/bg.webp" id="2_r0jq0"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="3_66aey"]
 
 [node name="UnsentLetter" type="Node2D" unique_id=926808062]

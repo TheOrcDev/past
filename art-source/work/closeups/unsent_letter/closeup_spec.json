@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/unsent_letter/art/bg.png",
+  "background": "res://content/closeups/unsent_letter/art/bg.webp",
   "hotspots": [
     {
       "id": "sign",

@@ -1,11 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/cathedral_cloister/cathedral_cloister.gd" id="1_0wghs"]
-[ext_resource type="Texture2D" path="res://content/rooms/cathedral_cloister/art/bg_now.png" id="2_6e1uc"]
+[ext_resource type="Texture2D" path="res://content/rooms/cathedral_cloister/art/bg_now.webp" id="2_6e1uc"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_b2vcx"]
 [ext_resource type="Texture2D" path="res://content/rooms/cathedral_cloister/art/depth_now.png" id="4_ncdt6"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_y4llj"]
-[ext_resource type="Texture2D" path="res://content/rooms/cathedral_cloister/art/bg_then.png" id="6_ttl4n"]
+[ext_resource type="Texture2D" path="res://content/rooms/cathedral_cloister/art/bg_then.webp" id="6_ttl4n"]
 [ext_resource type="Script" path="res://src/systems/effects/dust_motes.gd" id="7_0xqij"]
 [ext_resource type="Script" path="res://src/core/scale_zones.gd" id="8_dqhqq"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="9_bw0er"]

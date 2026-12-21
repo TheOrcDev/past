@@ -3,8 +3,8 @@
 Run from the repository root:
     uv run --project tools/art python art-source/work/rooms/cemetery_grave/build.py
 
-Input (accepted, art-source/style/): cemetery-grave-now.png (IMG-0009 v1).
-Outputs: content/rooms/cemetery_grave/art/{bg_now,depth_now}.png and
+Input (accepted, art-source/style/): cemetery-grave-now.webp (IMG-0009 v1).
+Outputs: content/rooms/cemetery_grave/art/bg_now.webp, depth_now.png and
 art-source/work/rooms/cemetery_grave/room_spec.json for addons/past_tools/new_room.gd.
 """
 
@@ -33,9 +33,9 @@ EXIT_WEST = [[0, 840], [90, 838], [90, 1062], [0, 1062]]
 
 
 def build_background() -> dict:
-    key = load(ROOT / "art-source/style/cemetery-grave-now.png")
+    key = load(ROOT / "art-source/style/cemetery-grave-now.webp")
     now = grade.monochrome(grade.resize(key, SIZE))
-    save(ART / "bg_now.png", now)
+    save(ART / "bg_now.webp", now)
     save(ART / "depth_now.png", depth.estimate(grade.resize(key, (SIZE[0] // 2, SIZE[1] // 2))[:, :, :3]))
     return {"walk_area_luminance_now": grade.region_luminance(now, masks.polygon_mask(SIZE, WALK))}
 
@@ -62,7 +62,7 @@ def main() -> None:
     report = build_background()
     spec = {
         "display_name": "Cemetery",
-        "layers": {"now": [{"name": "Background", "texture": f"{RES}/bg_now.png"}]},
+        "layers": {"now": [{"name": "Background", "texture": f"{RES}/bg_now.webp"}]},
         "walk": {"now": WALK},
         "scale_zones": {"far_y": 800, "far_scale": 0.82, "near_y": 1060, "near_scale": 1.0},
         "markers": {"default": [900, 905], "from_cathedral": [1760, 920], "from_gate": [170, 930]},

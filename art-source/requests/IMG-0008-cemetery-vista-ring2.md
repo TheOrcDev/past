@@ -26,7 +26,7 @@ Unknown stands when the reveal starts. The geometry is in `art-source/work/revea
   "quality": "medium",
   "n": 2,
   "background": "opaque",
-  "references": ["art-source/work/reveal/cemetery/ring2_source.png"],
+  "references": ["art-source/work/reveal/cemetery/ring2_source.webp"],
   "mask": null
 }
 ```
@@ -65,7 +65,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-10T09:06Z | IMG-0008-v1.png, IMG-0008-v2.png | openai/gpt-image-2.5-sunburst | 3072x1072 / medium | 0.030 |
+| 1 | 2026-10-10T09:06Z | IMG-0008-v1.webp, IMG-0008-v2.webp | openai/gpt-image-2.5-sunburst | 3072x1072 / medium | 0.030 |
 
 ## Review
 

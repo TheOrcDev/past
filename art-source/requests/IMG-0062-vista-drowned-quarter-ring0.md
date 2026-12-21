@@ -25,8 +25,8 @@ Ring 0 of chapter 2 (the drowned quarter)'s discovery reveal (`art-pipeline.md` 
   "n": 2,
   "background": "opaque",
   "references": [
-    "docs/reference/concept-03-swamp-ruins.png",
-    "art-source/raw/IMG-0043/IMG-0043-v1.png"
+    "docs/reference/concept-03-swamp-ruins.webp",
+    "art-source/raw/IMG-0043/IMG-0043-v1.webp"
   ],
   "mask": null
 }
@@ -62,7 +62,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T00:02Z | IMG-0062-v1.png, IMG-0062-v2.png | openai/gpt-image-2.5-flare | 3072x1072 / high | 0.115 |
+| 1 | 2026-10-12T00:02Z | IMG-0062-v1.webp, IMG-0062-v2.webp | openai/gpt-image-2.5-flare | 3072x1072 / high | 0.115 |
 
 ## Review
 

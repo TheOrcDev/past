@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0133/IMG-0133-v3.png",
-          "sha256": "1d647f640d7af670ce22a02f437d43526b3f29701fae7c1c0579773927021705"
+          "path": "art-source/raw/IMG-0133/IMG-0133-v3.webp",
+          "sha256": "e10ad9471817a8d1ebba2d442045b9b478f00de6b3ff3d0eb102a5877edb0c91"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the roof ridge and walkway, the pinnacles, the bridge door, the stones, the belfry and the city below. Only change the time and the condition.\n\nRestore the same roof to how it looked decades earlier, on a summer evening, in full rich warm color, as a painterly gothic matte painting: the lead roof gleaming, gold pennants flying from every pinnacle, the city far below in full warm colour with terracotta roofs, gilded spires, green gardens and blue canals, a glowing sunset sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0149-v1.png",
-          "sha256": "551720fb2347cd50fa85a9086268b351d9b02387369cf431450fd955b9e10d29",
-          "mediaType": "image/png"
+          "file": "IMG-0149-v1.webp",
+          "sha256": "b8343cd79d99889e35cce8d2af071c884ed6cca5a720e794a422e752a0220ad8",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0149-v2.png",
-          "sha256": "9277ad47d23644a6604ebc76741b120bb1b2cf4f2199c750b24db79c15c6c0a3",
-          "mediaType": "image/png"
+          "file": "IMG-0149-v2.webp",
+          "sha256": "c59d098b244ca018fb842d067b284f70e64f545ae2cfe35dad8cd751709e2f81",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using the attached image and your exact prompt.",
+            "I\u2019ll generate two edits using the attached image and your exact prompt.",
             "DONE."
           ]
         }

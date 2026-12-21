@@ -1,6 +1,6 @@
 {
   "display_name": "Registrar's chamber",
-  "now": "art-source/raw/IMG-0113/IMG-0113-v2.png",
+  "now": "art-source/raw/IMG-0113/IMG-0113-v2.webp",
   "walk": [
     [
       100,
@@ -206,5 +206,5 @@
     "aim": 160
   },
   "id": "registrar_chamber",
-  "then": "art-source/raw/IMG-0132/IMG-0132-v2.png"
+  "then": "art-source/raw/IMG-0132/IMG-0132-v2.webp"
 }

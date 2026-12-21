@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/work/reveal/upper_city_reveal/ring2_source.png",
-          "sha256": "30e355d0b61c55a36f16eb2d7e2d771b84e64d2e42a3ad4ec98902aad23c0c33"
+          "path": "art-source/work/reveal/upper_city_reveal/ring2_source.webp",
+          "sha256": "4543425e93a2e30d14c5f1982dee1fe88fe642a7b378352c728f957dd61b1a76"
         }
       ],
       "mask": null,
       "prompt": "This image is a crop from a wide painting of a severe gothic upper city at night. Repaint it as a full-resolution painting of the same view. Keep the composition, the horizon, the shapes, the values and every object exactly where they are, so it lines up with the crop when scaled up.\n\nAdd the fine detail a closer view would show: polished wet flagstones of the avenue, iron lamp posts, carved stone facades and columns, banners, drifting fog. The same monochrome greyscale ink-wash style as the source.\n\nNo people, figures or creatures. No text, watermark or border.",
       "files": [
         {
-          "file": "IMG-0071-v1.png",
-          "sha256": "eae8f5bf6be07bf0092d6178f4ce449ded1be80300157cd73305606dd941b959",
-          "mediaType": "image/png"
+          "file": "IMG-0071-v1.webp",
+          "sha256": "55c237a58ca57085fb36ca363b16f4d98b44ebab372799a542352387f1dc6574",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0071-v2.png",
-          "sha256": "655e02bd65809efc6de7fdb79ae320131ab2c4dee05d9c01a489f95f60b1b382",
-          "mediaType": "image/png"
+          "file": "IMG-0071-v2.webp",
+          "sha256": "6887cb24cee7693fddd9a28abdeb1bbb460abf894917bd935eae698d28bfc2a4",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

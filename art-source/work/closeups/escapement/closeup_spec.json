@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/escapement/art/bg.png",
+  "background": "res://content/closeups/escapement/art/bg.webp",
   "hotspots": [
     {
       "id": "pin",

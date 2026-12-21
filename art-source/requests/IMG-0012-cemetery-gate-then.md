@@ -26,7 +26,7 @@ edits hold the composition (`art-pipeline.md` §8: p90 ≤ 3 px after `align`).
   "quality": "high",
   "n": 2,
   "background": "opaque",
-  "references": ["art-source/raw/IMG-0011/IMG-0011-v1.png"],
+  "references": ["art-source/raw/IMG-0011/IMG-0011-v1.webp"],
   "mask": null
 }
 ```
@@ -65,7 +65,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T21:41Z | IMG-0012-v1.png, IMG-0012-v2.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T21:41Z | IMG-0012-v1.webp, IMG-0012-v2.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

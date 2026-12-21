@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0036/IMG-0036-v2.png",
-          "sha256": "a8110c5d60853e8ad1faf7ebe209cd33643d888fdce09bf5f2ce24073b38c767"
+          "path": "art-source/raw/IMG-0036/IMG-0036-v2.webp",
+          "sha256": "409ccf82eb9587526c6fe91a404a5ca5467fccf35c81fb86e63cd08bb396d5a9"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the locked glass-fronted cabinet behind the counter from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: seen straight on through dusty, slightly reflective glass: a velvet cushion on a shelf holding a single heavy signet ring with a large flat oval seal face worn smooth, a small brass keyhole lock on the cabinet's frame at the right, cobwebs in the corners, moonlight glinting on the glass.\n\nNo readable text, letters or numbers anywhere. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0059-v1.png",
-          "sha256": "9c0150e6e27878c9e7af3984e9bbe6d8f67992681b1d03f63545a55492cafb2b",
-          "mediaType": "image/png"
+          "file": "IMG-0059-v1.webp",
+          "sha256": "edf010e1056d0a2a8d0546c857ada240a9930ac6359b022743b9edbb227f73c1",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0059-v2.png",
-          "sha256": "98785a13c8b131adeb50ebca550df4c370db3ebd704c9cda4c6863d69bee792b",
-          "mediaType": "image/png"
+          "file": "IMG-0059-v2.webp",
+          "sha256": "d0c6e5637a283a74c37ec9ef148faf36ae948d717d04dc4149269dd1906fec46",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque edits using the reference and your exact prompt.",
+            "I\u2019ll generate two wide, opaque edits using the reference and your exact prompt.",
             "DONE."
           ]
         }

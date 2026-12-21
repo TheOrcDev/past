@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0110/IMG-0110-v2.png",
-          "sha256": "7d3d84e9e230588923e03a3f80ee305b94dc829baf1eb8b578acf2aff14b5858"
+          "path": "art-source/raw/IMG-0110/IMG-0110-v2.webp",
+          "sha256": "4095012b6d14ec7d693bbed44e70c1f1cc891b2469381eaa2ab43b62ff11fb37"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the walls of drawers, the ladders, the desks, the lectern, the windows and the three doors. Only change the time and the condition.\n\nRestore the same hall to how it looked decades earlier, on a busy working day, in full rich warm color, as a painterly gothic matte painting: the desks covered in neat papers, inkwells and lit green-shaded lamps, the brass handles of the drawers polished and gleaming, warm sunlight through the high windows, blue and gold banners. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0124-v1.png",
-          "sha256": "70de08d7a49468249e7def7024d0e92116055dce08bde8421c512ea8d3f613e7",
-          "mediaType": "image/png"
+          "file": "IMG-0124-v1.webp",
+          "sha256": "b28afcc7ea53a04316567a29bf895a6bef94ab97e3d7f78e8598996f03cc6737",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0124-v2.png",
-          "sha256": "3764b4488dc8c67cca6e9c6edec8b81afff689abe3de9eeb9e494eab132aae87",
-          "mediaType": "image/png"
+          "file": "IMG-0124-v2.webp",
+          "sha256": "ebf02a7c0a05cc8e06e612ad1f85c524a4465465b9ffcf86e54168b96902553e",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits of the attached image using your prompt exactly.",
+            "I\u2019ll generate two edits of the attached image using your prompt exactly.",
             "DONE"
           ]
         }

@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         },
         {
-          "path": "art-source/raw/IMG-0063/IMG-0063-v1.png",
-          "sha256": "58db2e7b42e05e4f95a7e387f0dffdbbaedab5f895866a286b94d3bcf3cbeae8"
+          "path": "art-source/raw/IMG-0063/IMG-0063-v1.webp",
+          "sha256": "550649f81910c0d7b3dbcbd67b5e67aff0a40e9f8f36be70e688d628ceab2c6f"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a severe, high gothic office in the Hall of Records at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A great dark wooden desk in the centre with a blotter, an inkwell, a quill stand and a heavy closed book. Behind it, a tall window over the city. On the left wall, a large portrait of a robed man slashed across where the face was. On the right, a cold fireplace and bookshelves. The carved double door on the left.\n\nThe lower third of the image is open, walkable ground: the stone floor in front of the desk runs across the lower third. It is lit by moonlight through the tall window with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0112-v1.png",
-          "sha256": "134171a0878727d880dc66317770a865e5336b844b43d9e665319ceeec62b554",
-          "mediaType": "image/png"
+          "file": "IMG-0112-v1.webp",
+          "sha256": "98cce5c50da47905f72b4d26f39a3ba1741c64697d2925659b7642437de35c98",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0112-v2.png",
-          "sha256": "e766fac26a9d728408d923d03dc4890c7f33f9e46a58159ab385803613a9fb1b",
-          "mediaType": "image/png"
+          "file": "IMG-0112-v2.webp",
+          "sha256": "5bcf5364bf19bf0d2c09ae719c742838318a90688433f0432c19f9216a767d58",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0112-v3.png",
-          "sha256": "b2ad2744901f12328a151ab208e9d4f7bafcf61dfdb2a3871372a41201e9cf21",
-          "mediaType": "image/png"
+          "file": "IMG-0112-v3.webp",
+          "sha256": "0bc8627d847adc5095a96869dd4d40fb6f03a1b65a76ba4aa9013a91adff2e12",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,7 +82,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three images using the supplied prompt and both references.",
+            "I\u2019ll generate three images using the supplied prompt and both references.",
             "DONE."
           ]
         }

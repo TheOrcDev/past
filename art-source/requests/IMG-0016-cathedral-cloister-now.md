@@ -25,7 +25,7 @@ Room P4, `cathedral_cloister`: the Sister's cloister beside the nave. A doorway 
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0011/IMG-0011-v1.png"
+    "art-source/raw/IMG-0011/IMG-0011-v1.webp"
   ],
   "mask": null
 }
@@ -68,7 +68,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-11T22:06Z | IMG-0016-v1.png, IMG-0016-v2.png, IMG-0016-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-11T22:06Z | IMG-0016-v1.webp, IMG-0016-v2.webp, IMG-0016-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/ledger_page/art/bg.png",
+  "background": "res://content/closeups/ledger_page/art/bg.webp",
   "hotspots": [
     {
       "id": "first",

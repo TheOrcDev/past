@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0109/IMG-0109-v1.png",
-          "sha256": "2879aab676be363bf4446f4187ccbdbb18f230588d351f244fc4543ea630e07f"
+          "path": "art-source/raw/IMG-0109/IMG-0109-v1.webp",
+          "sha256": "a8fa26be3fe663264d7238edae4824696866982598e9f45be4282a685bea18e1"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the gate, the two stone clerks and their books, the facade, the lamps and the approach. Only change the time and the condition.\n\nRestore the same gate to how it looked decades earlier, on a busy morning, in full rich warm color, as a painterly gothic matte painting: the gate standing open with warm light inside, the stone clerks' books carved full of tiny names, blue and gold banners on the facade, windows lit warm, flower urns by the gate, bright morning sunlight. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0126-v1.png",
-          "sha256": "e0cbceaa93e1ac1236f870df5ecdc3237d4e1a409841b6a0bc798a984b9933c4",
-          "mediaType": "image/png"
+          "file": "IMG-0126-v1.webp",
+          "sha256": "cb8a5d33a5524de26dc773e45ba29177984cb426a5fc1a284570156c85cade21",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0126-v2.png",
-          "sha256": "98773bf20c29e5d82c1d1205576c5cd3ca048ee30d6e224ca9c986489fd6ac32",
-          "mediaType": "image/png"
+          "file": "IMG-0126-v2.webp",
+          "sha256": "20e2f8fa0159faf9b10c4708bf1d58ab59b59325cd1f25ff2425819f007e6452",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits from the attached image, using your prompt verbatim.",
+            "I\u2019ll generate two edits from the attached image, using your prompt verbatim.",
             "DONE."
           ]
         }

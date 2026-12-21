@@ -4,7 +4,7 @@
     "now": [
       {
         "name": "Background",
-        "texture": "res://content/rooms/aqueduct_channel/art/bg_now.png"
+        "texture": "res://content/rooms/aqueduct_channel/art/bg_now.webp"
       }
     ]
   },

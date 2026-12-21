@@ -12,22 +12,30 @@
       "background": "transparent",
       "references": [
         {
-          "path": "art-source/raw/IMG-0019/IMG-0019-v1.png",
-          "sha256": "f8670baab6b1c2568c6f603d94836a194b305fc0d253ca248c88420c3649001d"
+          "path": "art-source/raw/IMG-0019/IMG-0019-v1.webp",
+          "sha256": "6602e6cd47945205a8e226346c7a83d1898e3826dd24f589a7d4f606a8c0fe77"
         }
       ],
       "mask": null,
       "prompt": "A sheet of three separate inventory item icons for a dark gothic point-and-click adventure game, painted in the monochrome greyscale ink-wash style of the reference image, each object drawn whole and alone, in a three by one grid with generous empty space between them, nothing overlapping or touching:\n\n1. a small square wooden shipping crate, wet and dark, its slats bound with rusty iron bands; 2. a large heavy iron key with a ring bow and a long square-toothed bit, on a loop of twine; 3. a folded canvas field stretcher: two long wooden poles with grey canvas strapped between them, rolled and tied with leather straps.\n\nEach object is lit from the upper left with a soft rim light, slightly three-quarter view, as a clean cut-out on a fully transparent background, with no shadows, labels, frames or scenery. No text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0087-v1.png",
-          "sha256": "033f7875361e3d5eb0272408e702e84f3a66939c34090c582d84dbc9b3c77312",
-          "mediaType": "image/png"
+          "file": "IMG-0087-v1.webp",
+          "sha256": "d8328e7822f20f9d1b03b1a49d9af37a6d76803ae285af7bdea8614bde8f5955",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0087-v2.png",
-          "sha256": "f2bcabcac646fe5cb1a195e87be211764ddf1c2857417bad90cc48e04b605f3f",
-          "mediaType": "image/png"
+          "file": "IMG-0087-v2.webp",
+          "sha256": "a3444a280ce22f601e59d6f0960e9a2da98688f9a3449f4e3f7df5fff3f56341",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, transparent sheets using the attached reference and your exact prompt.",
+            "I\u2019ll generate two wide, transparent sheets using the attached reference and your exact prompt.",
             "DONE."
           ]
         }

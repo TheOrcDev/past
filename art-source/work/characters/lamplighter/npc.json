@@ -1,5 +1,5 @@
 {
-  "id": "lamplighter", "speaker": "Lamplighter", "painting": "art-source/raw/IMG-0029/IMG-0029-v2.png",
+  "id": "lamplighter", "speaker": "Lamplighter", "painting": "art-source/raw/IMG-0029/IMG-0029-v2.webp",
   "height": 480, "feet": [560, 1515], "speech": [520, 60], "subtitle_color": [0.95, 0.83, 0.55], "grid": 28,
   "aliases": ["Mathis"],
   "bones": [

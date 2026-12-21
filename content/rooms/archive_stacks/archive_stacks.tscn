@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/rooms/archive_stacks/archive_stacks.gd" id="1_6cmpp"]
-[ext_resource type="Texture2D" path="res://content/rooms/archive_stacks/art/bg_now.png" id="2_4tiqk"]
+[ext_resource type="Texture2D" path="res://content/rooms/archive_stacks/art/bg_now.webp" id="2_4tiqk"]
 [ext_resource type="Script" path="res://src/systems/effects/fog_layer.gd" id="3_iik0l"]
 [ext_resource type="Texture2D" path="res://content/rooms/archive_stacks/art/depth_now.png" id="4_xn4n8"]
 [ext_resource type="Script" path="res://src/systems/effects/light_shafts.gd" id="5_4v7mb"]

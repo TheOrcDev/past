@@ -12,26 +12,34 @@
       "background": "opaque",
       "references": [
         {
-          "path": "docs/reference/concept-03-swamp-ruins.png",
-          "sha256": "dbfd2ccb9582e31abb9d590ad3c67f9b4037fd42d1f669cc11afff0f2091f1eb"
+          "path": "docs/reference/concept-03-swamp-ruins.webp",
+          "sha256": "5db311ea30f12a7b9d663c748199c869b2bbe15bce02c9e757d8866e95997993"
         },
         {
-          "path": "art-source/raw/IMG-0043/IMG-0043-v1.png",
-          "sha256": "1122879787cdd732eca774e741d662b1c4ce4c5b3253853fc14de86468ff63a4"
+          "path": "art-source/raw/IMG-0043/IMG-0043-v1.webp",
+          "sha256": "7d647fba7cc87b607cdc55b417e46bf5d7a313cc28adc9bc53f3bee56363454c"
         }
       ],
       "mask": null,
       "prompt": "A very wide panorama at night over a drowned city quarter: in the lower left foreground the top of a broad stone stair descending into still black water, with an open landing a little left of centre in the lower half; beyond it, the upper floors and roofs of sunken houses standing out of mirror-still water, dead trees rising from the flood, a canal of drowned streets, a half-sunk chapel's spire, a long timber hospice on stilts, and across the whole background a great ruined stone aqueduct marching left to right on tall arches into the fog, one span broken. Moonlight shimmering on the water. The figure-free spot described stays clearly lit so a small black figure would read there. Monochrome greyscale ink-wash gothic matte painting, heavy layered fog between depth planes, strong rim light on silhouettes, exactly the style of the reference image. No people, figures or creatures. No readable text, watermark or border.",
       "files": [
         {
-          "file": "IMG-0062-v1.png",
-          "sha256": "ed051eeb78e48107feb34bb73402af5139a6dcfd4f62b8f13d063ba93a70ac95",
-          "mediaType": "image/png"
+          "file": "IMG-0062-v1.webp",
+          "sha256": "a88daed730eb776cd03b32c84443ace04a2387c2cecf0c9e1054d6f04aa09366",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0062-v2.png",
-          "sha256": "f0ecf5904b1a3a59cbea0ae9ee0af7f90f257cbacff4177546084ed2e084cc80",
-          "mediaType": "image/png"
+          "file": "IMG-0062-v2.webp",
+          "sha256": "b04da6039ee378a4145a2d352073bc0c5b6a9dd747bb688315cd06de4bcce013",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0136/IMG-0136-v1.png",
-          "sha256": "45f91d279806a03cfbaf79c414c2b3518db37ff481bf5168f646cb84a26658dd"
+          "path": "art-source/raw/IMG-0136/IMG-0136-v1.webp",
+          "sha256": "b2826d58c59ddf8062bf549e5ef208f2177c4be7fc8c66d8cee1c5e23b206861"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the dovecote tower and its nest holes, its door, the trapdoor, the tower door and the roof. Only change the time and the condition.\n\nRestore the same dovecote to how it looked decades earlier, on a sunny afternoon, in full rich warm color, as a painterly gothic matte painting: the dovecote freshly whitewashed and gleaming, white doves everywhere in flight and on ledges, potted flowers by the door, the city below in warm colour, a clear blue sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0154-v1.png",
-          "sha256": "6e7ee6ba29c2c7c1f208451f28bcb1e6f1f58e008c226b52e3eccbc88175e74f",
-          "mediaType": "image/png"
+          "file": "IMG-0154-v1.webp",
+          "sha256": "10c540301b6d3aa7625d4653aa8c6302b6157621349c7546857ff84bc97ab094",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0154-v2.png",
-          "sha256": "6dec634bae9fa1485ab280cd2714603f497582ecf26dfde08b59e213914c32a8",
-          "mediaType": "image/png"
+          "file": "IMG-0154-v2.webp",
+          "sha256": "a133380d08ad51cda5a8fbaaee2abd837eebcf8d879d2be235bb10bb588081c8",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using your prompt exactly as provided.",
+            "I\u2019ll generate two edits using your prompt exactly as provided.",
             "DONE."
           ]
         }

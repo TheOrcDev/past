@@ -1,6 +1,6 @@
 {
   "display_name": "Washing steps",
-  "now": "art-source/raw/IMG-0076/IMG-0076-v1.png",
+  "now": "art-source/raw/IMG-0076/IMG-0076-v1.webp",
   "walk": [
     [
       250,
@@ -248,5 +248,5 @@
     "aim": 190
   },
   "id": "washing_steps",
-  "then": "art-source/raw/IMG-0093/IMG-0093-v1.png"
+  "then": "art-source/raw/IMG-0093/IMG-0093-v1.webp"
 }

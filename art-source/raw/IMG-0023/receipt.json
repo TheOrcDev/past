@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0017/IMG-0017-v3.png",
-          "sha256": "a66436e3476179ff8d3fa127202b2a2a4309e0f2788e15d1229c22a60d564b2a"
+          "path": "art-source/raw/IMG-0017/IMG-0017-v3.webp",
+          "sha256": "51b7903026405ea7f649d11289caea651978b2dfb39ffb551027ffff2218016b"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the organ pipes and console and the doorway on the left, the stand with its open book, the balustrade, the nave and rose window beyond, the banners and the floor. Only change the time and the condition.\n\nRestore the same choir loft to how it looked decades earlier, during evening song, in full rich warm color, as a painterly gothic matte painting: gilded organ pipes gleaming, the music stands all upright in neat rows with open books, tall candles burning on brass stands, deep blue banners embroidered with gold hanging whole, the rose window blazing with colored light, the nave below glowing gold, polished floorboards. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0023-v1.png",
-          "sha256": "ea697670167ef6cc9d45277a27536b3850ef3b9c1c175a034e4acd1a7c4425a7",
-          "mediaType": "image/png"
+          "file": "IMG-0023-v1.webp",
+          "sha256": "9a438eef8f63d98dd7b26112285ff788cb9f06835a085248133f0b973fb783f0",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0023-v2.png",
-          "sha256": "4fdbee31c7fa52566182ded08dd0b1d6ef81b9d58aa6413bc07cf7fa7fe4bec0",
-          "mediaType": "image/png"
+          "file": "IMG-0023-v2.webp",
+          "sha256": "8a74ebac6d73aa3eeb7bf6f75ae2adc37d3eb342aae359a8ccea3a1dd70055ed",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using the attached image and the exact prompt.",
+            "I\u2019ll generate two edits using the attached image and the exact prompt.",
             "DONE."
           ]
         }

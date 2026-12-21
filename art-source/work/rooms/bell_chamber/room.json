@@ -1,6 +1,6 @@
 {
   "display_name": "Bell chamber",
-  "now": "art-source/raw/IMG-0140/IMG-0140-v1.png",
+  "now": "art-source/raw/IMG-0140/IMG-0140-v1.webp",
   "walk": [
     [
       100,
@@ -178,5 +178,5 @@
     "aim": 200
   },
   "id": "bell_chamber",
-  "then": "art-source/raw/IMG-0153/IMG-0153-v1.png"
+  "then": "art-source/raw/IMG-0153/IMG-0153-v1.webp"
 }

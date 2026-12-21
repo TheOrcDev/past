@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0014/IMG-0014-v2.png",
-          "sha256": "007293b04cb0e4a9f28c332a9f68cfd2fc539efd55efc64882a894d5c677d1de"
+          "path": "art-source/raw/IMG-0014/IMG-0014-v2.webp",
+          "sha256": "4a4de5f5a760eadf2a53a88f3907de534742b564996cf4ede111f368ed891ee7"
         },
         {
-          "path": "art-source/raw/IMG-0063/IMG-0063-v1.png",
-          "sha256": "58db2e7b42e05e4f95a7e387f0dffdbbaedab5f895866a286b94d3bcf3cbeae8"
+          "path": "art-source/raw/IMG-0063/IMG-0063-v1.webp",
+          "sha256": "550649f81910c0d7b3dbcbd67b5e67aff0a40e9f8f36be70e688d628ceab2c6f"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a maze of tall book stacks in a records hall at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Shelves of huge leather ledgers rise high on both sides, receding into a narrow aisle; moths flutter around a hanging lamp. In the middle ground on the right, a reading lectern holding an enormous open index ledger. Dust, cobwebs. On the left, the archway back to the hall.\n\nThe lower third of the image is open, walkable ground: the narrow wooden floor of the aisle widens across the lower third. It is lit by a dim cold hanging lamp with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0111-v1.png",
-          "sha256": "ddccdf80736f4d447a6043bfe383ea82769160570073d6acb6cf3eb18cca96c7",
-          "mediaType": "image/png"
+          "file": "IMG-0111-v1.webp",
+          "sha256": "6a4f4649778dd6ade41c2030a9f61f5c3b47d93ec7f88a74c32a3f058e61a5bd",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0111-v2.png",
-          "sha256": "130470b00b905fbb9ccc82235a74cb91d79c55fe474cee81f0e59a52758baf14",
-          "mediaType": "image/png"
+          "file": "IMG-0111-v2.webp",
+          "sha256": "ed3df585be92fac15959460ee1ab0986be06aaf0f32bd966cd284996be244f22",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0111-v3.png",
-          "sha256": "e70ffbdd3f8f8aaec396c8e52e539a3d9313a0f67adf5000ce54c80c35860671",
-          "mediaType": "image/png"
+          "file": "IMG-0111-v3.webp",
+          "sha256": "6ad21f8300323b264e2d9bbaf0bfb873326f538b1f9502a2ecee623be0f6dc53",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,7 +82,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque scenes using both references and your exact prompt.",
+            "I\u2019ll generate three wide, opaque scenes using both references and your exact prompt.",
             "DONE."
           ]
         }

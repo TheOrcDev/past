@@ -1,6 +1,6 @@
 {
   "display_name": "The aqueduct's foot",
-  "now": "art-source/raw/IMG-0081/IMG-0081-v2.png",
+  "now": "art-source/raw/IMG-0081/IMG-0081-v2.webp",
   "walk": [
     [
       320,
@@ -181,5 +181,5 @@
     "aim": 160
   },
   "id": "aqueduct_foot",
-  "then": "art-source/raw/IMG-0098/IMG-0098-v1.png"
+  "then": "art-source/raw/IMG-0098/IMG-0098-v1.webp"
 }

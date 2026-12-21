@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0137/IMG-0137-v1.png",
-          "sha256": "4a6b9d6d5beadba086c569bf0ca5d1831af74d8efbb957a50163b65552ab2f36"
+          "path": "art-source/raw/IMG-0137/IMG-0137-v1.webp",
+          "sha256": "fb1e8fdeb0c1a0e7e60de2c9da2db1d8d44f9d2c370f5323a522977087b1a90a"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the bed, the desk and chair, the round window, the banner, the shelf, the ladder and the beams. Only change the time and the condition.\n\nRestore the same room to how it looked decades earlier, when the singer lived here, in full rich warm color, as a painterly gothic matte painting: the banner bright blue and gold, a colourful patchwork quilt, fresh flowers on the desk with sheet music, candles lit, a birdcage with a white dove, warm golden sunset light through the round window. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0150-v1.png",
-          "sha256": "e025e5464f3bbc7d11f0b11800d02fb1d75fa4fcf2a8460146d44a89a64c9736",
-          "mediaType": "image/png"
+          "file": "IMG-0150-v1.webp",
+          "sha256": "24d08cbffecc391cc554053f926181f928542609c458f4331513223f1b7ace74",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0150-v2.png",
-          "sha256": "70aa0d1371adae85288e2c15bb71ad7240a73ad458e1e712e60de981d3143b4e",
-          "mediaType": "image/png"
+          "file": "IMG-0150-v2.webp",
+          "sha256": "ff7f36c833f5f2359ceb5d29ea695b3a35b88ba20754a0ed53465565ebbb9b92",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque edits using your prompt exactly.",
+            "I\u2019ll generate two wide, opaque edits using your prompt exactly.",
             "DONE."
           ]
         }

@@ -12,22 +12,30 @@
       "background": "transparent",
       "references": [
         {
-          "path": "art-source/raw/IMG-0019/IMG-0019-v1.png",
-          "sha256": "f8670baab6b1c2568c6f603d94836a194b305fc0d253ca248c88420c3649001d"
+          "path": "art-source/raw/IMG-0019/IMG-0019-v1.webp",
+          "sha256": "6602e6cd47945205a8e226346c7a83d1898e3826dd24f589a7d4f606a8c0fe77"
         }
       ],
       "mask": null,
       "prompt": "A sheet of two separate inventory item icons for a dark gothic point-and-click adventure game, painted in the monochrome greyscale ink-wash style of the reference image, each object drawn whole and alone, in a two by one grid with generous empty space between them, nothing overlapping or touching:\n\n1. a heavy black iron padlock key with a square bow, on a short length of iron chain; 2. a long elegant white feather quill pen with an ink-stained nib.\n\nEach object is lit from the upper left with a soft rim light, slightly three-quarter view, as a clean cut-out on a fully transparent background, with no shadows, labels, frames or scenery. No text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0119-v1.png",
-          "sha256": "2abaec4558ce7882c720b14c59abfd34cf68f0b4f424b0e78b475d626187d148",
-          "mediaType": "image/png"
+          "file": "IMG-0119-v1.webp",
+          "sha256": "d58ef08e32e99cb3e1ecd607f87a3c0d79c4af663da1e759f1fc014de3074625",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0119-v2.png",
-          "sha256": "4cb975cd8a2ee0c45e33dd1485acbc3639081a55d5a57358c58da20975ad8e96",
-          "mediaType": "image/png"
+          "file": "IMG-0119-v2.webp",
+          "sha256": "e2057efe3cc4bcf8afce940a45cc4db7d5dc2d57bc07570d34bac1dd388ed3dc",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two separate images using the reference, your exact prompt, and transparent backgrounds.",
+            "I\u2019ll generate two separate images using the reference, your exact prompt, and transparent backgrounds.",
             "DONE."
           ]
         }

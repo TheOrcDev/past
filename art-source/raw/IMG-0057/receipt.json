@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0041/IMG-0041-v1.png",
-          "sha256": "a6548c1d6962750fab74ff5a23c6b69820df0a62a728673f249e6ae2a9be01eb"
+          "path": "art-source/raw/IMG-0041/IMG-0041-v1.webp",
+          "sha256": "41f9b543603a3da4c74061bb87aff64736af696dd30f6aee0f7e63ef923e0a53"
         }
       ],
       "mask": null,
       "prompt": "A close-up of the clock's escapement from the reference image, in exactly the same monochrome greyscale ink-wash gothic style: a large toothed iron escape wheel fills most of the frame, with its anchor above it, and a loose brass pallet pin hanging out of its slot on a little chain. Oil stains, dust, and moonlight glinting on the teeth.\n\nNo readable text, letters or numbers anywhere. No people or figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0057-v1.png",
-          "sha256": "191a6822b606296fc95c7f45f27a160f0ed66d6166f2c833f5bc3a043df65a5e",
-          "mediaType": "image/png"
+          "file": "IMG-0057-v1.webp",
+          "sha256": "19b3245e84361bb2330916036ed86b64eb3380153ccf79c3c2bef6b9e88c8f03",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0057-v2.png",
-          "sha256": "012b6d188a16885859c5da2b1c0b93282a2c355e45982fb02b60bc05e5d9100a",
-          "mediaType": "image/png"
+          "file": "IMG-0057-v2.webp",
+          "sha256": "109a57cce60894ce4e57e4368b0deaf39ed613e522f3f06aadb8f19f9312a0e3",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two wide, opaque images using the attached reference and your exact prompt.",
+            "I\u2019ll generate two wide, opaque images using the attached reference and your exact prompt.",
             "The first image is complete. The second is still generating.",
             "DONE."
           ]

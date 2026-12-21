@@ -1,6 +1,6 @@
 {
   "display_name": "Behind the rose window",
-  "now": "art-source/raw/IMG-0138/IMG-0138-v1.png",
+  "now": "art-source/raw/IMG-0138/IMG-0138-v1.webp",
   "walk": [
     [
       150,
@@ -165,5 +165,5 @@
     "aim": 180
   },
   "id": "rose_window_ledge",
-  "then": "art-source/raw/IMG-0152/IMG-0152-v2.png"
+  "then": "art-source/raw/IMG-0152/IMG-0152-v2.webp"
 }

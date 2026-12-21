@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0073/IMG-0073-v3.png",
-          "sha256": "9e8cdab3a68c44b4cf95bfbd342964179273ebfa5500563942872c91d43576cb"
+          "path": "art-source/raw/IMG-0073/IMG-0073-v3.webp",
+          "sha256": "1f129e35c111f53c43cbe74aa7034b1a5f5df798072d63620b01341b3545abdb"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the stair and its posts on the right, the bell post, the quay and jetty, every house, roof and tree, and the aqueduct. Only change the time and the condition.\n\nRestore the same place to how it looked decades earlier, before the flood, on a warm spring evening, in full rich warm color, as a painterly gothic matte painting: no floodwater at all: the stair leads down to a dry cobbled street with gardens and flower beds where the water was, the houses whole with lit windows and painted shutters, the trees green and in blossom, a clear canal running beside the street with moored boats, the aqueduct carrying sparkling water across the background, a warm sunset. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0088-v1.png",
-          "sha256": "ff73f9ec3d564156bc9e13097b8c34d1e7fcd9656d0e265947472fed9ac3fb7c",
-          "mediaType": "image/png"
+          "file": "IMG-0088-v1.webp",
+          "sha256": "ea9fd9f95bebf1ee61e7c701297181e1375d427552471a349383c743433377e2",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0088-v2.png",
-          "sha256": "2e1c9a7f262ffe4c5a5d49a5b7699a205dfabb1cc275730c46b476f119a538ab",
-          "mediaType": "image/png"
+          "file": "IMG-0088-v2.webp",
+          "sha256": "6155ff416be16181cd40f1e966c33b0adeca6823ee3a7b1d6b805305b46b13b4",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits from the attached image using your prompt exactly.",
+            "I\u2019ll generate two edits from the attached image using your prompt exactly.",
             "DONE."
           ]
         }

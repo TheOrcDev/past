@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0034/IMG-0034-v2.png",
-          "sha256": "791bd2bdb60ebaa8cd680ada7dd4b3f607abbc77710807a56d2674378029c699"
+          "path": "art-source/raw/IMG-0034/IMG-0034-v2.webp",
+          "sha256": "f2c84744593f95f457428b6e555a6f5923ce74fb6bda4e81b63bf122e6e686ae"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the door, the round window, the shelves, the wick coils, the pole, the workbench and the floor. Only change the time and the condition.\n\nRestore the same shed to how it looked decades earlier, on a warm evening, in full rich warm color, as a painterly gothic matte painting: clean whitewashed walls with no marks on them, shelves of bright brass oil cans, neat coils of new wick, a wedding garland of white flowers and ribbon hung over the door, a lamp lit warm on the workbench, golden evening light through the round window. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0048-v1.png",
-          "sha256": "cd593a55cb4e202b4dee9e2d46828ef767e4330260cc5fd76ba1ac58cceaec93",
-          "mediaType": "image/png"
+          "file": "IMG-0048-v1.webp",
+          "sha256": "858cdf61385a8e5b2ab0018ffa129f4ad43c1698aa13c72ea2b8d3d62571b415",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0048-v2.png",
-          "sha256": "54630af54444fc41ab8817f0fd77e506ac81c90dc8ea12902accf8b8782b5d8d",
-          "mediaType": "image/png"
+          "file": "IMG-0048-v2.webp",
+          "sha256": "1f112b090479de72d6dcedf20825654448f4eaf9e1361e3a4b1a2106fc0a67b5",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using the attached image and your exact prompt.",
+            "I\u2019ll generate two edits using the attached image and your exact prompt.",
             "DONE."
           ]
         }

@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://content/closeups/playbill/playbill.gd" id="1_p434v"]
-[ext_resource type="Texture2D" path="res://content/closeups/playbill/art/bg.png" id="2_vspgc"]
+[ext_resource type="Texture2D" path="res://content/closeups/playbill/art/bg.webp" id="2_vspgc"]
 [ext_resource type="Script" path="res://src/core/hotspot.gd" id="3_1i8hw"]
 
 [node name="Playbill" type="Node2D" unique_id=1309945991]

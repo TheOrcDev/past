@@ -16,31 +16,43 @@
           "sha256": "a5bada35c846d5f9d45ee0bc4fbfcc8e4519bacdea9249d928f86cf30d96348d"
         },
         {
-          "path": "art-source/raw/IMG-0157/IMG-0157-v2.png",
-          "sha256": "3274f0a96f5f604e7254311850865e6fe3ee45ea3bd3d7a1249274ee5425ec9c"
+          "path": "art-source/raw/IMG-0157/IMG-0157-v2.webp",
+          "sha256": "af764afdd7cac88558da798aacae1f828b216e93a79f228bb7b9f7223a0cb7a5"
         },
         {
-          "path": "art-source/raw/IMG-0160/IMG-0160-v3.png",
-          "sha256": "63e51eb70cb83ff6f07dd0d8391c8deca2d3a2369b56ef837e7c6fbc3e53fe38"
+          "path": "art-source/raw/IMG-0160/IMG-0160-v3.webp",
+          "sha256": "823108d06edf93ccaedb0741e58b2791d9dcffc44228860cc87a549eef865acf"
         }
       ],
       "mask": null,
       "prompt": "Edit the first image. It is a pose guide: 8 separate poses in 2 rows of 4, each grey mannequin showing one key drawing of a 2D game character's actions (crouching to pick something up from the ground, reaching up high to take something, and scratching his head). Repaint it as a finished sheet of key drawings of the living shadow from the model sheet (the second image): a slim, lean man in a long, fitted, torn greatcoat with a tall upturned collar, its ragged hem fraying into wisps of ink, slim trousers and pointed shoes, a messy swept-back shock of shadow hair, and two small round glowing white eyes; solid ink-black, with a bold brush outline, a thin silver moonlight rim line and sparse hatching, drawn halfway between an inked comic and a hand-drawn animated film, exactly as in the third image, a finished sheet of him, keeping the layout exactly as in the guide: the same 8 poses in the same cells, each with the same pose of the legs, feet, arms, hands, body and head as its mannequin, at the same place and size. He faces the viewer, seen from the front as in the guide, with both glowing eyes visible. Copy only the poses from the guide, never the mannequin's build: Unknown is much slimmer than the mannequin, with a narrow chest, thin arms and thin legs, as in the model sheet. Draw him identically in all 8 poses, as a professional animator would draw the keys of one character, so that they can be played in sequence: the same proportions, coat, collar, hair, line weight and hatching throughout. His coat and hair follow each pose naturally: the coat hangs and folds as he bends or reaches, and the hem drapes on the ground when he crouches.\n\nEvery figure is whole from hair to shoes and stays inside its own cell, at the same place and size as its mannequin, with clear empty space between neighbouring figures so none touch. Replace the grey background with full transparency: a fully transparent background, with no ground, cast shadow, smoke or scenery. No text, numbers, labels, grid lines or borders.",
       "files": [
         {
-          "file": "IMG-0170-v1.png",
-          "sha256": "05dc2f1c6d8e27dea62f0c46022d39eb51d6ce0ff2f7335337ff542a6fee125c",
-          "mediaType": "image/png"
+          "file": "IMG-0170-v1.webp",
+          "sha256": "2654ed822a670481b4e92cf974c9bcffa51cd06728ed73859fe0ed06279057a1",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0170-v2.png",
-          "sha256": "99e0af901139cd30d9009876f0aedb3a995af577caf055f6e3bda633fcac896d",
-          "mediaType": "image/png"
+          "file": "IMG-0170-v2.webp",
+          "sha256": "0f32901d7b98da7b60d9b7c9fb494f29f979cb6439b15b10a23442b9c6ba689e",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0170-v3.png",
-          "sha256": "92a247e9ff3419fc637e394f8db4919106f0fe519a819c9a3e3ffc077a4c32ea",
-          "mediaType": "image/png"
+          "file": "IMG-0170-v3.webp",
+          "sha256": "16dbe087a63e65ec42acc156575d73087932a01d7b5b45572996b464d6295e1a",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -74,8 +86,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three versions using the attached references and your prompt exactly.",
-            "Two versions are generated. I’m generating the third with the same references and prompt.",
+            "I\u2019ll generate three versions using the attached references and your prompt exactly.",
+            "Two versions are generated. I\u2019m generating the third with the same references and prompt.",
             "DONE."
           ]
         }

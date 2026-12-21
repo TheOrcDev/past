@@ -4,7 +4,7 @@
     "now": [
       {
         "name": "Background",
-        "texture": "res://content/rooms/greybox_chapel/art/bg_now.png"
+        "texture": "res://content/rooms/greybox_chapel/art/bg_now.webp"
       },
       {
         "name": "Flask",
@@ -18,7 +18,7 @@
     "then": [
       {
         "name": "Background",
-        "texture": "res://content/rooms/greybox_chapel/art/bg_then.png"
+        "texture": "res://content/rooms/greybox_chapel/art/bg_then.webp"
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "display_name": "Hall of Records",
-  "now": "art-source/raw/IMG-0110/IMG-0110-v2.png",
+  "now": "art-source/raw/IMG-0110/IMG-0110-v2.webp",
   "walk": [
     [
       350,
@@ -272,5 +272,5 @@
     "aim": 180
   },
   "id": "hall_of_records",
-  "then": "art-source/raw/IMG-0124/IMG-0124-v1.png"
+  "then": "art-source/raw/IMG-0124/IMG-0124-v1.webp"
 }

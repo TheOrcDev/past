@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/work/reveal/heights_reveal/ring1_source.png",
-          "sha256": "54e49a47a4a099560add7f4ba934e0c2385293207d3ed295a30999f1610db424"
+          "path": "art-source/work/reveal/heights_reveal/ring1_source.webp",
+          "sha256": "3b94c6a3f6df7cdd4bfb32f5474fb04a8c920e8358419fd09c385f3497f72527"
         }
       ],
       "mask": null,
       "prompt": "This image is a crop from a wide painting of a gothic cathedral roof walkway above a city at night. Repaint it as a full-resolution painting of the same view. Keep the composition, the horizon, the shapes, the values and every object exactly where they are, so it lines up with the crop when scaled up.\n\nAdd the fine detail a closer view would show: lead roof sheets, carved pinnacles and gargoyles, wet stone of the walkway, the city's rooftops far below in fog. The same monochrome greyscale ink-wash style as the source.\n\nNo people, figures or creatures. No text, watermark or border.",
       "files": [
         {
-          "file": "IMG-0068-v1.png",
-          "sha256": "df7059fcaf8126fad010780e27c79674192257f366af77f4ce18be7a9c883d83",
-          "mediaType": "image/png"
+          "file": "IMG-0068-v1.webp",
+          "sha256": "07699c969394ec8eae6b602921fb83837b9d6e3fc2e35c0dcf757960b8e43101",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0068-v2.png",
-          "sha256": "cf62d38e2b1ab79fe741d23dc7bd262d005cb0d1b07fd2b09a92b2c16bdd31da",
-          "mediaType": "image/png"
+          "file": "IMG-0068-v2.webp",
+          "sha256": "4954122ef7e0cdee43b5b0420b51a7c1f36befa4e5767512b70b1e36b51b98ab",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {

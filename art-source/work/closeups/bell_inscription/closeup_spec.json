@@ -1,5 +1,5 @@
 {
-  "background": "res://content/closeups/bell_inscription/art/bg.png",
+  "background": "res://content/closeups/bell_inscription/art/bg.webp",
   "hotspots": [
     {
       "id": "text",

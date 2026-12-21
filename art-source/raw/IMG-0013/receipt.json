@@ -12,27 +12,39 @@
       "background": "transparent",
       "references": [
         {
-          "path": "art-source/raw/IMG-0011/IMG-0011-v1.png",
-          "sha256": "80415ee360bb08b7ba72c0b22490f4e30c8d056b827961d01a0574bcb364d65f"
+          "path": "art-source/raw/IMG-0011/IMG-0011-v1.webp",
+          "sha256": "e759549ad117a9bacf2105935b51567ed9ef7d2b9c530ec4091b5631cf37ff15"
         }
       ],
       "mask": null,
       "prompt": "A single full-body character for a dark gothic point-and-click adventure game, painted in the same monochrome greyscale ink-wash matte-painting style as the reference image: the old Gravedigger of a ruined cemetery: short, broad and heavy-set, in a long heavy patched coat with a deep hood pulled forward, thick gloves, mud-caked boots, a scarf wound at his throat, leaning slightly on a long-handled spade planted beside him.\n\nThey are a grey shade of a person: solid, made of mid and light greys with soft ink texture, never pure black, with no visible face (his face is lost in the deep shadow of his hood; only the tip of a nose and a grizzled beard edge catch a little light). Pose: standing, slightly stooped, his left hand resting on top of the spade's handle beside him, his right arm hanging relaxed at his side, his head a little forward. Shown whole from head to feet, facing three-quarters to the viewer's left, filling most of the image height, with a little space around them. Even soft light from the upper left with a gentle cool rim light. On a fully transparent background, with no ground, shadow or scenery.\n\nNo text, labels, letters or numbers. No other figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0013-v1.png",
-          "sha256": "57cd628ec6d0d42e6e2dd789a7aeae09125b04f8ccbb5e6afb1128bb175aa731",
-          "mediaType": "image/png"
+          "file": "IMG-0013-v1.webp",
+          "sha256": "e0de0897f30c01a10ff971a9788a356316229f633e631d8e0674cfbbfc9ccfba",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0013-v2.png",
-          "sha256": "aea3ec9ef0da502490ee6ecc801c0a0d4cd1f6bcf806d4f9b16ec70c8cb05977",
-          "mediaType": "image/png"
+          "file": "IMG-0013-v2.webp",
+          "sha256": "58858dcacd08dd22650169017445fcdecd484abf590de29d2c8da8fe03e5a9e0",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0013-v3.png",
-          "sha256": "861a760cb7652a60078cea54b2a6179a9e7639daf068ac04bc32ee3338a7bb1f",
-          "mediaType": "image/png"
+          "file": "IMG-0013-v3.webp",
+          "sha256": "30555931f866594892083ea28de188a3fc8f41f393de85449b8d26a05c7c28e8",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three portrait variants using the reference and your exact prompt, with transparent backgrounds.",
-            "Two variants are generated. I’m generating the third with the same reference and prompt.",
+            "I\u2019ll generate three portrait variants using the reference and your exact prompt, with transparent backgrounds.",
+            "Two variants are generated. I\u2019m generating the third with the same reference and prompt.",
             "DONE."
           ]
         }

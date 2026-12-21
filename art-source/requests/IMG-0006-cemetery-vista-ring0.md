@@ -27,7 +27,7 @@ one is accepted.
   "quality": "medium",
   "n": 2,
   "background": "opaque",
-  "references": ["docs/reference/concept-01-cemetery-vista.png"],
+  "references": ["docs/reference/concept-01-cemetery-vista.webp"],
   "mask": null
 }
 ```
@@ -67,7 +67,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-10T08:47Z | IMG-0006-v1.png, IMG-0006-v2.png | openai/gpt-image-2.5-sunburst | 3072x1072 / medium | 0.041 |
+| 1 | 2026-10-10T08:47Z | IMG-0006-v1.webp, IMG-0006-v2.webp | openai/gpt-image-2.5-sunburst | 3072x1072 / medium | 0.041 |
 
 ## Review
 

@@ -583,3 +583,8 @@ Append-only. Newest at the bottom. UTC.
   - **Pack:** `index.pck` is 258.6 MB (was 52.6 MB); the build is 295 MB, under Vercel Pro's 1 GB upload.
   - **Checks:** `browser-qa.ts prologue` passes locally and against prod, through the west doors into `cathedral_parvis`. `ch1` (62 checks), `ch2` (52), `ch3` (56) and `ch4` (31) pass in Chrome against the same build, with no console errors or crashes. 133 GUT tests and the lint pass.
   - **Still to watch:** #20's browser audio limits over a full play in one tab; the chapter runs above start fresh per chapter.
+- 2026-12-21T16:50Z **Claude:** Shrunk Git LFS painterly media to WebP q90 (decision #57).
+  - **HEAD:** 1876.6 MiB → 453.1 MiB (**75.9%**), 918 files still, 1:1 replace.
+  - **Converted:** 620 PNGs (art-source raw/style/reveal sources, docs/reference, room/closeup/cutscene backgrounds) via `tools/compress_media.py`.
+  - **Untouched:** Unknown/NPC sprite sheets, depth maps, occluders, item icons, QA videos, fonts, vendor blend.
+  - **Follow-up after merge:** prune historical LFS objects on GitHub or the billed meter will not drop (and may rise briefly).

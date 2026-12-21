@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0041/IMG-0041-v1.png",
-          "sha256": "a6548c1d6962750fab74ff5a23c6b69820df0a62a728673f249e6ae2a9be01eb"
+          "path": "art-source/raw/IMG-0041/IMG-0041-v1.webp",
+          "sha256": "41f9b543603a3da4c74061bb87aff64736af696dd30f6aee0f7e63ef923e0a53"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: every gear and wheel, the pendulum, the escape wheel and its anchor, the winding post, the ladder, the trapdoor and the gallery floor. Only change the time and the condition.\n\nRestore the same clockworks to how it looked decades earlier, when the clock ran, in full rich warm color, as a painterly gothic matte painting: polished brass gears gleaming, the escapement whole and engaged, warm oil lamps hanging along the gallery, a tidy apprentice's workbench, sawdust on the boards, warm sunset light through the clock face's glass. On the wooden beam right beside the escape wheel, a hand-chalked note reading exactly: THIRD TOOTH The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0047-v1.png",
-          "sha256": "f965cbb0f895da363e4b2eab235336d1a9d2c4a435c0287e4f6f98ece29f3846",
-          "mediaType": "image/png"
+          "file": "IMG-0047-v1.webp",
+          "sha256": "54b3bbff4997a47199b15966688f88895e62bbbceae6ffe69fd3ed4b07740f4e",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0047-v2.png",
-          "sha256": "aec5129274f33ce69a52341b1ff7d915d4c36b7bb700a1e8291132522f10ef81",
-          "mediaType": "image/png"
+          "file": "IMG-0047-v2.webp",
+          "sha256": "cd72e7ec94281da62ca4a417aa80cd68b2ec41733814991dbbb01523baff1654",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two edits using your prompt exactly as provided.",
+            "I\u2019ll generate two edits using your prompt exactly as provided.",
             "DONE."
           ]
         }

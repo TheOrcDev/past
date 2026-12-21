@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0027/IMG-0027-v1.png",
-          "sha256": "388618b140387bbcc631be93ec8cecc601aa232891a37e48c4ea13dad7f605ad"
+          "path": "art-source/raw/IMG-0027/IMG-0027-v1.webp",
+          "sha256": "4bda31b3f7eabda82fcaee4f3d414a314c54aa5970eb840e8f6e26113cefd589"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a long, gently curving cobbled street of tall narrow gothic houses at night, lined with ornate iron lamp posts, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Five ornate iron lamp posts run along the street, receding into the fog; every lamp holds a pale, cold, colourless flame that lights nothing around it. The shops have their shutters down and their hanging signs blank. On the left, the low arched wooden door of a small lamplighter's shed set into a wall, a short ladder leaning beside it. The street curves away to the right toward a distant market square with awnings.\n\nThe lower third of the image is open, walkable ground: the cobbled street curves across the lower third, wide and clear. It is lit by pale moonlight and fog with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0033-v1.png",
-          "sha256": "741a52715c196aa2d69ee9cc30c5258aa1cce2f6ba5b85703b5df1f5ad4736c9",
-          "mediaType": "image/png"
+          "file": "IMG-0033-v1.webp",
+          "sha256": "6b0e00c1d91bd276109198aab581cfd5941ffa3966461773169558e872ea4817",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0033-v2.png",
-          "sha256": "537f27ef17e29c8fdad87c39c562e4becf7a8b1f54b146838e2e344b40569283",
-          "mediaType": "image/png"
+          "file": "IMG-0033-v2.webp",
+          "sha256": "789cca084133ad65ff5ca1bc27f1a646ec6c60a1c966ad6e8353c0f1e06aff01",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0033-v3.png",
-          "sha256": "ad8e854d47f30187303094a78a35c7aadc587a7897fd8088eab07aaa90482e13",
-          "mediaType": "image/png"
+          "file": "IMG-0033-v3.webp",
+          "sha256": "ffca3fe7201d8382d3d4b5b7343f19a7c583761dc7c10658d147c0a1b0027baa",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,7 +78,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque variants using the attached reference and your exact prompt.",
+            "I\u2019ll generate three wide, opaque variants using the attached reference and your exact prompt.",
             "DONE"
           ]
         }

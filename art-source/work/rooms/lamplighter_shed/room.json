@@ -1,6 +1,6 @@
 {
   "display_name": "Lamplighter's shed",
-  "now": "art-source/raw/IMG-0034/IMG-0034-v2.png",
+  "now": "art-source/raw/IMG-0034/IMG-0034-v2.webp",
   "walk": [
     [
       220,
@@ -193,5 +193,5 @@
     "aim": 190
   },
   "id": "lamplighter_shed",
-  "then": "art-source/raw/IMG-0048/IMG-0048-v1.png"
+  "then": "art-source/raw/IMG-0048/IMG-0048-v1.webp"
 }

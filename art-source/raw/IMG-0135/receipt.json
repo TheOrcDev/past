@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0064/IMG-0064-v1.png",
-          "sha256": "a8400af03b8f535b02032ab1de3370e18a70c8d6a2864046219aa3ad6a9454f6"
+          "path": "art-source/raw/IMG-0064/IMG-0064-v1.webp",
+          "sha256": "7220ecfe7a29824da30b978a2f7f10e87d03ad8843e04f4c83bbe16d35fb6f9d"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a high stone gallery along the cathedral's upper wall lined with gargoyles, at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A row of grotesque gargoyles leans out from the parapet on the left and centre; the middle gargoyle has a small iron key caught in its open jaws. The gallery continues to the right toward a small round stone dovecote on a flat stretch of roof. The city glows far below.\n\nThe lower third of the image is open, walkable ground: the gallery's flagstones run across the lower third. It is lit by moonlight with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0135-v1.png",
-          "sha256": "8d07ee853aa79fcfc9d0187ef93e0dd68ded9739fdda8310d2f0cd53211e19a7",
-          "mediaType": "image/png"
+          "file": "IMG-0135-v1.webp",
+          "sha256": "e443b7011b0135e5d85d6f90f8e4e4dba28ecf2ca797b99561397733145b24e7",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0135-v2.png",
-          "sha256": "04fc73283bdc213fedf36f3d8486b7be0dae5192ba3e5f80c06c413612c0b7e0",
-          "mediaType": "image/png"
+          "file": "IMG-0135-v2.webp",
+          "sha256": "6ecd4683296e1890de567f341048448f9239b171542d6ee41fd87f21f334a61c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0135-v3.png",
-          "sha256": "5ba126d558aa0cb88e579a927e706712463262961e496d442e7998cfb9b7419d",
-          "mediaType": "image/png"
+          "file": "IMG-0135-v3.webp",
+          "sha256": "efabbb7f061cf0af9b30d80380a7df02639fe5506bada87bbeb0ae2f3b4656ed",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the reference and your exact prompt.",
-            "Two images are complete. I’m generating the third with the same reference and exact prompt.",
+            "I\u2019ll generate three wide, opaque images using the reference and your exact prompt.",
+            "Two images are complete. I\u2019m generating the third with the same reference and exact prompt.",
             "DONE."
           ]
         }

@@ -14,7 +14,7 @@ and the render's anchors, events and ground speed still hold.
       "guides": "art-source/work/characters/unknown/guides/sheets",
       "frame_size": [448, 672], "character_px": 480,
       "sheets": {
-        "walk_r": {"view": "r", "raw": "art-source/raw/IMG-0160/IMG-0160-v3.png",
+        "walk_r": {"view": "r", "raw": "art-source/raw/IMG-0160/IMG-0160-v3.webp",
                    "crop": [34, 125, 380, 520], "thin": 0,
                    "cells": [["walk_r_0", "<renders folder>", "walk_r", 0], ...]},
         ...

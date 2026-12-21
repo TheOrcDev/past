@@ -1,7 +1,7 @@
 {
   "id": "hospice_on_stilts",
   "display_name": "Hospice",
-  "now": "art-source/raw/IMG-0079/IMG-0079-v1.png",
+  "now": "art-source/raw/IMG-0079/IMG-0079-v1.webp",
   "walk": [
     [
       340,
@@ -239,7 +239,7 @@
     ],
     "aim": 180
   },
-  "plate": "art-source/raw/IMG-0096/IMG-0096-v2.png",
+  "plate": "art-source/raw/IMG-0096/IMG-0096-v2.webp",
   "props": {
     "Stretcher": [
       [
@@ -260,5 +260,5 @@
       ]
     ]
   },
-  "then": "art-source/raw/IMG-0099/IMG-0099-v2.png"
+  "then": "art-source/raw/IMG-0099/IMG-0099-v2.webp"
 }

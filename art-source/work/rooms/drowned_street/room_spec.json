@@ -4,7 +4,7 @@
     "now": [
       {
         "name": "Background",
-        "texture": "res://content/rooms/drowned_street/art/bg_now.png"
+        "texture": "res://content/rooms/drowned_street/art/bg_now.webp"
       },
       {
         "name": "Crate",
@@ -18,7 +18,7 @@
     "then": [
       {
         "name": "Background",
-        "texture": "res://content/rooms/drowned_street/art/bg_then.png"
+        "texture": "res://content/rooms/drowned_street/art/bg_then.webp"
       }
     ]
   },

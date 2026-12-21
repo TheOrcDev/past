@@ -12,31 +12,43 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0027/IMG-0027-v1.png",
-          "sha256": "388618b140387bbcc631be93ec8cecc601aa232891a37e48c4ea13dad7f605ad"
+          "path": "art-source/raw/IMG-0027/IMG-0027-v1.webp",
+          "sha256": "4bda31b3f7eabda82fcaee4f3d414a314c54aa5970eb840e8f6e26113cefd589"
         },
         {
-          "path": "docs/reference/concept-04-city-triptych.png",
-          "sha256": "b51413dd0140255ba68eee0f42e10000c0a0ce301df2ad442ceeb781c5f22f96"
+          "path": "docs/reference/concept-04-city-triptych.webp",
+          "sha256": "9be1a80eddb1c71559fc049825fc4b54333a4eaff54b24e35b83bfe5b1e19e53"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a high arched stone bridge over a still black canal in the old town at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A high, arched stone bridge crosses the canal from the left middle ground to the right, with an iron lamp burning cold at its crown. Tall gothic houses rise straight out of the water on both banks, their reflections in the canal. Beyond the bridge on the right, the foot of a massive clock tower. A small rowing boat is moored at the left bank.\n\nThe lower third of the image is open, walkable ground: a broad stone quay along the canal fills the foreground, joining the bridge's rising deck. It is lit by pale moonlight with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0037-v1.png",
-          "sha256": "a11e4711f0eaa6c29474d071a755afad10ef4b4a5a2f66592e99d555b0640ed5",
-          "mediaType": "image/png"
+          "file": "IMG-0037-v1.webp",
+          "sha256": "c2ea9336719d89ae89b0a9c327386b1256abdd2ad2c490e2d5126b0aa839eb03",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0037-v2.png",
-          "sha256": "7f1082df5382600a8d9035f88891c790500c2cb0fefa5a4cb1aacabeff8c6c7b",
-          "mediaType": "image/png"
+          "file": "IMG-0037-v2.webp",
+          "sha256": "3fec691bca514619f1ad8d8b7cb7fb7e6c161b890ed6ad10bbcc65768b2e74d8",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0037-v3.png",
-          "sha256": "8f16410cb38ee547b54f76674f7848fdbe5e4a96ae37b997d2b5bd15ccb4bbc6",
-          "mediaType": "image/png"
+          "file": "IMG-0037-v3.webp",
+          "sha256": "1119e88c88ea57422012c544255204e6606384a32a92d30a9784ced46ec17f66",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -70,7 +82,7 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque scenes using both references and your prompt exactly as provided.",
+            "I\u2019ll generate three wide, opaque scenes using both references and your prompt exactly as provided.",
             "DONE."
           ]
         }

@@ -25,8 +25,8 @@ Room 8 of chapter 2, `drowned_forest` (`docs/story/atlas.md`, `docs/story/ch2-pu
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0062/IMG-0062-v1.png",
-    "docs/reference/concept-03-swamp-ruins.png"
+    "art-source/raw/IMG-0062/IMG-0062-v1.webp",
+    "docs/reference/concept-03-swamp-ruins.webp"
   ],
   "mask": null
 }
@@ -69,7 +69,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T00:26Z | IMG-0080-v1.png, IMG-0080-v2.png, IMG-0080-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T00:26Z | IMG-0080-v1.webp, IMG-0080-v2.webp, IMG-0080-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

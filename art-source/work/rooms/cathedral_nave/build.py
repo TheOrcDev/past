@@ -35,14 +35,14 @@ EXIT_WEST = [[0, 700], [240, 700], [330, 900], [345, 1080], [0, 1080]]
 
 
 def build_backgrounds() -> dict:
-    now_key = load(ROOT / "art-source/style/cathedral-nave-now-style-key.png")
-    then_key = load(ROOT / "art-source/style/cathedral-nave-then.png")
+    now_key = load(ROOT / "art-source/style/cathedral-nave-now-style-key.webp")
+    then_key = load(ROOT / "art-source/style/cathedral-nave-then.webp")
     registration = align.register(now_key, then_key)
     then_aligned = align.warp(then_key, registration, (now_key.shape[1], now_key.shape[0]))
     now = grade.monochrome(grade.resize(now_key, SIZE))
     then = grade.resize(then_aligned, SIZE)
-    save(ART / "bg_now.png", now)
-    save(ART / "bg_then.png", then)
+    save(ART / "bg_now.webp", now)
+    save(ART / "bg_then.webp", then)
     walk_mask = masks.polygon_mask(SIZE, WALK)
     return {
         "then_alignment_p90_px": round(registration.residual_p90_px, 2),
@@ -108,8 +108,8 @@ def main() -> None:
     spec = {
         "display_name": "Cathedral nave",
         "layers": {
-            "now": [{"name": "Background", "texture": f"{RES}/bg_now.png"}],
-            "then": [{"name": "Background", "texture": f"{RES}/bg_then.png"}],
+            "now": [{"name": "Background", "texture": f"{RES}/bg_now.webp"}],
+            "then": [{"name": "Background", "texture": f"{RES}/bg_then.webp"}],
         },
         "walk": {"now": WALK, "then": WALK},
         "scale_zones": {"far_y": 908, "far_scale": 0.62, "near_y": 1075, "near_scale": 1.0},

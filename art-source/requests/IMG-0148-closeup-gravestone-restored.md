@@ -25,7 +25,7 @@ The `gravestone_restored` close-up in `grave_at_dawn`: the tombstone close-up (I
   "n": 3,
   "background": "opaque",
   "references": [
-    "art-source/raw/IMG-0010/IMG-0010-v1.png"
+    "art-source/raw/IMG-0010/IMG-0010-v1.webp"
   ],
   "mask": null
 }
@@ -61,7 +61,7 @@ Written by `tools/images`. Files go to `art-source/raw/<ID>/`, unmodified, with
 
 | Round | Date (UTC) | Files | Model | Size / quality | Cost (USD) |
 |---|---|---|---|---|---|
-| 1 | 2026-10-12T01:29Z | IMG-0148-v1.png, IMG-0148-v2.png, IMG-0148-v3.png | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
+| 1 | 2026-10-12T01:29Z | IMG-0148-v1.webp, IMG-0148-v2.webp, IMG-0148-v3.webp | codex/gpt-6.1-sol | 2560x1440 / high | 0 (ChatGPT plan) |
 
 ## Review
 

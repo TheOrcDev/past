@@ -12,22 +12,30 @@
       "background": "transparent",
       "references": [
         {
-          "path": "art-source/raw/IMG-0019/IMG-0019-v1.png",
-          "sha256": "f8670baab6b1c2568c6f603d94836a194b305fc0d253ca248c88420c3649001d"
+          "path": "art-source/raw/IMG-0019/IMG-0019-v1.webp",
+          "sha256": "6602e6cd47945205a8e226346c7a83d1898e3826dd24f589a7d4f606a8c0fe77"
         }
       ],
       "mask": null,
       "prompt": "A sheet of four separate inventory item icons for a dark gothic point-and-click adventure game, painted in the monochrome greyscale ink-wash style of the reference image, each object drawn whole and alone, in a two by two grid with generous empty space between them, nothing overlapping or touching:\n\n1. a large iron clock-winding key: a square socket on a long shaft with a crank handle; 2. a short stub of a white wax candle in a little brass holder, a scrap of faded ribbon tied round it; 3. a lamplighter's small brass hand lamp whose flame glows a warm golden yellow, the only color on the sheet; 4. a heavy gold signet ring with a large flat oval seal face, its engraving worn smooth.\n\nEach object is lit from the upper left with a soft rim light, slightly three-quarter view, as a clean cut-out on a fully transparent background, with no shadows, labels, frames or scenery. No text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0032-v1.png",
-          "sha256": "f0c53785e4acfa62ff75e2ee80a0bf47d33892f71da3cb206274356d31d51a76",
-          "mediaType": "image/png"
+          "file": "IMG-0032-v1.webp",
+          "sha256": "f7df15c3495f293dd5dbf90af785c630ce71333951f61e5fdb3df6933444014c",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0032-v2.png",
-          "sha256": "a855dbb1c6846e51bb786b352025188fc0de802b23c32094e9bf7915e6d2d14e",
-          "mediaType": "image/png"
+          "file": "IMG-0032-v2.webp",
+          "sha256": "b881b02c3a70b1d4fd66390bfc153ce395c4ffb472011726d30fae3d841d72d7",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll generate two images using the reference and your exact prompt, with transparent backgrounds.",
+            "I\u2019ll generate two images using the reference and your exact prompt, with transparent backgrounds.",
             "DONE."
           ]
         }

@@ -12,22 +12,30 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0106/IMG-0106-v1.png",
-          "sha256": "f01e26de5691f2b243172a846204485892d1861c99444ec51a46f250b33cf086"
+          "path": "art-source/raw/IMG-0106/IMG-0106-v1.webp",
+          "sha256": "282fee5d4e1ae02fcbadfaefd6dbeb6f10580619c25113875e58f74087b78192"
         }
       ],
       "mask": null,
       "prompt": "Edit this image in place. Keep exactly the same composition, camera, perspective, horizon and every shape where it stands: the facade, the columns, the doors, the steps, the poster boards, the marquee and the lamps. Only change the time and the condition.\n\nRestore the same theatre to how it looked decades earlier, on an opening night, in full rich warm color, as a painterly gothic matte painting: no chain on the doors, which stand open with golden light inside, the marquee blazing with warm bulbs, colorful fresh posters on the boards, red carpet on the steps, lamps lit, a deep blue evening sky. The key light comes from the same direction as in the original.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0122-v1.png",
-          "sha256": "f6ccee28623bcb786d461be5d65db772153c33c8b98aaa71e0297f3187c44736",
-          "mediaType": "image/png"
+          "file": "IMG-0122-v1.webp",
+          "sha256": "787636606c17fa3bb23b94ea949ecc95747d221c4d54af4cec34369c09b723f6",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0122-v2.png",
-          "sha256": "2e55d699499371e72a0bfbd21819af998ed73ba34eeb95f673203877fda085c7",
-          "mediaType": "image/png"
+          "file": "IMG-0122-v2.webp",
+          "sha256": "af64fdc668889dbb233217c5e4103e627f7e39e71e5a1046d811eaea798bf882",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -56,7 +64,7 @@
             }
           ],
           "messages": [
-            "I’ll make two wide, opaque versions using your prompt exactly.",
+            "I\u2019ll make two wide, opaque versions using your prompt exactly.",
             "DONE."
           ]
         }

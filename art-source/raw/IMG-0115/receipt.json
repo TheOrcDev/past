@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0063/IMG-0063-v1.png",
-          "sha256": "58db2e7b42e05e4f95a7e387f0dffdbbaedab5f895866a286b94d3bcf3cbeae8"
+          "path": "art-source/raw/IMG-0063/IMG-0063-v1.webp",
+          "sha256": "550649f81910c0d7b3dbcbd67b5e67aff0a40e9f8f36be70e688d628ceab2c6f"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: the inside of a long enclosed stone bridge between two gothic buildings, high above the city at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: A covered walkway with pointed arched windows along both sides showing the city far below and the cathedral's towers ahead; the passage recedes from the left to a far door at the right end that opens onto the cathedral's roof. Banners hang torn from the vault.\n\nThe lower third of the image is open, walkable ground: the stone floor of the walkway runs across the lower third. It is lit by moonlight through the arched windows with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0115-v1.png",
-          "sha256": "f0ae01c46674a8ca063ad0332f612eb8f35930da5a700acead2c096326cd22f5",
-          "mediaType": "image/png"
+          "file": "IMG-0115-v1.webp",
+          "sha256": "0c9954be334668449eb985cc1bbb2ab2dc7262b069961e5a4b4330408cced648",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0115-v2.png",
-          "sha256": "dbbf887ffb2e0e587137f78dd62f515df396e0e295cfe8b200caccd604d44fb4",
-          "mediaType": "image/png"
+          "file": "IMG-0115-v2.webp",
+          "sha256": "f0a55c2b0060684d0630a34f8b4bdbdac7fac0fefbe85dbc76257d1bd86d1f22",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0115-v3.png",
-          "sha256": "8c9984d5520c1fdf5351862b9c4cec8c8799eeb4c680ebb5b42c1b7ebb30327b",
-          "mediaType": "image/png"
+          "file": "IMG-0115-v3.webp",
+          "sha256": "8f203b0a09f78ecc40ce0ea91c5827668189d4e0cea45e545c33cfd168388e9e",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using your exact prompt and the attached reference.",
-            "Two images are complete. I’m generating the third with the same prompt and reference.",
+            "I\u2019ll generate three wide, opaque images using your exact prompt and the attached reference.",
+            "Two images are complete. I\u2019m generating the third with the same prompt and reference.",
             "DONE."
           ]
         }

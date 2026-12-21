@@ -12,27 +12,39 @@
       "background": "opaque",
       "references": [
         {
-          "path": "art-source/raw/IMG-0027/IMG-0027-v1.png",
-          "sha256": "388618b140387bbcc631be93ec8cecc601aa232891a37e48c4ea13dad7f605ad"
+          "path": "art-source/raw/IMG-0027/IMG-0027-v1.webp",
+          "sha256": "4bda31b3f7eabda82fcaee4f3d414a314c54aa5970eb840e8f6e26113cefd589"
         }
       ],
       "mask": null,
       "prompt": "Paint a NEW scene (do not copy the reference's layout) in exactly the same monochrome greyscale ink-wash gothic matte-painting style as the reference image: a sloping old-town market square at night, seen from eye level, slightly above, for a point-and-click adventure game background.\n\nComposition: Rows of empty wooden market stalls under torn, sagging awnings on both sides. In the centre, a dry stone fountain with a statue of a weeping saint on it, a long faded ribbon tied around the saint's wrist. On the left, a narrow pawnshop front with a bay window crammed with clocks and trinkets behind dusty glass, and a door beside it. On the right, the square opens toward an arched stone bridge over a canal, a clock tower beyond.\n\nThe lower third of the image is open, walkable ground: the cobbled square runs across the whole width, open in the middle. It is lit by pale moonlight with drifting fog or haze behind it, so that a black figure standing on it would read clearly. Strong rim light on silhouettes and layered fog, as in the reference. Dark framing only in the top corners and the extreme foreground edges.\n\nNo people, figures, animals or creatures. No readable text, letters or numbers anywhere. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0035-v1.png",
-          "sha256": "7bc54ec0b77f9b70c3abd99f77a5a32be6d95be4e96e0b3e3ae7e7ac64192f2c",
-          "mediaType": "image/png"
+          "file": "IMG-0035-v1.webp",
+          "sha256": "3486af9003b293c70a42ee4ad8954cc4d95992003769c3b28279d26baa0ca971",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0035-v2.png",
-          "sha256": "a27d0170576e4af921e881a74a2d4ae8b2d7920a14ccac9d6822d1832fc0f052",
-          "mediaType": "image/png"
+          "file": "IMG-0035-v2.webp",
+          "sha256": "8313898a82615e53201c27f98a614cdd388b0b7d8de5f277b6300eccabc1caa1",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0035-v3.png",
-          "sha256": "761516517caf2828fdabde952e15919a10ced450a8bc92482ce5f0d2f89ece3f",
-          "mediaType": "image/png"
+          "file": "IMG-0035-v3.webp",
+          "sha256": "19eb885dfff8589283533d53af5d75e7d3f5776e0aa14781e0a2645a080c9335",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three wide, opaque images using the attached reference and your exact prompt.",
-            "Two images are complete. I’m generating the third with the same reference and exact prompt.",
+            "I\u2019ll generate three wide, opaque images using the attached reference and your exact prompt.",
+            "Two images are complete. I\u2019m generating the third with the same reference and exact prompt.",
             "DONE."
           ]
         }

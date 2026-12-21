@@ -12,27 +12,39 @@
       "background": "transparent",
       "references": [
         {
-          "path": "art-source/raw/IMG-0013/IMG-0013-v2.png",
-          "sha256": "aea3ec9ef0da502490ee6ecc801c0a0d4cd1f6bcf806d4f9b16ec70c8cb05977"
+          "path": "art-source/raw/IMG-0013/IMG-0013-v2.webp",
+          "sha256": "58858dcacd08dd22650169017445fcdecd484abf590de29d2c8da8fe03e5a9e0"
         }
       ],
       "mask": null,
       "prompt": "A single full-body character for a dark gothic point-and-click adventure game, painted in the same monochrome greyscale ink-wash matte-painting style as the reference image: the Broker, a pawnbroker: a short, round man in a long hooded coat with bulging pockets stuffed with trinkets and chains, round wire spectacles, ink-stained fingerless gloves, holding up a small brass hand-scale.\n\nThey are a grey shade of a person: solid, made of mid and light greys with soft ink texture, never pure black, with no visible face (his face is hidden in the shadow of his hood; only the two round lenses of his spectacles catch the light). Pose: standing, leaning slightly forward with interest, holding the little scale up in one hand as if weighing something, the other hand on his belly, facing three-quarters to the viewer's right. Shown whole from head to feet, facing three-quarters to the viewer's left, filling most of the image height, with a little space around them. Even soft light from the upper left with a gentle cool rim light. On a fully transparent background, with no ground, shadow or scenery.\n\nNo text, labels, letters or numbers. No other figures. No watermark, signature or border.",
       "files": [
         {
-          "file": "IMG-0030-v1.png",
-          "sha256": "49fcdc187c272d6a157a191c688721f012b3d305d3bc6cd680f7c4547a435653",
-          "mediaType": "image/png"
+          "file": "IMG-0030-v1.webp",
+          "sha256": "c3759fb77d9bc64256c9ffbe66ead62a1e63e9130d7beb16e8be6ea4cd388f9a",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0030-v2.png",
-          "sha256": "48a4039fbe23d380d0c6a1f83c4d3e505d79cdd3ba9b26aaa09b1901a1029b1f",
-          "mediaType": "image/png"
+          "file": "IMG-0030-v2.webp",
+          "sha256": "b79bd6b8fc3fc914847cbf0461ffb8352f2052b3f17ce399f1055bcd6eb3c81a",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         },
         {
-          "file": "IMG-0030-v3.png",
-          "sha256": "9a400abe9a77dfe4bac66525ca3cabd8efc3a3aeeb8bce6512aec0070a6c6d78",
-          "mediaType": "image/png"
+          "file": "IMG-0030-v3.webp",
+          "sha256": "da0d2c7d4302f41d44547af0eafaccf822e52c87aea72870deca984c817d355f",
+          "mediaType": "image/webp",
+          "compressed": {
+            "from": "image/png",
+            "quality": 90
+          }
         }
       ],
       "usage": {
@@ -66,8 +78,8 @@
             }
           ],
           "messages": [
-            "I’ll generate three portrait variants from the reference, each with the exact prompt and a transparent background.",
-            "Two variants are generated. I’m generating the third with the same prompt and reference.",
+            "I\u2019ll generate three portrait variants from the reference, each with the exact prompt and a transparent background.",
+            "Two variants are generated. I\u2019m generating the third with the same prompt and reference.",
             "DONE."
           ]
         }

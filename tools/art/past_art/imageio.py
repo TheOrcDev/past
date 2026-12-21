@@ -18,8 +18,12 @@ def load(path: str | Path) -> np.ndarray:
 
 
 def save(path: str | Path, image: np.ndarray) -> None:
-    Path(path).parent.mkdir(parents=True, exist_ok=True)
-    if not cv2.imwrite(str(path), image):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    params: list[int] = []
+    if path.suffix.lower() == ".webp":
+        params = [int(cv2.IMWRITE_WEBP_QUALITY), 90]
+    if not cv2.imwrite(str(path), image, params):
         raise OSError(f"cannot write image {path}")
 
 
